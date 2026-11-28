@@ -262,6 +262,18 @@ def normalize_loudness(path, target):
     if not (m["integrated_lufs"] > -70):     # silent or near-silent (e.g. a dry run): nothing to normalize
         return m
     i, tp, lra = target.get("integrated_lufs", -14), target.get("true_peak_dbtp", -1.5), target.get("lra", 11)
+    gain = i - m["integrated_lufs"]
+    if m["true_peak_dbtp"] + gain > tp and gain > 0.3:
+        # Linear normalization can't add this much gain without passing the peak ceiling, so it would stop
+        # short (first test: -15.7 LUFS for a -14 target). Apply the gain with a gentle peak limiter first;
+        # only the loudest speech peaks are touched, by a dB or two.
+        limit = 10 ** ((tp - 1.5) / 20)  # margin for inter-sample and AAC overs
+        tmp = path + ".lim.mp4"
+        run_ffmpeg(["-i", path, "-map", "0:v", "-map", "0:a", "-c:v", "copy",
+                    "-af", f"volume={gain:.2f}dB,alimiter=limit={limit:.4f}:attack=5:release=60:level=false",
+                    "-c:a", "aac", "-b:a", "256k", tmp], description="limit peaks before loudness normalization")
+        os.replace(tmp, path)
+        m = measure_loudness(path)
     af = (f"loudnorm=I={i}:TP={tp}:LRA={lra}:measured_I={m['integrated_lufs']}:measured_TP={m['true_peak_dbtp']}:"
           f"measured_LRA={m['lra']}:measured_thresh={m['threshold']}:linear=true,aresample=48000")
     tmp = path + ".norm.mp4"
@@ -269,7 +281,16 @@ def normalize_loudness(path, target):
                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp],
                description="normalize loudness")
     os.replace(tmp, path)
-    return measure_loudness(path)
+    out = measure_loudness(path)
+    over = out["true_peak_dbtp"] - tp
+    if over > 0.05:
+        # encoding can add small inter-sample overs; trim just enough to stay under the peak ceiling
+        tmp = path + ".trim.mp4"
+        run_ffmpeg(["-i", path, "-map", "0:v", "-map", "0:a", "-c:v", "copy", "-af", f"volume={-(over + 0.15):.2f}dB",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp], description="trim true peak")
+        os.replace(tmp, path)
+        out = measure_loudness(path)
+    return out
 
 
 def _clip_key(segments, frames, size, fps, motion_index, motion_mode, captions, title_image,

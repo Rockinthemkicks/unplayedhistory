@@ -709,3 +709,30 @@ def test_pilot_finale_follows_transcript_order():
     i_spend = next(i for i, l in enumerate(lines) if "his to spend" in l)
     assert i_knew < i_lance < i_spend
     assert "his to spend" not in lines[i_knew]
+
+
+def test_pilot_budget_matches_real_ledger_state_after_speed_comparison(tmp_path):
+    # Run 46171632354 found no earlier ledger cache (none had been saved since PR #24), so the overall
+    # and test ledgers hold only that run's $0.22. The $1.03 is added once, never twice.
+    pb = _pilot_budget()
+    g, t = tmp_path / "g.jsonl", tmp_path / "t.jsonl"
+    for path in (g, t):
+        _ledger_line(path, "nar08", "vice-city-60s-test", 0.22, "done", 0.22)
+    r = pb.compute(str(g), str(t), str(tmp_path / "p.jsonl"))
+    assert r["test_spent"] == pytest.approx(1.25) and r["remaining"] == pytest.approx(13.75)
+    # if a later overall ledger already contained the historical $1.03, it still counts once
+    _ledger_line(g, "hist", "vice-city-60s-test", 1.03, "done", 1.03)
+    assert pb.compute(str(g), str(t), str(tmp_path / "p.jsonl"))["test_spent"] == pytest.approx(1.25)
+
+
+def test_loudness_reaches_target_when_peaks_limit_linear_gain(tmp_path):
+    from modules.render import measure_loudness, normalize_loudness
+    f = str(tmp_path / "a.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=black:s=160x90:d=20",
+                    "-f", "lavfi", "-i", "anoisesrc=color=pink:d=20:amplitude=0.8,lowpass=3000,"
+                    "volume='0.35+0.65*pow(sin(PI*t*1.3),8)':eval=frame", "-shortest", "-c:v", "libx264",
+                    "-c:a", "aac", "-b:a", "192k", f], check=True)
+    before = measure_loudness(f)
+    assert before["true_peak_dbtp"] + (-14 - before["integrated_lufs"]) > -1.5   # linear gain alone can't get there
+    after = normalize_loudness(f, {"integrated_lufs": -14, "true_peak_dbtp": -1.5, "lra": 11})
+    assert abs(after["integrated_lufs"] + 14) <= 1.0 and after["true_peak_dbtp"] <= -1.4
