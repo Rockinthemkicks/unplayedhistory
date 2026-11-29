@@ -68,8 +68,8 @@ CHAPTERS = [
          reveal=True)]),
   ("Tommy didn't invent the system.", ["C43"], [reuse("img_clockwork", "zoom_to:0.5,0.6,0.9")], {"pause_after": 1.3}),
   ("He inherited it.", ["C43"],
-   [card("title", "THE DARK HISTORY OF VICE CITY", ["Before GTA 6", "An Unplayed History documentary"], motion="zoom_in",
-         note="Illustrations are original artwork, not game footage.")], {"pause_after": 3.0}),
+   # Title card removed at the owner's request (2026-11-29): the cold open runs straight into Chapter 2.
+   [reuse("img_clockwork", "zoom_out")], {"pause_after": 1.0}),
  ]),
  ("ch02", "Which Vice City?", "Continuity in about 20-30 seconds.", 60, [
   ("First, which Vice City is this?", ["C51", "C52"],

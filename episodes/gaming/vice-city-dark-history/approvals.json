@@ -13,8 +13,8 @@
   },
   "script": {
     "by": "owner",
-    "note": "Owner's production approval, 2026-11-25 (Review 8 conditional final approval, relayed in chat). Includes the requested Chapter 9 visual pass and the transcript-based correction of the finale's order (see REVIEW9_PACKAGE.md).",
-    "hash": "23392fc6370c62532b8e2b6af45a330dd26a1ab06acb6fce5520762a06b3d25e",
-    "at": "2026-11-25T21:26:23+00:00"
+    "note": "Owner, 2026-11-29: remove the 'An Unplayed History documentary' title screen; otherwise approved as produced in run 46207455541. Narration unchanged.",
+    "hash": "8d2dd67ffa18abd5fce645b178997f636b98b8f07e1aee386465f26f665fab22",
+    "at": "2026-11-29T21:25:18+00:00"
   }
 }

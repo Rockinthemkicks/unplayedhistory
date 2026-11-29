@@ -233,19 +233,12 @@
       "visuals": [
         {
           "id": "v012",
-          "kind": "text_card",
-          "style": "title",
-          "heading": "THE DARK HISTORY OF VICE CITY",
-          "lines": [
-            "Before GTA 6",
-            "An Unplayed History documentary"
-          ],
-          "rows": [],
-          "motion": "zoom_in",
-          "note": "Illustrations are original artwork, not game footage."
+          "kind": "reuse",
+          "of": "img_clockwork",
+          "motion": "zoom_out"
         }
       ],
-      "pause_after": 3.0
+      "pause_after": 1.0
     }
   ]
 }
