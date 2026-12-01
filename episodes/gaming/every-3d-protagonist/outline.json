@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT (2026-12-01)",
+  "status": "EDITORIALLY APPROVED (2026-12-01)",
   "chapters": [
     {
       "id": "ch01",
@@ -162,6 +162,7 @@
       "claim_ids": [
         "C01",
         "C02",
+        "C03",
         "C13",
         "C17",
         "C20",

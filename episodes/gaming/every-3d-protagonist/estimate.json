@@ -8,13 +8,13 @@
     "estimate_usd": 2.23
   },
   "narration": {
-    "characters": 10130,
-    "clips_to_generate": 95,
-    "estimate_usd": 3.04
+    "characters": 10664,
+    "clips_to_generate": 96,
+    "estimate_usd": 3.2
   },
-  "total_usd": 5.26,
-  "words": 1832,
-  "minutes_at_wpm": 13.1,
+  "total_usd": 5.42,
+  "words": 1912,
+  "minutes_at_wpm": 13.7,
   "limits": {
     "run": 5.0,
     "episode": 10.0,

@@ -1,5 +1,7 @@
 # Episode 2: REVIEW_FINAL ("Every 3D-Era GTA Protagonist: How They Rose & What Happened After")
 
+> **Superseded wording:** the owner approved the script on 2026-12-01 after a final polish. The approved narration is in [SCRIPT_DRAFT.md](SCRIPT_DRAFT.md); the script quoted below is the earlier revision.
+
 Response to the editorial review of 2026-12-01. **Nothing paid, nothing published, nothing merged.**
 
 **Production readiness:** the script, sources and dry run are ready. Three owner decisions remain open (see the end of

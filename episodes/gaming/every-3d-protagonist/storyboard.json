@@ -218,17 +218,17 @@
       "prompt": "Lavish, tense, non-graphic. The grand marble foyer of a fictional 1980s island mansion at night, a sweeping double staircase, gold fixtures, a chandelier, palm shadows on the walls. No people."
     },
     {
-      "visual_id": "v035",
-      "scene": 26,
-      "chapter": "ch04",
-      "kind": "reuse"
-    },
-    {
       "visual_id": "img_funeral",
-      "scene": 27,
+      "scene": 26,
       "chapter": "ch04",
       "kind": "illustration",
       "prompt": "Somber, non-graphic. A 1980s cemetery under palm trees at noon, mourners' umbrellas abandoned on the grass, a small open notebook and pen left on a bench in the foreground. No people."
+    },
+    {
+      "visual_id": "v036",
+      "scene": 26,
+      "chapter": "ch04",
+      "kind": "reuse"
     },
     {
       "visual_id": "v037",
@@ -243,17 +243,17 @@
       "kind": "text_card"
     },
     {
+      "visual_id": "v039",
+      "scene": 28,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
       "visual_id": "img_print",
       "scene": 29,
       "chapter": "ch04",
       "kind": "illustration",
       "prompt": "Neon, energetic, non-graphic. A 1980s print shop at night, a press spitting out sheets of generic green banknotes with no real designs or text, stacks of cash, pink neon light through a window. No people."
-    },
-    {
-      "visual_id": "v040",
-      "scene": 29,
-      "chapter": "ch04",
-      "kind": "reuse"
     },
     {
       "visual_id": "v041",
@@ -333,12 +333,18 @@
     },
     {
       "visual_id": "v053",
+      "scene": 37,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v054",
       "scene": 38,
       "chapter": "ch05",
       "kind": "text_card"
     },
     {
-      "visual_id": "v054",
+      "visual_id": "v055",
       "scene": 38,
       "chapter": "ch05",
       "kind": "reuse"
@@ -351,7 +357,13 @@
       "prompt": "Wide, hopeful, non-graphic. A long early-1990s desert highway at dawn leading toward a distant hilly bay city with a large suspension bridge, an old car's taillights heading away. No people visible."
     },
     {
-      "visual_id": "v056",
+      "visual_id": "v057",
+      "scene": 39,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v058",
       "scene": 40,
       "chapter": "ch05",
       "kind": "reuse"
@@ -364,13 +376,13 @@
       "prompt": "Foggy, non-graphic. A wooden pier on a hilly bay city's waterfront at night in fog, a lone forklift and stacked crates, a suspension bridge glowing in the distance. No people."
     },
     {
-      "visual_id": "v058",
+      "visual_id": "v060",
       "scene": 42,
       "chapter": "ch05",
       "kind": "reuse"
     },
     {
-      "visual_id": "v059",
+      "visual_id": "v061",
       "scene": 42,
       "chapter": "ch05",
       "kind": "reuse"
@@ -383,7 +395,7 @@
       "prompt": "Glittering, non-graphic. A fictional early-1990s desert casino strip at night, a generic casino tower with abstract lights and no readable signs, a vault door glinting in the foreground. No people."
     },
     {
-      "visual_id": "v061",
+      "visual_id": "v063",
       "scene": 44,
       "chapter": "ch05",
       "kind": "reuse"
@@ -396,31 +408,31 @@
       "prompt": "Chaotic, non-graphic. Smoke over an early-1990s city skyline at dusk, a burning car far in the distance, helicopters with searchlights, an empty street in the foreground littered with debris. No people visible."
     },
     {
-      "visual_id": "v063",
+      "visual_id": "v065",
       "scene": 46,
       "chapter": "ch05",
       "kind": "text_card"
     },
     {
-      "visual_id": "v064",
+      "visual_id": "v066",
       "scene": 47,
       "chapter": "ch05",
       "kind": "reuse"
     },
     {
-      "visual_id": "v065",
+      "visual_id": "v067",
       "scene": 48,
       "chapter": "ch05",
       "kind": "reuse"
     },
     {
-      "visual_id": "v066",
+      "visual_id": "v068",
       "scene": 48,
       "chapter": "ch05",
       "kind": "text_card"
     },
     {
-      "visual_id": "v067",
+      "visual_id": "v069",
       "scene": 49,
       "chapter": "ch06",
       "kind": "chapter_card"
@@ -433,7 +445,7 @@
       "prompt": "Darkly comic, non-graphic. A small Italian restaurant kitchen in the late 1990s, a pot simmering on the stove, a rolling pin and a framed family photo turned face-down on the counter. No people."
     },
     {
-      "visual_id": "v069",
+      "visual_id": "v071",
       "scene": 50,
       "chapter": "ch06",
       "kind": "text_card"
@@ -446,13 +458,13 @@
       "prompt": "Cold, moody, non-graphic. Fictional East Coast American city of the late 1990s: brick tenements, elevated rail, wet streets, sodium streetlights, a ferry arriving at a foggy pier at dawn, a single suitcase on the dock. No people."
     },
     {
-      "visual_id": "v071",
+      "visual_id": "v073",
       "scene": 51,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v072",
+      "visual_id": "v074",
       "scene": 52,
       "chapter": "ch06",
       "kind": "text_card"
@@ -465,19 +477,19 @@
       "prompt": "Retro, non-graphic. Late-1990s election campaign posters peeling on a brick wall at night with abstract shapes instead of faces or words, confetti in a puddle, a campaign van parked below. No people, no readable text."
     },
     {
-      "visual_id": "v074",
+      "visual_id": "v076",
       "scene": 53,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v075",
+      "visual_id": "v077",
       "scene": 54,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v076",
+      "visual_id": "v078",
       "scene": 54,
       "chapter": "ch06",
       "kind": "reuse"
@@ -490,7 +502,7 @@
       "prompt": "Dramatic, non-graphic. A dark disused subway tunnel with old tiled walls, a delivery van parked on the tracks with its rear doors open, dust falling from the ceiling, a faint orange glow far down the tunnel. No people."
     },
     {
-      "visual_id": "v078",
+      "visual_id": "v080",
       "scene": 55,
       "chapter": "ch06",
       "kind": "reuse"
@@ -503,13 +515,19 @@
       "prompt": "Bleak, non-graphic. A fenced-off urban construction site at dusk on a fictional East Coast island, cranes, a huge excavated pit, the shells of a few old brick buildings at the edge, generic hoardings with no logos or text. No people."
     },
     {
-      "visual_id": "v080",
+      "visual_id": "v082",
       "scene": 56,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v081",
+      "visual_id": "v083",
+      "scene": 57,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v084",
       "scene": 57,
       "chapter": "ch06",
       "kind": "reuse"
@@ -522,7 +540,7 @@
       "prompt": "Shadowy, non-graphic. A grand old-world office at night with heavy curtains, a chessboard mid-game on a desk, three pieces knocked over, a single lamp. No people."
     },
     {
-      "visual_id": "v083",
+      "visual_id": "v086",
       "scene": 58,
       "chapter": "ch06",
       "kind": "reuse"
@@ -535,49 +553,49 @@
       "prompt": "Stormy, dramatic, non-graphic. A small rocky island with a lighthouse in a dark harbour at night, its beam cutting through rain, a speedboat wake heading toward it. No people."
     },
     {
-      "visual_id": "v085",
+      "visual_id": "v088",
       "scene": 59,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v086",
+      "visual_id": "v089",
       "scene": 60,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
-      "visual_id": "v087",
+      "visual_id": "v090",
       "scene": 61,
       "chapter": "ch06",
       "kind": "text_card"
     },
     {
-      "visual_id": "v088",
-      "scene": 62,
-      "chapter": "ch06",
-      "kind": "reuse"
-    },
-    {
-      "visual_id": "v089",
-      "scene": 62,
-      "chapter": "ch06",
-      "kind": "reuse"
-    },
-    {
-      "visual_id": "v090",
-      "scene": 63,
-      "chapter": "ch06",
-      "kind": "text_card"
-    },
-    {
       "visual_id": "v091",
-      "scene": 63,
+      "scene": 62,
       "chapter": "ch06",
       "kind": "reuse"
     },
     {
       "visual_id": "v092",
+      "scene": 62,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v093",
+      "scene": 63,
+      "chapter": "ch06",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v094",
+      "scene": 63,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v095",
       "scene": 64,
       "chapter": "ch07",
       "kind": "chapter_card"
@@ -590,7 +608,7 @@
       "prompt": "Somber, non-graphic. A burned-out late-1990s car in an empty city parking lot at dawn, smoke still rising, a single duffel bag left on the ground nearby. No people, no bodies."
     },
     {
-      "visual_id": "v094",
+      "visual_id": "v097",
       "scene": 65,
       "chapter": "ch07",
       "kind": "text_card"
@@ -603,31 +621,37 @@
       "prompt": "Nostalgic, non-graphic. A top-down view of a fictional late-1990s city block at night drawn like a vintage pixel-art map, with tiny cars and streetlights and no text or logos."
     },
     {
-      "visual_id": "v096",
+      "visual_id": "v099",
       "scene": 66,
       "chapter": "ch07",
       "kind": "reuse"
     },
     {
-      "visual_id": "v097",
+      "visual_id": "v100",
+      "scene": 66,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v101",
       "scene": 67,
       "chapter": "ch07",
       "kind": "reuse"
     },
     {
-      "visual_id": "v098",
+      "visual_id": "v102",
       "scene": 68,
       "chapter": "ch07",
       "kind": "reuse"
     },
     {
-      "visual_id": "v099",
+      "visual_id": "v103",
       "scene": 69,
       "chapter": "ch07",
       "kind": "text_card"
     },
     {
-      "visual_id": "v100",
+      "visual_id": "v104",
       "scene": 69,
       "chapter": "ch07",
       "kind": "reuse"
@@ -647,19 +671,19 @@
       "prompt": "Gritty, non-graphic. The inside of a late-1990s police prison van at night, two empty benches, a pair of handcuffs on one, a roll of white bandage on the other, rain on the small barred window. No people."
     },
     {
-      "visual_id": "v103",
+      "visual_id": "v107",
       "scene": 71,
       "chapter": "ch07",
       "kind": "reuse"
     },
     {
-      "visual_id": "v104",
+      "visual_id": "v108",
       "scene": 72,
       "chapter": "ch07",
       "kind": "text_card"
     },
     {
-      "visual_id": "v105",
+      "visual_id": "v109",
       "scene": 73,
       "chapter": "ch08",
       "kind": "chapter_card"
@@ -672,13 +696,13 @@
       "prompt": "Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a getaway car's taillights disappearing around the corner. No people."
     },
     {
-      "visual_id": "v107",
+      "visual_id": "v111",
       "scene": 74,
       "chapter": "ch08",
       "kind": "text_card"
     },
     {
-      "visual_id": "v108",
+      "visual_id": "v112",
       "scene": 74,
       "chapter": "ch08",
       "kind": "reuse"
@@ -691,31 +715,31 @@
       "prompt": "Moody, non-graphic. An anonymous man seen only from behind as a dark silhouette, standing at the edge of a broken bridge at night, rain, city lights across the water. No face, no recognisable clothing details."
     },
     {
-      "visual_id": "v110",
+      "visual_id": "v114",
       "scene": 75,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v111",
+      "visual_id": "v115",
       "scene": 76,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v112",
+      "visual_id": "v116",
       "scene": 76,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v113",
+      "visual_id": "v117",
       "scene": 77,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v114",
+      "visual_id": "v118",
       "scene": 78,
       "chapter": "ch08",
       "kind": "text_card"
@@ -728,25 +752,25 @@
       "prompt": "Sleek, non-graphic. A modern 2001 high-rise condo terrace at night overlooking a fictional East Coast city, a katana on a stand and a single paper lantern. No people."
     },
     {
-      "visual_id": "v116",
+      "visual_id": "v120",
       "scene": 80,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v117",
+      "visual_id": "v121",
       "scene": 80,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v118",
+      "visual_id": "v122",
       "scene": 81,
       "chapter": "ch08",
       "kind": "text_card"
     },
     {
-      "visual_id": "v119",
+      "visual_id": "v123",
       "scene": 82,
       "chapter": "ch08",
       "kind": "reuse"
@@ -759,104 +783,128 @@
       "prompt": "Dramatic, non-graphic. A huge concrete dam at night with floodlights, a helicopter silhouette rising from the top, a briefcase on the ground in the foreground. No people visible."
     },
     {
-      "visual_id": "v121",
+      "visual_id": "v125",
       "scene": 84,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v122",
+      "visual_id": "v126",
       "scene": 85,
       "chapter": "ch08",
       "kind": "reuse"
     },
     {
-      "visual_id": "v123",
+      "visual_id": "v127",
       "scene": 86,
       "chapter": "ch08",
       "kind": "text_card"
     },
     {
-      "visual_id": "v124",
-      "scene": 87,
-      "chapter": "ch08",
-      "kind": "text_card"
-    },
-    {
-      "visual_id": "v125",
-      "scene": 87,
-      "chapter": "ch08",
-      "kind": "reuse"
-    },
-    {
-      "visual_id": "v126",
-      "scene": 88,
-      "chapter": "ch08",
-      "kind": "text_card"
-    },
-    {
-      "visual_id": "v127",
-      "scene": 88,
-      "chapter": "ch08",
-      "kind": "reuse"
-    },
-    {
       "visual_id": "v128",
+      "scene": 87,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v129",
+      "scene": 87,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v130",
+      "scene": 88,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v131",
+      "scene": 88,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v132",
       "scene": 89,
       "chapter": "ch09",
       "kind": "chapter_card"
     },
     {
-      "visual_id": "v129",
+      "visual_id": "v133",
       "scene": 89,
       "chapter": "ch09",
       "kind": "reuse"
     },
     {
-      "visual_id": "v130",
-      "scene": 90,
-      "chapter": "ch09",
-      "kind": "text_card"
-    },
-    {
-      "visual_id": "v131",
-      "scene": 90,
-      "chapter": "ch09",
-      "kind": "reuse"
-    },
-    {
-      "visual_id": "v132",
-      "scene": 91,
-      "chapter": "ch09",
-      "kind": "reuse"
-    },
-    {
-      "visual_id": "v133",
-      "scene": 92,
-      "chapter": "ch09",
-      "kind": "reuse"
-    },
-    {
       "visual_id": "v134",
-      "scene": 93,
+      "scene": 90,
       "chapter": "ch09",
       "kind": "text_card"
     },
     {
       "visual_id": "v135",
-      "scene": 93,
+      "scene": 90,
       "chapter": "ch09",
       "kind": "reuse"
     },
     {
       "visual_id": "v136",
-      "scene": 94,
+      "scene": 91,
       "chapter": "ch09",
       "kind": "reuse"
     },
     {
       "visual_id": "v137",
+      "scene": 91,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v138",
+      "scene": 92,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v139",
+      "scene": 93,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v140",
+      "scene": 93,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v141",
+      "scene": 94,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v142",
+      "scene": 94,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v143",
       "scene": 95,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v144",
+      "scene": 95,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v145",
+      "scene": 96,
       "chapter": "ch09",
       "kind": "text_card"
     }
