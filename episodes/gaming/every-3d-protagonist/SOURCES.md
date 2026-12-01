@@ -1,0 +1,379 @@
+# Sources: Every 3D-Era GTA Protagonist: How They Rose & What Happened After
+
+Every factual claim in the video, in order, with the sources it rests on. Lines marked *interpretation* are the documentary's reading of the evidence, not facts stated by the games.
+
+## Six Lives, One World
+
+- **C01**: Rockstar North officially calls the world of the second-generation GTA games the 3D Universe; its protagonists are Claude, Tommy Vercetti, Carl Johnson, Mike, Toni Cipriani and Victor Vance.
+  - GTA Wiki (gta.wiki) - 3D Universe: https://gta.wiki/w/3D_Universe
+  - GTA Wiki (gta.wiki) - Protagonist: https://gta.wiki/w/Protagonist
+  - GameSpot - GTA protagonists: https://gamespot.com/articles/gta-protagonists/1100-6486211/
+- **C03**: Story years: Vice City Stories 1984, Vice City 1986, San Andreas 1992, Liberty City Stories 1998, GTA Advance 2000, GTA III 2001.
+  - IMDb - Grand Theft Auto: Liberty City Stories FAQ (series chronology): https://www.imdb.de/title/tt0465482/faq/
+  - Sportskeeda - Looking at the backstory of the three GTA trilogy protagonists: https://www.sportskeeda.com/gta/looking-backstory-three-gta-trilogy-protagonists
+  - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C120**: The deal is ambushed: Victor Vance and two Forelli men, Harry and Lee, are killed, the money and cocaine are taken, and Lance escapes.
+  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+- **C10**: In 1992 Claude is a street racer who owns a garage in San Fierro; CJ beats him in a race and wins the garage, and Catalina leaves CJ to go east with Claude.
+  - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
+  - Sportskeeda - Looking at the backstory of the three GTA trilogy protagonists: https://www.sportskeeda.com/gta/looking-backstory-three-gta-trilogy-protagonists
+  - Grand Theft Wiki - Protagonist: https://www.grandtheftwiki.com/Protagonist
+  - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C17**: In GTA III (2001) Toni is still a Leone capo, older and heavier, and gives work to Claude; at the end of GTA III the Leone family's fate is unknown.
+  - Grand Theft Wiki - Toni Cipriani: https://www.grandtheftwiki.com/Anthony_Cipriani
+  - Codex Gamicus (Fandom) - Toni Cipriani: https://gamicus.fandom.com/wiki/Toni_Cipriani
+  - TV Tropes - Leone Crime Family (GTA characters): https://tvtropes.org/pmwiki/pmwiki.php/Characters/GrandTheftAutoLeoneCrimeFamily
+  - GameSpot - GTA protagonists: https://gamespot.com/articles/gta-protagonists/1100-6486211/
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C25**: 8-Ball introduces Claude to the Leone family; Salvatore Leone later turns on him and Maria saves him; Claude joins Asuka Kasen's Yakuza and kills Salvatore.
+  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+  - IMDb - Grand Theft Auto III, plot summary: https://www.imdb.com/title/tt0277723/plotsummary
+  - GTA Wiki community (Fandom) - Grand Theft Auto III: https://community.fandom.com/wiki/c:gta:Grand_Theft_Auto_III
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C152**: GTA VI's modern Vice City belongs to a separate continuity from the 3D-era games.
+  - Rockstar Games - Grand Theft Auto VI official site (People & Places): https://www.rockstargames.com/VI
+  - iTechPost - GTA VI has its own universe (HD Universe continuity): https://www.itechpost.com/articles/237106/20260823/gta-vi-has-its-own-universe-what-hd-universe-continuity-means-its-timeline.htm
+  - GTA Intel - HD Universe vs 3D Universe, explained: https://gtaintel.com/news/hd-universe-vs-3d-universe-explained
+## One Universe
+
+- **C02**: The 3D era began with Grand Theft Auto III and ended with Vice City Stories; the HD Universe is a separate continuity.
+  - Sportskeeda - 5 GTA characters who appear in multiple 3D-era games: https://www.sportskeeda.com/gta/5-gta-characters-appear-multiple-3d-era-games
+  - GTA Wiki (gta.wiki) - 3D Universe: https://gta.wiki/w/3D_Universe
+- **C103**: Vice City first appeared in the original Grand Theft Auto in 1997, in the separate top-down (2D) continuity.
+  - Wikiwand (Wikipedia) - Grand Theft Auto VI: https://wikiwand.com/en/articles/Grand_Theft_Auto_VI
+  - Wikipedia - Grand Theft Auto (1997 game): https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)
+  - Giant Bomb - Vice City (location): https://www.giantbomb.com/vice-city/3035-16/
+## Victor Vance: The Soldier
+
+- **C110**: Victor 'Vic' Vance is a U.S. Army corporal stationed at Fort Baxter in Vice City.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - Wikipedia - Grand Theft Auto: Vice City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+- **C131**: Vic needs money for his brother Pete's asthma medication, which is why he goes along with Martinez's schemes.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+- **C111**: Vic's sergeant, Jerry Martinez, runs a secret drug business with Vic as his reluctant middleman, then frames Vic for drugs and for bringing a prostitute onto the base, and Vic is dishonorably discharged.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - TV Tropes - Grand Theft Auto: Vice City Stories: https://tvtropes.org/pmwiki/pmwiki.php/Videogame/GrandTheftAutoViceCityStories
+  - GTA Wiki (gta.wiki) - Sgt. Jerry Martinez: https://gta.wiki/w/Sgt._Jerry_Martinez
+- **C153**: Vic works for Marty Jay Williams, leader of the Trailer Park Mafia; after Marty is killed, Vic takes over his businesses on Louise's suggestion and the gang becomes the Vance Crime Family.
+  - Wikipedia - Grand Theft Auto: Vice City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTA Wiki (gta.wiki) - Victor Vance: https://gta.wiki/w/Vic_Vance
+  - Grand Theft Wiki - 'To Victor, the Spoils': https://www.grandtheftwiki.com/To_Victor,_the_Spoils
+  - GTABase - 'To Victor, The Spoils': https://gtabase.com/gta-vice-city-stories/missions/to-victor-the-spoils
+  - GTA: Vice City Stories - Marty Jay Williams missions and 'To Victor, the Spoils': Vice City Stories: Marty's missions, then 'To Victor, the Spoils' (Louise)
+- **C147**: Vic turns down Lance's offer of cocaine, saying he wants to stay away from drugs, and repeatedly says he wants out of the drug game but has no choice.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - Grand Theft Wiki - Victor Vance: https://www.grandtheftwiki.com/Victor_Vance
+- **C112**: The cocaine Vic and Lance steal from Martinez turns out to belong to the Mendez brothers, Armando and Diego; Martinez was only moving it for them.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTA Wiki (Fandom) - Diego Mendez: https://gta.fandom.com/wiki/Diego_Mendez
+- **C113**: In 1984 the Mendez brothers are the city's most powerful drug kingpins, and their headquarters is a downtown tower also known as the Mendez Foundation building.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (gta.wiki) - Mendez Cartel: https://gta.wiki/w/Mendez_Brothers
+  - GTA Wiki (Fandom) - Diego Mendez: https://gta.fandom.com/wiki/Diego_Mendez
+  - Grand Theft Wiki - Mendez Building (Mendez Foundation): https://www.grandtheftwiki.com/Mendez_Compound
+- **C141**: In 'The Mugshot Longshot', Lance pastes Martinez's photo onto Forbes's government ID to convince the Mendez brothers that Martinez is a DEA agent.
+  - GTA Wiki (gta.wiki) - Bryan Forbes: https://gta.wiki/w/Bryan_Forbes
+  - GTABase - Bryan Forbes: https://gtabase.com/gta-vice-city-stories/characters/bryan-forbes
+  - GTA Wiki (gta.wiki) - Sgt. Jerry Martinez: https://gta.wiki/w/Sgt._Jerry_Martinez
+  - GTA: Vice City Stories - Bryan Forbes missions and 'The Mugshot Longshot': Vice City Stories: Forbes missions 'The Audition' to 'The Bum Deal'; Mendez mission 'The Mugshot Longshot'
+- **C115**: After using the Vance brothers for a few jobs, the Mendez brothers betray them, and the Vances go to war with the cartel.
+  - GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz): Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTA Wiki (gta.wiki) - Mendez Cartel: https://gta.wiki/w/Mendez_Brothers
+- **C116**: The war costs Vic dearly: Louise dies after the Mendez brothers kidnap her, Armando is killed at the Mendez mansion, and Vic kills Diego and Martinez on the roof of the Mendez Building.
+  - GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz): Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - Digit - GTA recap: Vice City Stories and Vice City: https://www.digit.in/features/gaming/gta-recap-1-vice-city-stories-and-vice-city.html
+- **C150**: Louise Cassidy-Williams is Vic's love interest in Vice City Stories.
+  - GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead': Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'
+  - GTA Wiki (gta.wiki) - Louise Cassidy-Williams: https://gta.wiki/w/Louise
+  - GTABase - Victor Vance: https://www.gtabase.com/gta-vice-city-stories/characters/victor-vance
+  - Sportskeeda - Top 5 characters in GTA Vice City Stories: https://sportskeeda.com/gta/top-5-characters-gta-vice-city-stories-ranked
+- **C138**: Vice City Stories ends with 'Last Stand': Vic attacks the Mendez Building and kills Diego Mendez and Jerry Martinez on the roof, after stealing an attack helicopter from Fort Baxter in 'Over the Top'.
+  - GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz): Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTABase - VCS mission 'Last Stand': https://gtabase.com/gta-vice-city-stories/missions/last-stand
+  - Grand Theft Wiki - 'Last Stand': https://www.grandtheftwiki.com/Last_Stand
+- **C165**: After Last Stand, Lance suggests hiding the leftover cocaine and selling it later; Vic refuses: 'I am not interested.'
+  - GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz): Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'
+  - Grand Theft Wiki - 'Last Stand': https://www.grandtheftwiki.com/Last_Stand
+  - Grand Theft Wiki - Lance Vance: https://www.grandtheftwiki.com/Lance_T_Vance
+- **C132**: Vice City Stories ends with Vic and Lance deciding to leave town and lay low, yet two years later Vic is the dealer at the 1986 exchange where he is killed. The games don't show how he got back in.
+  - GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz): Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories
+  - GTABase - VCS mission 'Last Stand': https://gtabase.com/gta-vice-city-stories/missions/last-stand
+  - Grand Theft Wiki - 'Last Stand': https://www.grandtheftwiki.com/Last_Stand
+  - GTA Wiki (gta.wiki) - Victor Vance: https://gta.wiki/w/Vic_Vance
+  - Digit - GTA Recap #1: Vice City Stories and Vice City: https://www.digit.in/features/gaming/gta-recap-1-vice-city-stories-and-vice-city.html/amp/
+  - SVG - The endings of every GTA game explained: https://svg.com/374435/the-endings-of-every-gta-game-explained
+## Tommy Vercetti: The Inheritor
+
+- **C118**: Tommy Vercetti spent fifteen years in prison before 1986; in the finale Sonny calls him 'the Harwood Butcher' and says those fifteen years were his to spend.
+  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (Fandom) - Forelli Mafia Family: https://gta.fandom.com/wiki/Forelli_Mafia-Family
+  - Grand Theft Wiki - 'Keep Your Friends Close...' mission script: https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script
+- **C119**: In 1986 Sonny Forelli sends the newly released Tommy to Vice City to oversee a drug deal and expand the family's business south.
+  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+- **C163**: Sonny sends Tommy south to keep him away from Liberty City and to expand into the money being made there: 'Vice City is twenty-four carat gold these days.'
+  - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (gta.wiki) - 'In The Beginning...' walkthrough: https://gta.wiki/w/In_The_Beginning.../Walkthrough
+  - Grand Theft Wiki - Introduction (GTA VC)/Script: https://www.grandtheftwiki.com/Introduction_%28GTA_VC%29/Script
+- **C121**: While working for Diaz, Lance learns that Diaz's gang carried out the ambush; he and Tommy then turn on Diaz.
+  - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+- **C122**: Tommy and Lance storm Diaz's mansion on Starfish Island and kill him, and Tommy takes the mansion and Diaz's empire.
+  - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+  - GTA Wiki (gta.wiki) - Rub Out: https://gta.wiki/w/Rub_Out
+- **C135**: Real-estate developer Avery Carrington has Tommy, disguised as a Cuban gang member, kill the new Haitian ganglord at a funeral, starting a gang war to drive down property prices.
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+  - GTA Wiki (gta.wiki) - Avery Carrington: https://gta.wiki/w/Avery_Carrington
+  - GTA Wiki (gta.wiki) - Cuban-Haitian Gang War: https://gta.wiki/w/Cuban-Haitian_Gang_War
+  - Grand Theft Wiki - Missions in GTA Vice City: https://www.grandtheftwiki.com/GTA_Vice_City_Missions
+  - GTA: Vice City - Avery Carrington mission 'Two Bit Hit': Vice City mission 'Two Bit Hit' (Avery's briefing at his construction site)
+  - Grand Theft Wiki - 'Two Bit Hit': https://www.grandtheftwiki.com/Two_Bit_Hit
+  - GTABase - 'Two Bit Hit': https://www.gtabase.com/gta-vice-city/missions/two-bit-hit
+- **C159**: Avery's protégé Donald Love follows him with a notepad and writes down the gang-war tactic during 'Two Bit Hit'.
+  - GTA: Vice City - Avery Carrington mission 'Two Bit Hit': Vice City mission 'Two Bit Hit' (Avery's briefing at his construction site)
+  - GTABase - Donald Love (GTA Vice City): https://www.gtabase.com/gta-vice-city/characters/donald-love
+  - GTA Wiki (gta.wiki) - Donald Love: https://gta.wiki/w/Donald_Love
+  - WikiGTA - Donald Love: https://en.m.wikigta.org/wiki/Donald_Love
+- **C158**: In 'The Job', planned from his Malibu Club, Tommy's crew robs El Banco Corrupto Grande, a name that is Spanish for 'the big corrupt bank'.
+  - Grand Theft Wiki - El Banco Corrupto Grande: https://www.grandtheftwiki.com/El_Banco_Corrupto_Grande
+  - GTA Wiki (Fandom) - 'The Job': https://gta.fandom.com/wiki/The_Job
+  - Sportskeeda - A brief history of heists in the GTA series: https://www.sportskeeda.com/gta/a-brief-history-heists-gta-series
+  - GTA: Vice City - opening and 'The Job' (Malibu Club): Vice City: opening cutscene (airport, Rosenberg); Malibu Club mission 'The Job'
+- **C144**: Congressman Alex Shrub plans to ban the legal distribution of pornography to win puritan votes; Tommy, who has just bought a film studio, obtains incriminating photos of him in 'Martha's Mug Shot' to stop it.
+  - GTA Wiki (gta.wiki) - Alex Shrub: https://gta.wiki/w/Alex_Shrub
+  - GTA Wiki (gta.wiki) - Missions in GTA Vice City: https://gta.wiki/w/Missions_in_GTA_Vice_City
+  - Sportskeeda - 5 awesome GTA moments of Tommy Vercetti: https://www.sportskeeda.com/gta/5-awesome-gta-moments-tommy-vercetti
+  - GTA: Vice City - asset and side missions: 'Martha's Mug Shot' (film studio), 'Spilling the Beans' and 'Hit the Courier' (Print Works), 'Four Iron' and 'Demolition Man' (Avery)
+- **C145**: Tommy buys the Print Works, turns it into a counterfeiting operation by stealing printing plates from a courier ('Hit the Courier'), and plans to pay Sonny with fake money.
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+  - Grand Theft Wiki - Print Works: https://www.grandtheftwiki.com/Printworks
+  - GTA Wiki (gta.wiki) - 'Hit the Courier' / 'Spilling the Beans': https://gta.wiki/w/Hit_the_Courier
+  - GTA: Vice City - asset and side missions: 'Martha's Mug Shot' (film studio), 'Spilling the Beans' and 'Hit the Courier' (Print Works), 'Four Iron' and 'Demolition Man' (Avery)
+- **C148**: Tommy rises to become Vice City's major criminal power.
+  - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
+  - GTA Wiki (gta.wiki) - Grand Theft Auto: Vice City: https://gta.wiki/w/GTA:_Vice_City
+- **C123**: Sonny Forelli comes to Vice City to collect money he considers his; Lance reveals Tommy's plan to Sonny, and Tommy kills both of them in the final mission.
+  - GTA: Vice City - final mission 'Keep Your Friends Close...': Vice City, final story mission 'Keep Your Friends Close...' (Vercetti Estate)
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+  - Grand Theft Wiki - 'Keep Your Friends Close...' mission script: https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script
+  - GTA Wiki (gta.wiki) - 'Keep Your Friends Close...' transcript: https://gta.wiki/w/Keep_Your_Friends_Close.../Transcript
+- **C53**: By 1992 Tommy has sent Ken Rosenberg to rehab in San Andreas and will not take his calls.
+  - Grand Theft Wiki - Tommy Vercetti: https://www.grandtheftwiki.com/Vercetti
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - SVG - What happened to Tommy Vercetti after GTA: Vice City?: https://www.svg.com/2297619/what-happened-tommy-vercetti-after-gta-vice-city/
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C33**: Little is known about Tommy's life after 1986, and the games never return to him.
+  - Wikiwand (Wikipedia mirror) - Tommy Vercetti: https://wikiwand.com/en/articles/Tommy_Vercetti
+  - Grand Theft Wiki - Tommy Vercetti: https://www.grandtheftwiki.com/Vercetti
+  - SVG - What happened to Tommy Vercetti after GTA: Vice City?: https://www.svg.com/2297619/what-happened-tommy-vercetti-after-gta-vice-city/
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+## Carl Johnson: The One Who Came Home
+
+- **C07**: In 1992, after five years in Liberty City, Carl 'CJ' Johnson returns to Los Santos after his brother Sweet tells him their mother has been killed in a drive-by.
+  - Giant Bomb - Carl Johnson: https://giantbomb.com/carl-johnson/3005-329/
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - IMDb - Grand Theft Auto: San Andreas, plot synopsis: https://m.imdb.com/title/tt0383385/synopsis
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C08**: On his return, corrupt C.R.A.S.H. officers led by Frank Tenpenny pick CJ up, take his money and make it clear they are watching him.
+  - Codex Gamicus (Fandom) - Carl 'CJ' Johnson: https://gamicus.fandom.com/wiki/Carl_%22CJ%22_Johnson
+  - Writeups.org - Carl 'CJ' Johnson: https://www.writeups.org/carl-cj-johnson-gta-san-andreas/
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C34**: CJ finds fellow gang members dead and rival gangs dominating the city.
+  - IMDb - Grand Theft Auto: San Andreas, plot synopsis: https://m.imdb.com/title/tt0383385/synopsis
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C43**: The drive-by that killed CJ's mother was aimed at Sweet, and the getaway car was a green Sabre.
+  - Grand Theft Wiki - Plot in GTA San Andreas: https://www.grandtheftwiki.com/Plot_in_GTA_San_Andreas
+  - Sportskeeda - Which GTA game has the best ending?: https://sportskeeda.com/gta/which-gta-game-best-ending
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C44**: In 'The Green Sabre' CJ finds the car with Big Smoke and Ryder alongside Tenpenny, and Sweet is ambushed and arrested.
+  - Sportskeeda - 5 GTA San Andreas missions fundamental to the storyline: https://www.sportskeeda.com/gta/5-gta-san-andreas-missions-fundamental-storyline
+  - TV Tropes - Grand Theft Auto: San Andreas, tropes 0 to F: https://tvtropes.org/pmwiki/pmwiki.php/GrandTheftAutoSanAndreas/Tropes0ToF
+  - GTA Wiki (Fandom) - The Green Sabre (mission screenshots page): https://gta.fandom.com/wiki/File:TheGreenSabre-GTASA-SS12.png
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C35**: Two of CJ's oldest friends, Big Smoke and Ryder, have betrayed the Grove Street Families to side with Tenpenny and the Ballas.
+  - Sportskeeda - Which GTA game has the best ending?: https://sportskeeda.com/gta/which-gta-game-best-ending
+  - Sportskeeda - 4 missions from GTA San Andreas that have a sad ending: https://sportskeeda.com/gta/4-missions-gta-san-andreas-sad-ending
+  - GTA SA Wiki (Fandom) - Carl Johnson: https://gta-sa.fandom.com/wiki/Carl_Johnson,_CJ
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C36**: After that betrayal CJ is exiled from Los Santos and works across the rest of San Andreas.
+  - GTA Wiki (gta.wiki) - Carl Johnson (revision): https://gta.wiki/?diff=2309845
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C45**: Undercover government agent Mike Toreno gets Sweet released from prison in return for CJ's work.
+  - Grand Theft Wiki - Characters in GTA San Andreas: https://www.grandtheftwiki.com/GTA_San_Andreas_Characters
+  - Sportskeeda - 5 important GTA San Andreas missions that changed the storyline: https://www.sportskeeda.com/gta/5-important-gta-san-andreas-missions-changed-course-storyline
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C46**: CJ corners Ryder at Pier 69 in San Fierro and kills him.
+  - Sportskeeda - 4 missions from GTA San Andreas that have a sad ending: https://sportskeeda.com/gta/4-missions-gta-san-andreas-sad-ending
+  - Sportskeeda - A brief look at Ryder: https://www.sportskeeda.com/gta/who-s-ryder-gta-san-andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C09**: Outside Los Santos, CJ's rise runs through San Fierro and Las Venturas, including a casino heist with the Triads.
+  - Codex Gamicus (Fandom) - Carl 'CJ' Johnson: https://gamicus.fandom.com/wiki/Carl_%22CJ%22_Johnson
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C37**: Before the final mission, the Grove Street Families must win back gang territory in Los Santos.
+  - Supercheats - GTA San Andreas finale guide: https://supercheats.com/guides/grand-theft-auto-san-andreas/finale
+  - Grand Theft Wiki - End of the Line: https://www.grandtheftwiki.com/End_of_the_Line
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C38**: Los Santos riots after Tenpenny is acquitted.
+  - Grand Theft Wiki - Los Santos Riots: https://grandtheftwiki.com/Los_Santos_Riots
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C11**: In the final mission CJ kills Big Smoke; Tenpenny flees in a fire truck, crashes off a bridge over Grove Street and dies, and the riots end.
+  - GTA Wiki (gta.wiki) - End of the Line: https://gta.wiki/w/End_of_the_Line
+  - Wikipedia - Grand Theft Auto: San Andreas: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+  - Grand Theft Wiki - Los Santos Riots: https://grandtheftwiki.com/Los_Santos_Riots
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C12**: Big Smoke's last words: 'When I'm gone, everyone's gonna remember my name, BIG SMOKE!'
+  - Grand Theft Wiki - End of the Line/Script: https://www.grandtheftwiki.com/End_of_the_Line/Script
+  - GTA Wiki (gta.wiki) - End of the Line: https://gta.wiki/w/End_of_the_Line
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C13**: After the credits CJ is back on Grove Street; Rockstar has not returned to him since, and his later life is unknown.
+  - GTA Wiki (gta.wiki) - End of the Line: https://gta.wiki/w/End_of_the_Line
+  - Sportskeeda - What happened to CJ after GTA San Andreas?: https://www.sportskeeda.com/gta/what-happened-cj-gta-san-andreas
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+## Toni Cipriani: The Loyal Soldier
+
+- **C14**: In 1998 Toni Cipriani returns to Liberty City after four years abroad, laying low after killing a made man for the Leone family.
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTABase - Toni Cipriani: https://www.gtabase.com/gta-liberty-city-stories/characters/toni-cipriani
+  - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C15**: Toni returns to a war between the Leone, Sindacco and Forelli families, which Sicilian Mafia underboss Massimo Torini has been orchestrating.
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTA Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C47**: Toni's mother, unimpressed with him, puts a hit on her own son; it is called off once he is made.
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTA Wiki (gta.wiki) - Missions in GTA Liberty City Stories: https://gta.wiki/w/Missions_in_GTA_Liberty_City_Stories
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C48**: On Salvatore's orders Toni kills the Forelli-controlled mayor and campaigns for Donald Love, who loses to Miles O'Donovan; the new mayor has Salvatore arrested, and Toni keeps working for him in prison, posing as his lawyer.
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228
+  - Grand Theft Wiki - Characters in GTA Liberty City Stories: https://www.grandtheftwiki.com/Characters_in_GTA_Liberty_City_Stories
+  - Giant Bomb - Grand Theft Auto: Liberty City Stories: https://www.giantbomb.com/games/3030-6731/
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C16**: Toni kills Paulie Sindacco; when Torini kidnaps Mayor O'Donovan, Toni kills Torini at Portland Rock. The Leones become the city's dominant Mafia family and Toni becomes a capo.
+  - GTA Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228
+  - GTABase - Toni Cipriani: https://www.gtabase.com/gta-liberty-city-stories/characters/toni-cipriani
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C49**: After the rescue, Salvatore makes Mayor O'Donovan grant the Leone family protection.
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - Grand Theft Wiki - Characters in GTA Liberty City Stories: https://www.grandtheftwiki.com/Characters_in_GTA_Liberty_City_Stories
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+## Mike: The Forgotten One
+
+- **C18**: GTA Advance, a top-down Game Boy Advance game, is set in Liberty City in 2000, a year before GTA III, and is part of the 3D-universe canon.
+  - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
+- **C19**: Mike and his partner Vinnie have saved enough to leave Liberty City; Vinnie talks him into a few more jobs, then apparently dies, and Mike works for the city's criminals hunting his killer.
+  - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
+  - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
+  - TV Tropes - Grand Theft Auto Advance: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+- **C52**: GTA III characters including 8-Ball and Asuka Kasen reappear in GTA Advance.
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
+  - GTA Wiki (Fandom) - Yakuza (3D Universe): https://gta.fandom.com/wiki/Yakuza_(3D_Universe)
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C20**: Vinnie faked his death to leave with all their money and killed Jonnie and Cisco to hide the truth; Mike kills Vinnie and escapes Liberty City on Cisco's private jet.
+  - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
+  - TV Tropes - Grand Theft Auto Advance: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance
+  - Grand Theft Wiki - Protagonist: https://www.grandtheftwiki.com/Protagonist
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+- **C21**: In GTA Advance 8-Ball is injured and arrested; GTA III opens with 8-Ball in the prison convoy with Claude, both hands bandaged after an arrest.
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
+  - SVG - The endings of every GTA game explained: https://svg.com/374435/the-endings-of-every-gta-game-explained
+  - Grand Theft Wiki - Introduction (GTA III): https://www.grandtheftwiki.com/Introduction_(GTA_III)
+  - GTA Wiki (gta.wiki) - Introduction (GTA III): https://gta.wiki/w/Introduction_(GTA_III)
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C22**: Mike and GTA Advance are never directly referenced in later games.
+  - TV Tropes - Grand Theft Auto Advance: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance
+  - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+## Claude: The Silent One
+
+- **C39**: Claude does not speak in any of his appearances.
+  - Grand Theft Wiki - Claude: https://www.grandtheftwiki.com/Claude
+  - GamesRadar - Grand Theft Auto: Loose ends: https://www.gamesradar.com/grand-theft-auto-loose-ends/5
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C40**: After leaving San Andreas in 1992, Claude and Catalina spend years robbing banks across the country, mostly around Texas and New Mexico, before returning to Liberty City in 2001.
+  - Grand Theft Wiki - Fido (Claude's alias): https://www.grandtheftwiki.com/Fido
+  - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+  - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
+- **C23**: GTA III opens with Claude and Catalina robbing a bank in Liberty City; Catalina shoots Claude and leaves him to be arrested.
+  - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
+  - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
+  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C24**: Claude's prison convoy is ambushed by the Colombian Cartel on the Callahan Bridge; a bomb wrecks the bridge and Claude escapes with 8-Ball.
+  - Grand Theft Wiki - Introduction (GTA III): https://www.grandtheftwiki.com/Introduction_(GTA_III)
+  - GTA Wiki (gta.wiki) - Introduction (GTA III): https://gta.wiki/w/Introduction_(GTA_III)
+  - Giant Bomb - Grand Theft Auto III: https://giantbomb.com/wiki/Games/Grand_Theft_Auto_III
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C50**: Donald Love has Claude kill Yakuza co-leader Kenji Kasen while posing as the Cartel, to start a Yakuza-Cartel war that drives down property prices.
+  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+  - IMDb - Grand Theft Auto III, plot summary: https://www.imdb.com/title/tt0277723/plotsummary
+  - Giant Bomb - Grand Theft Auto III: https://giantbomb.com/wiki/Games/Grand_Theft_Auto_III
+  - GTA Wiki (Fandom) - Yakuza (3D Universe): https://gta.fandom.com/wiki/Yakuza_(3D_Universe)
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C162** *(interpretation)*: Avery's methods outlive Vice City: his protégé carries the criminal real-estate playbook into GTA III.
+  - WikiGTA - Donald Love: https://en.m.wikigta.org/wiki/Donald_Love
+  - Giant Bomb - Donald Love: https://giantbomb.com/wiki/Characters/Donald_Love
+- **C41**: Catalina and Miguel turn out to be leading the Colombian Cartel.
+  - GTA Wiki community (Fandom) - Grand Theft Auto III: https://community.fandom.com/wiki/c:gta:Grand_Theft_Auto_III
+  - Giant Bomb - Grand Theft Auto III: https://giantbomb.com/wiki/Games/Grand_Theft_Auto_III
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C26**: In 'The Exchange' Catalina holds Maria for $500,000; Claude destroys Catalina's helicopter, killing her, and rescues Maria; as they walk away Maria keeps talking until a gunshot is heard and the game ends.
+  - IMDb - Grand Theft Auto III, plot summary: https://www.imdb.com/title/tt0277723/plotsummary
+  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+  - Grand Theft Wiki - The Exchange (GTA III): https://www.grandtheftwiki.com/The_Exchange_(GTA_III)
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+- **C29**: Asked in 2011 whether Claude shot Maria, Rockstar answered: 'Some think he did, and some think he didn't.'
+  - GTAForums - copy of Rockstar's 'GTA III: Your Questions Answered - Part One' (Dec 15, 2011): https://gtaforums.com/topic/495759-gta-iii/
+  - iGrandTheftAuto - GTA III: Your Questions Answered (Part 1): https://www.igrandtheftauto.com/news/gtaiii/623/gta-iii-your-questions-answered-part-1/
+  - PowerUp Gaming - Did GTA 3's developer just settle its 25-year ending debate?: https://powerupgaming.co.uk/2026/10/25/did-gta-3-developer-just-settle-its-25-year-ending-debate/
+- **C28**: In a 2011 Newswire Q&A, Rockstar said of Claude: 'He certainly isn't dead. What else became of him, we don't know.'
+  - GTAForums - copy of Rockstar's 'GTA III: Your Questions Answered - Part One' (Dec 15, 2011): https://gtaforums.com/topic/495759-gta-iii/
+  - iGrandTheftAuto - GTA III: Your Questions Answered (Part 1): https://www.igrandtheftauto.com/news/gtaiii/623/gta-iii-your-questions-answered-part-1/
+  - GGRecon - 23 years later, GTA fans think they know what happened to Claude: https://www.ggrecon.com/articles/23-years-later-gta-fans-think-they-know-what-happened-to-claude/
+## What They Share
+
+- **C30** *(interpretation)*: Five of the six stories turn on a betrayal by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Vinnie fakes his death on Mike, and Catalina shoots Claude.
+  - Sportskeeda - Which GTA game has the best ending?: https://sportskeeda.com/gta/which-gta-game-best-ending
+  - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
+  - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
+  - GameSpot - GTA protagonists: https://gamespot.com/articles/gta-protagonists/1100-6486211/
+- **C42** *(interpretation)*: Toni is the exception: he stays loyal to the Leone family throughout.
+  - G2A News - All GTA protagonists ranked: https://www.g2a.com/news/features/all-gta-protagonists-ranked-from-worst-to-best/
+  - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228

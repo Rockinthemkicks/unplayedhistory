@@ -1,0 +1,2257 @@
+{
+  "title": "Every 3D-Era GTA Protagonist: How They Rose & What Happened After",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "Six criminals. One shared world. Seventeen years of story, from 1984 to 2001.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_six_chairs",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. Six empty chairs in a row in a dim interrogation-style room, a single hanging lamp, each chair with a different small object on its seat: a folded army cap, a gold wristwatch, a green bandana, a fedora, a set of car keys, a cracked leather glove. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "One of them dies in another's opening scene.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C120"
+      ],
+      "visuals": [
+        {
+          "id": "img_empty_case",
+          "kind": "illustration",
+          "prompt": "Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, scattered cash blown by the wind, distant flashing police lights. No people, no bodies."
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "One wins another's garage in a street race, and loses his girlfriend to him.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_race",
+          "kind": "illustration",
+          "prompt": "Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates."
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "And one gives jobs to a silent newcomer who will end up killing his boss.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C17",
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "img_envelope",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash and a single key pushed across the table, smoke from an ashtray. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "These are the protagonists of Grand Theft Auto's 3D era: how each of them rose, how each story ended, and what we know about what happened after.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v005",
+          "kind": "text_card",
+          "style": "title",
+          "heading": "EVERY 3D-ERA PROTAGONIST",
+          "lines": [
+            "How they rose & what happened after"
+          ],
+          "rows": [],
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "Full spoilers ahead for all six games. Nothing here spoils GTA VI.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Six Lives, One World",
+      "claim_ids": [
+        "C152"
+      ],
+      "visuals": [
+        {
+          "id": "v006",
+          "kind": "reuse",
+          "of": "img_six_chairs",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 7,
+      "narration": "Rockstar calls this world the 3D Universe. It began with Grand Theft Auto III and ended with Vice City Stories.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "One Universe",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v007",
+          "kind": "chapter_card"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "It is its own continuity. The top-down games before it and the HD games after it, GTA VI included, are separate worlds that reuse the same city names.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "One Universe",
+      "claim_ids": [
+        "C02",
+        "C103",
+        "C152"
+      ],
+      "visuals": [
+        {
+          "id": "v008",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THREE SEPARATE WORLDS",
+          "lines": [],
+          "rows": [
+            [
+              "2D UNIVERSE",
+              "the top-down originals"
+            ],
+            [
+              "3D UNIVERSE",
+              "this video"
+            ],
+            [
+              "HD UNIVERSE",
+              "GTA IV, V and VI"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "So we'll go in story order, not release order: 1984 and 1986 in Vice City, 1992 in San Andreas, then 1998, 2000 and 2001 in Liberty City.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "One Universe",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "v_timeline",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "STORY ORDER",
+          "lines": [],
+          "rows": [
+            [
+              "1984",
+              "Vice City Stories",
+              "1984"
+            ],
+            [
+              "1986",
+              "Vice City",
+              "1986"
+            ],
+            [
+              "1992",
+              "San Andreas",
+              "1992"
+            ],
+            [
+              "1998",
+              "Liberty City Stories",
+              "1998"
+            ],
+            [
+              "2000",
+              "GTA Advance",
+              "2000"
+            ],
+            [
+              "2001",
+              "GTA III",
+              "2001"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "Victor Vance is a corporal in the U.S. Army, stationed at Fort Baxter outside Vice City.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C110"
+      ],
+      "visuals": [
+        {
+          "id": "v010",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_base",
+          "kind": "illustration",
+          "prompt": "Calm, non-graphic. A fictional 1980s army base by a subtropical coast at dawn: chain-link fence, a guard tower, olive barracks, palm trees beyond, a single folded uniform on a footlocker in the foreground. No people, no insignia."
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "He's there for family. His brother Pete needs asthma medication, and Vic needs the money.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C131"
+      ],
+      "visuals": [
+        {
+          "id": "v012",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "VICTOR VANCE",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "Vice City Stories"
+            ],
+            [
+              "SET IN",
+              "1984, Vice City"
+            ],
+            [
+              "STARTED AS",
+              "Army corporal"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_base"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "His sergeant, Jerry Martinez, uses that. He makes Vic the middleman in a drug business on the base, then frames him, and Vic is dishonorably discharged.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C111"
+      ],
+      "visuals": [
+        {
+          "id": "img_discharge",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A drab 1980s army office desk: a discharge form with a red stamp (no legible words), a dog tag chain, a ceiling fan's shadow, harsh light through blinds. No people."
+        },
+        {
+          "id": "v014",
+          "kind": "reuse",
+          "of": "img_discharge",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "With nowhere else to go, Vic goes to work for a trailer-park gang boss. When that boss is killed, Vic takes over his businesses, and with his brother Lance the gang becomes the Vance Crime Family.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C153"
+      ],
+      "visuals": [
+        {
+          "id": "img_trailer",
+          "kind": "illustration",
+          "prompt": "Gritty, non-graphic. A run-down 1980s trailer park at the edge of a subtropical city at sunset: rusted trailers, a chain-link fence, a pickup truck, the neon skyline far behind. No people."
+        },
+        {
+          "id": "v016",
+          "kind": "reuse",
+          "of": "img_trailer",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "Vic keeps saying he wants out of the drug game. Every job pulls him deeper in.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C147"
+      ],
+      "visuals": [
+        {
+          "id": "v017",
+          "kind": "reuse",
+          "of": "img_trailer",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "Then Vic and Lance steal a load of cocaine from Martinez. It turns out to belong to the Mendez brothers, the most powerful drug kingpins in the city.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C112",
+        "C113"
+      ],
+      "visuals": [
+        {
+          "id": "img_tower",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A downtown 1980s office tower at night with a lit penthouse, seen from a dark parking lot, a stack of taped packages in an open car trunk in the foreground. No people, no text on the building."
+        },
+        {
+          "id": "v019",
+          "kind": "reuse",
+          "of": "img_tower",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "To turn the brothers against Martinez, Lance pastes the sergeant's photo onto a government ID and passes him off as a federal drug agent.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C141"
+      ],
+      "visuals": [
+        {
+          "id": "img_fake_id",
+          "kind": "illustration",
+          "prompt": "Close-up, playful but tense, non-graphic. A generic laminated ID card on a desk with a blank photo square, scissors, a glue stick and a cut-out portrait silhouette with no face details, under a desk lamp. No readable text."
+        },
+        {
+          "id": "v021",
+          "kind": "reuse",
+          "of": "img_fake_id",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "The brothers turn on the Vances, and the war that follows costs Vic dearly: Louise, the woman he loves, dies after the Mendez brothers kidnap her.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C115",
+        "C116",
+        "C150"
+      ],
+      "visuals": [
+        {
+          "id": "img_rain_window",
+          "kind": "illustration",
+          "prompt": "Somber, non-graphic. Rain on the window of a 1980s apartment at night, a single wilting flower in a glass on the sill, a downtown tower lit up in the distance. No people."
+        },
+        {
+          "id": "v023",
+          "kind": "reuse",
+          "of": "img_rain_window",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "In the final mission, Vic attacks the Mendez Building and kills Diego Mendez and Jerry Martinez on the roof.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C138"
+      ],
+      "visuals": [
+        {
+          "id": "img_rooftop",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic. A fictional 1980s downtown skyscraper rooftop at night seen from a distance, a military-style helicopter silhouette circling, searchlights, smoke drifting. No people visible."
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "Afterward, Lance suggests hiding the leftover cocaine to sell later. Vic's answer: I am not interested.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C165"
+      ],
+      "visuals": [
+        {
+          "id": "v025",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "“I AM NOT INTERESTED.”",
+          "lines": [
+            "VIC VANCE, 1984"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_rooftop"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Vic and Lance agree to leave town and lay low.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C132"
+      ],
+      "visuals": [
+        {
+          "id": "v026",
+          "kind": "reuse",
+          "of": "img_rain_window",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "What happened after? Two years later, Vic is the dealer at a drug deal in Vice City, and he's killed in the ambush that opens the next game. The games never show how he got back in.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Victor Vance: The Soldier",
+      "claim_ids": [
+        "C132",
+        "C120"
+      ],
+      "visuals": [
+        {
+          "id": "v027",
+          "kind": "reuse",
+          "of": "img_empty_case",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v028",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "KILLED, 1986",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_empty_case"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 22,
+      "narration": "Tommy Vercetti has spent fifteen years in prison.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C118"
+      ],
+      "visuals": [
+        {
+          "id": "v029",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_release",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. A 1980s prison release: a steel gate opening onto a grey northern street, a paper bag of belongings on a bench, a cold sky. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "In 1986, his old boss Sonny Forelli sends him to Vice City to oversee a drug deal and expand the family's business south.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C119"
+      ],
+      "visuals": [
+        {
+          "id": "v031",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "TOMMY VERCETTI",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "Vice City"
+            ],
+            [
+              "SET IN",
+              "1986, Vice City"
+            ],
+            [
+              "STARTED AS",
+              "Mob soldier, just out of prison"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_release"
+        },
+        {
+          "id": "v032",
+          "kind": "reuse",
+          "of": "img_release",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "As Sonny puts it: Vice City is twenty-four carat gold these days.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C163"
+      ],
+      "visuals": [
+        {
+          "id": "v033",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "“TWENTY-FOUR CARAT GOLD.”",
+          "lines": [
+            "SONNY FORELLI, 1986"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_release"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "That's the deal where Vic Vance dies. It's ambushed, and the money and the cocaine are gone.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C120"
+      ],
+      "visuals": [
+        {
+          "id": "v034",
+          "kind": "reuse",
+          "of": "img_empty_case",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "Working with Lance Vance, Vic's brother, Tommy learns that Ricardo Diaz's gang carried out the ambush.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C121"
+      ],
+      "visuals": [
+        {
+          "id": "img_mansion",
+          "kind": "illustration",
+          "prompt": "Lavish, tense, non-graphic. The grand marble foyer of a fictional 1980s island mansion at night, a sweeping double staircase, gold fixtures, a chandelier, palm shadows on the walls. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "Tommy and Lance storm Diaz's mansion and kill him, and Tommy takes the mansion and Diaz's empire.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C122"
+      ],
+      "visuals": [
+        {
+          "id": "v036",
+          "kind": "reuse",
+          "of": "img_mansion",
+          "motion": "zoom_to:0.5,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "Along the way, a real-estate developer named Avery Carrington has him start a gang war at a funeral, just to drive property prices down. Avery's young protégé, Donald Love, takes notes.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C135",
+        "C159"
+      ],
+      "visuals": [
+        {
+          "id": "img_funeral",
+          "kind": "illustration",
+          "prompt": "Somber, non-graphic. A 1980s cemetery under palm trees at noon, mourners' umbrellas abandoned on the grass, a small open notebook and pen left on a bench in the foreground. No people."
+        },
+        {
+          "id": "v038",
+          "kind": "reuse",
+          "of": "img_funeral",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "His crew robs a bank called El Banco Corrupto Grande, which means the big corrupt bank.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C158"
+      ],
+      "visuals": [
+        {
+          "id": "v039",
+          "kind": "text_card",
+          "style": "title",
+          "heading": "EL BANCO CORRUPTO GRANDE",
+          "lines": [
+            "“the big corrupt bank”"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_print"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "From there he builds an empire of his own, from a film studio to a print works turning out fake money.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C144",
+        "C145",
+        "C148"
+      ],
+      "visuals": [
+        {
+          "id": "img_print",
+          "kind": "illustration",
+          "prompt": "Neon, energetic, non-graphic. A 1980s print shop at night, a press spitting out sheets of generic green banknotes with no real designs or text, stacks of cash, pink neon light through a window. No people."
+        },
+        {
+          "id": "v041",
+          "kind": "reuse",
+          "of": "img_print",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "When Sonny comes to collect, Lance betrays Tommy. Tommy kills them both and ends 1986 as the most powerful man in Vice City.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C123",
+        "C148"
+      ],
+      "visuals": [
+        {
+          "id": "v042",
+          "kind": "reuse",
+          "of": "img_mansion",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v043",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "1986: THE TOP",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_mansion"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "What happened after? Very little is shown. By 1992 he has sent his lawyer, Ken Rosenberg, to rehab in San Andreas, and he won't take Ken's calls.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C53"
+      ],
+      "visuals": [
+        {
+          "id": "img_payphone",
+          "kind": "illustration",
+          "prompt": "Lonely, non-graphic. A desert payphone outside a small 1990s rehab clinic at dusk, the receiver dangling off its hook, long shadows, heat haze. No people."
+        },
+        {
+          "id": "v045",
+          "kind": "reuse",
+          "of": "img_payphone",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "The games never return to him. As far as anyone knows, he's still out there.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Tommy Vercetti: The Inheritor",
+      "claim_ids": [
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v046",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "FATE: UNKNOWN",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_payphone"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 34,
+      "narration": "In 1992, Carl Johnson gets a call from his brother Sweet: their mother has been killed in a drive-by.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v047",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_culdesac",
+          "kind": "illustration",
+          "prompt": "Warm but somber, non-graphic. A modest early-1990s suburban cul-de-sac in a sunny West Coast city at golden hour, small houses with chain-link fences, a single bunch of flowers on a front porch step. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "CJ has spent five years in Liberty City. He comes home to Los Santos for the funeral.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v049",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "CARL JOHNSON",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "San Andreas"
+            ],
+            [
+              "SET IN",
+              "1992, Los Santos"
+            ],
+            [
+              "STARTED AS",
+              "A gang member who left"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_culdesac"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "Before he reaches home, corrupt officers from the C.R.A.S.H. unit, led by Frank Tenpenny, pick him up, take his money and make it clear they're watching him.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_squadcar",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. The back seat of an early-1990s unmarked police car at night, seen through the rear window: a city street rolling past, a cheap badge on the dashboard with no insignia, an empty wallet on the seat. No people."
+        },
+        {
+          "id": "v051",
+          "kind": "reuse",
+          "of": "img_squadcar",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "He finds friends dead and rival gangs running the neighborhood.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "v052",
+          "kind": "reuse",
+          "of": "img_culdesac",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "The drive-by that killed his mother was meant for Sweet. The getaway car was a green Sabre.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C43"
+      ],
+      "visuals": [
+        {
+          "id": "img_sabre",
+          "kind": "illustration",
+          "prompt": "Ominous, non-graphic. A dark green early-1970s-style muscle car parked half inside a dim garage at dusk, its headlights off, a single bare bulb overhead. No logos, no readable plates, no people."
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "When CJ finally finds that car, Big Smoke and Ryder, two of his oldest friends, are standing beside Tenpenny. Sweet is ambushed and arrested.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C44",
+        "C35"
+      ],
+      "visuals": [
+        {
+          "id": "v054",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE BETRAYAL",
+          "lines": [],
+          "rows": [
+            [
+              "BIG SMOKE",
+              "childhood friend"
+            ],
+            [
+              "RYDER",
+              "childhood friend"
+            ],
+            [
+              "SIDED WITH",
+              "Tenpenny and the Ballas"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_squadcar"
+        },
+        {
+          "id": "v055",
+          "kind": "reuse",
+          "of": "img_squadcar",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "CJ is forced out of Los Santos, and his rise happens across the rest of San Andreas.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "img_highway",
+          "kind": "illustration",
+          "prompt": "Wide, hopeful, non-graphic. A long early-1990s desert highway at dawn leading toward a distant hilly bay city with a large suspension bridge, an old car's taillights heading away. No people visible."
+        }
+      ]
+    },
+    {
+      "scene_number": 41,
+      "narration": "A government agent named Mike Toreno promises to get Sweet out of prison, if CJ works for him.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C45"
+      ],
+      "visuals": [
+        {
+          "id": "v057",
+          "kind": "reuse",
+          "of": "img_squadcar",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 42,
+      "narration": "In San Fierro, CJ corners Ryder at Pier 69 and kills him.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C46"
+      ],
+      "visuals": [
+        {
+          "id": "img_pier69",
+          "kind": "illustration",
+          "prompt": "Foggy, non-graphic. A wooden pier on a hilly bay city's waterfront at night in fog, a lone forklift and stacked crates, a suspension bridge glowing in the distance. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 43,
+      "narration": "He also wins a garage in a street race. Its owner is a silent racer named Claude, nine years before GTA III, and Claude's new girlfriend Catalina leaves CJ to go east with him.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "v059",
+          "kind": "reuse",
+          "of": "img_race",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v060",
+          "kind": "reuse",
+          "of": "img_race",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 44,
+      "narration": "In Las Venturas, he pulls off a casino heist with the Triads.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_casino",
+          "kind": "illustration",
+          "prompt": "Glittering, non-graphic. A fictional early-1990s desert casino strip at night, a generic casino tower with abstract lights and no readable signs, a vault door glinting in the foreground. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 45,
+      "narration": "Toreno keeps his word. Sweet is released, and the brothers take Grove Street's territory back.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C45",
+        "C37"
+      ],
+      "visuals": [
+        {
+          "id": "v062",
+          "kind": "reuse",
+          "of": "img_culdesac",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 46,
+      "narration": "When Tenpenny is acquitted in court, the city erupts in riots.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C38"
+      ],
+      "visuals": [
+        {
+          "id": "img_riot",
+          "kind": "illustration",
+          "prompt": "Chaotic, non-graphic. Smoke over an early-1990s city skyline at dusk, a burning car far in the distance, helicopters with searchlights, an empty street in the foreground littered with debris. No people visible."
+        }
+      ]
+    },
+    {
+      "scene_number": 47,
+      "narration": "In the final mission, CJ kills Big Smoke, who dies insisting that everyone will remember his name.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C11",
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "v064",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "“EVERYONE'S GONNA REMEMBER MY NAME.”",
+          "lines": [
+            "BIG SMOKE, 1992"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_riot"
+        }
+      ]
+    },
+    {
+      "scene_number": 48,
+      "narration": "Tenpenny flees in a fire truck, crashes off a bridge over Grove Street, and dies there. The riots end.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "v065",
+          "kind": "reuse",
+          "of": "img_riot",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 49,
+      "narration": "After the credits, CJ is back on Grove Street. Rockstar has never shown him again.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Carl Johnson: The One Who Came Home",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "v066",
+          "kind": "reuse",
+          "of": "img_culdesac",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v067",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "HOME",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_culdesac"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 50,
+      "narration": "Six years later, on the other side of the country, Toni Cipriani comes home to Liberty City.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C14",
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "v068",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_pier",
+          "kind": "illustration",
+          "prompt": "Cold, moody, non-graphic. Fictional East Coast American city of the late 1990s: brick tenements, elevated rail, wet streets, sodium streetlights, a ferry arriving at a foggy pier at dawn, a single suitcase on the dock. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 51,
+      "narration": "He's been gone four years, laying low abroad after killing a made man for the Leone family.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "v070",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "TONI CIPRIANI",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "Liberty City Stories"
+            ],
+            [
+              "SET IN",
+              "1998, Liberty City"
+            ],
+            [
+              "STARTED AS",
+              "Mob soldier in hiding"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_pier"
+        }
+      ]
+    },
+    {
+      "scene_number": 52,
+      "narration": "He returns to a three-way war between the Leones and two rival families, the Sindaccos and the Forellis.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "v071",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE WAR, 1998",
+          "lines": [],
+          "rows": [
+            [
+              "LEONE",
+              "Toni's family"
+            ],
+            [
+              "SINDACCO",
+              "rival family"
+            ],
+            [
+              "FORELLI",
+              "rival family"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_pier"
+        }
+      ]
+    },
+    {
+      "scene_number": 53,
+      "narration": "His own mother is so unimpressed with him that she puts a hit on her son. She only calls it off once he's made.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C47"
+      ],
+      "visuals": [
+        {
+          "id": "img_ma_kitchen",
+          "kind": "illustration",
+          "prompt": "Darkly comic, non-graphic. A small Italian restaurant kitchen in the late 1990s, a pot simmering on the stove, a rolling pin and a framed family photo turned face-down on the counter. No people."
+        },
+        {
+          "id": "v073",
+          "kind": "reuse",
+          "of": "img_ma_kitchen",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 54,
+      "narration": "On Salvatore's orders he kills the mayor, who is in the Forellis' pocket, and campaigns for the Leones' candidate, Donald Love.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C48"
+      ],
+      "visuals": [
+        {
+          "id": "img_campaign",
+          "kind": "illustration",
+          "prompt": "Retro, non-graphic. Late-1990s election campaign posters peeling on a brick wall at night with abstract shapes instead of faces or words, confetti in a puddle, a campaign van parked below. No people, no readable text."
+        },
+        {
+          "id": "v075",
+          "kind": "reuse",
+          "of": "img_campaign",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 55,
+      "narration": "Love loses, and the new mayor has Salvatore arrested. Toni keeps taking orders anyway, visiting him in prison posing as his lawyer.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C48"
+      ],
+      "visuals": [
+        {
+          "id": "v076",
+          "kind": "reuse",
+          "of": "img_campaign",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v077",
+          "kind": "reuse",
+          "of": "img_campaign",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 56,
+      "narration": "He also kills Paulie Sindacco, the head of a rival family.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v078",
+          "kind": "reuse",
+          "of": "img_envelope",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 57,
+      "narration": "Behind the whole war is the Sicilian Mafia. Its underboss, Massimo Torini, has been setting the families against each other.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_chess",
+          "kind": "illustration",
+          "prompt": "Shadowy, non-graphic. A grand old-world office at night with heavy curtains, a chessboard mid-game on a desk, three pieces knocked over, a single lamp. No people."
+        },
+        {
+          "id": "v080",
+          "kind": "reuse",
+          "of": "img_chess",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 58,
+      "narration": "When Torini kidnaps the mayor, Toni chases him to the lighthouse on Portland Rock and kills him.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_lighthouse",
+          "kind": "illustration",
+          "prompt": "Stormy, dramatic, non-graphic. A small rocky island with a lighthouse in a dark harbour at night, its beam cutting through rain, a speedboat wake heading toward it. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 59,
+      "narration": "The rescued mayor has to grant the Leones protection.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C49"
+      ],
+      "visuals": [
+        {
+          "id": "v082",
+          "kind": "reuse",
+          "of": "img_lighthouse",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 60,
+      "narration": "The Leones come out as the city's dominant Mafia family, and Toni is made a capo.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v083",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "MADE CAPO",
+          "lines": [
+            "LIBERTY CITY, 1998"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_chess"
+        }
+      ]
+    },
+    {
+      "scene_number": 61,
+      "narration": "What happened after? Three years later, in GTA III, Toni is still a Leone capo, older and heavier, and he's giving jobs to a newcomer named Claude.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "v084",
+          "kind": "reuse",
+          "of": "img_envelope",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v085",
+          "kind": "reuse",
+          "of": "img_envelope",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 62,
+      "narration": "That's the last we see of him. By the end of GTA III, the Leone family's fate is unknown.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Toni Cipriani: The Loyal Soldier",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "v086",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "LAST SEEN, 2001",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_envelope"
+        },
+        {
+          "id": "v087",
+          "kind": "reuse",
+          "of": "img_envelope",
+          "motion": "pan_right"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 63,
+      "narration": "Mike's game, Grand Theft Auto Advance, was a top-down game for the Game Boy Advance. It still belongs to the 3D Universe, set in Liberty City in 2000, a year before GTA III.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "v088",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_topdown",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A top-down view of a fictional late-1990s city block at night drawn like a vintage pixel-art map, with tiny cars and streetlights and no text or logos."
+        }
+      ]
+    },
+    {
+      "scene_number": 64,
+      "narration": "Mike is a small-time criminal. He and his partner Vinnie have saved enough money to leave the city for good.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "v090",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "MIKE",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "GTA Advance"
+            ],
+            [
+              "SET IN",
+              "2000, Liberty City"
+            ],
+            [
+              "STARTED AS",
+              "Small-time criminal"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_topdown"
+        },
+        {
+          "id": "v091",
+          "kind": "reuse",
+          "of": "img_topdown",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 65,
+      "narration": "Vinnie talks him into a few more jobs first. Then Vinnie appears to be killed, and Mike goes to work for the city's criminals, hunting whoever did it.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_burned_car",
+          "kind": "illustration",
+          "prompt": "Somber, non-graphic. A burned-out late-1990s car in an empty Liberty City parking lot at dawn, smoke still rising, a single duffel bag left on the ground nearby. No people, no bodies."
+        },
+        {
+          "id": "v093",
+          "kind": "reuse",
+          "of": "img_burned_car",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 66,
+      "narration": "Familiar faces show up along the way, including the bomb maker 8-Ball and Asuka Kasen of the Yakuza.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C52"
+      ],
+      "visuals": [
+        {
+          "id": "v094",
+          "kind": "reuse",
+          "of": "img_topdown",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 67,
+      "narration": "The truth is worse. Vinnie faked his death to run off with all their money, and killed people to keep Mike from finding out.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "v095",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "WHAT VINNIE DID",
+          "lines": [],
+          "rows": [
+            [
+              "FAKED",
+              "his own death"
+            ],
+            [
+              "TOOK",
+              "all their money"
+            ],
+            [
+              "KILLED",
+              "to keep it hidden"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_burned_car"
+        },
+        {
+          "id": "v096",
+          "kind": "reuse",
+          "of": "img_burned_car",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 68,
+      "narration": "Mike kills Vinnie and escapes Liberty City on a cartel boss's private jet.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_jet",
+          "kind": "illustration",
+          "prompt": "Bittersweet, non-graphic. A small private jet taking off from a fictional city airport at sunrise, the skyline behind it, a lone duffel bag left on the tarmac. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 69,
+      "narration": "One loose thread: Mike's ally 8-Ball ends the game injured and arrested. A year later, GTA III opens with 8-Ball in a prison van, both hands bandaged, sitting next to Claude.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_van",
+          "kind": "illustration",
+          "prompt": "Gritty, non-graphic. The inside of a late-1990s police prison van at night, two empty benches, a pair of handcuffs on one, a roll of white bandage on the other, rain on the small barred window. No people."
+        },
+        {
+          "id": "v099",
+          "kind": "reuse",
+          "of": "img_van",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 70,
+      "narration": "Mike himself is never mentioned again.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Mike: The Forgotten One",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "v100",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "ESCAPED",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_jet"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 71,
+      "narration": "Claude never says a word.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C39"
+      ],
+      "visuals": [
+        {
+          "id": "v101",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_bridge",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. An anonymous man seen only from behind as a dark silhouette, standing at the edge of a broken bridge at night, rain, city lights across the water. No face, no recognisable clothing details."
+        }
+      ]
+    },
+    {
+      "scene_number": 72,
+      "narration": "After leaving San Andreas with Catalina in 1992, he spends years robbing banks with her across the country.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C40"
+      ],
+      "visuals": [
+        {
+          "id": "v103",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "CLAUDE",
+          "lines": [],
+          "rows": [
+            [
+              "GAME",
+              "GTA III"
+            ],
+            [
+              "SET IN",
+              "2001, Liberty City"
+            ],
+            [
+              "STARTED AS",
+              "Bank robber"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_bridge"
+        }
+      ]
+    },
+    {
+      "scene_number": 73,
+      "narration": "In 2001 they hit a bank in Liberty City. On the way out, Catalina shoots him and leaves him for the police.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "img_alley",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a getaway car's taillights disappearing around the corner. No people."
+        },
+        {
+          "id": "v105",
+          "kind": "reuse",
+          "of": "img_alley",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 74,
+      "narration": "On the way to prison, his convoy is ambushed on the Callahan Bridge. A bomb wrecks the bridge, and Claude escapes with a fellow prisoner, 8-Ball.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "v106",
+          "kind": "reuse",
+          "of": "img_van",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v107",
+          "kind": "reuse",
+          "of": "img_bridge",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 75,
+      "narration": "8-Ball gets him work with the Leone family, and he rises fast.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "v108",
+          "kind": "reuse",
+          "of": "img_envelope",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 76,
+      "narration": "Then Don Salvatore Leone turns on him, and Salvatore's wife Maria saves his life.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "v109",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "CLAUDE'S BOSSES",
+          "lines": [],
+          "rows": [
+            [
+              "LEONE FAMILY",
+              "turned on him"
+            ],
+            [
+              "THE YAKUZA",
+              "next employer"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_bridge"
+        }
+      ]
+    },
+    {
+      "scene_number": 77,
+      "narration": "Claude goes to work for the Yakuza. His first job for them is killing Salvatore.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "img_condo",
+          "kind": "illustration",
+          "prompt": "Sleek, non-graphic. A modern 2001 high-rise condo terrace at night overlooking a fictional East Coast city, a katana on a stand and a single paper lantern. No people."
+        }
+      ]
+    },
+    {
+      "scene_number": 78,
+      "narration": "Then a media and real-estate mogul named Donald Love hires him to kill Asuka's brother Kenji while posing as the Cartel, so the two gangs go to war and property prices fall.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C50"
+      ],
+      "visuals": [
+        {
+          "id": "v111",
+          "kind": "reuse",
+          "of": "img_funeral",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v112",
+          "kind": "reuse",
+          "of": "img_funeral",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 79,
+      "narration": "It's the trick Love watched Avery Carrington use in Vice City fifteen years earlier. The apprentice learned his lesson.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C162",
+        "C159"
+      ],
+      "visuals": [
+        {
+          "id": "v113",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE SAME PLAYBOOK",
+          "lines": [],
+          "rows": [
+            [
+              "1986, VICE CITY",
+              "Avery starts a gang war"
+            ],
+            [
+              "2001, LIBERTY CITY",
+              "Love starts a gang war"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_funeral"
+        }
+      ]
+    },
+    {
+      "scene_number": 80,
+      "narration": "And the trail leads back to Catalina, who is now running the Colombian Cartel.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C41"
+      ],
+      "visuals": [
+        {
+          "id": "v114",
+          "kind": "reuse",
+          "of": "img_alley",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 81,
+      "narration": "In the final mission, she holds Maria and demands half a million dollars.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_dam",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic. A huge concrete dam at night with floodlights, a helicopter silhouette rising from the top, a briefcase on the ground in the foreground. No people visible."
+        }
+      ]
+    },
+    {
+      "scene_number": 82,
+      "narration": "Claude brings down her helicopter, killing her, and rescues Maria.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v116",
+          "kind": "reuse",
+          "of": "img_dam",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 83,
+      "narration": "As they walk away, Maria starts complaining. A gunshot. Black screen.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v117",
+          "kind": "reuse",
+          "of": "img_dam",
+          "motion": "zoom_to:0.5,0.7,0.6"
+        }
+      ],
+      "pause_after": 1.5
+    },
+    {
+      "scene_number": 84,
+      "narration": "Asked in 2011 whether Claude shot her, Rockstar said: some think he did, and some think he didn't.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "v118",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "“SOME THINK HE DID, AND SOME THINK HE DIDN'T.”",
+          "lines": [
+            "ROCKSTAR, 2011"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_dam"
+        }
+      ]
+    },
+    {
+      "scene_number": 85,
+      "narration": "Asked whether Claude survived, they were clearer: he certainly isn't dead. What else became of him, they don't know.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Claude: The Silent One",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "v119",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "ALIVE. WHEREABOUTS UNKNOWN.",
+          "lines": [
+            ""
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_bridge"
+        },
+        {
+          "id": "v120",
+          "kind": "reuse",
+          "of": "img_bridge",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ],
+      "pause_after": 0.8
+    },
+    {
+      "scene_number": 86,
+      "narration": "Five of these six stories turn on a betrayal by someone close.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v121",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v122",
+          "kind": "reuse",
+          "of": "img_six_chairs",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 87,
+      "narration": "A sergeant framed Vic. Lance turned on Tommy. Big Smoke and Ryder turned on CJ. Vinnie faked his death on Mike. Catalina shot Claude.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v123",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "BETRAYED BY",
+          "lines": [],
+          "rows": [
+            [
+              "VIC",
+              "his sergeant",
+              "sergeant"
+            ],
+            [
+              "TOMMY",
+              "Lance",
+              "Lance"
+            ],
+            [
+              "CJ",
+              "Big Smoke and Ryder",
+              "Ryder"
+            ],
+            [
+              "MIKE",
+              "Vinnie",
+              "Vinnie"
+            ],
+            [
+              "CLAUDE",
+              "Catalina",
+              "Catalina"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_six_chairs"
+        },
+        {
+          "id": "v124",
+          "kind": "reuse",
+          "of": "img_six_chairs",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 88,
+      "narration": "Toni is the exception. He stays loyal to his family the whole way.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C42"
+      ],
+      "visuals": [
+        {
+          "id": "v125",
+          "kind": "reuse",
+          "of": "img_chess",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 89,
+      "narration": "And only one of them is shown dying: Vic, in the first minutes of Vice City.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C120"
+      ],
+      "visuals": [
+        {
+          "id": "v126",
+          "kind": "reuse",
+          "of": "img_empty_case",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 90,
+      "narration": "The rest simply walk out of their stories. Tommy stops answering calls, CJ stays on Grove Street, Toni fades from view, Mike flies away, and Claude walks off after a gunshot.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C33",
+        "C13",
+        "C17",
+        "C20",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v127",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "LAST SEEN",
+          "lines": [],
+          "rows": [
+            [
+              "VIC",
+              "killed, 1986"
+            ],
+            [
+              "TOMMY",
+              "not taking calls"
+            ],
+            [
+              "CJ",
+              "Grove Street"
+            ],
+            [
+              "TONI",
+              "a capo, 2001"
+            ],
+            [
+              "MIKE",
+              "on a jet out"
+            ],
+            [
+              "CLAUDE",
+              "alive, whereabouts unknown"
+            ]
+          ],
+          "motion": "none",
+          "reveal": true,
+          "bg_of": "img_six_chairs"
+        },
+        {
+          "id": "v128",
+          "kind": "reuse",
+          "of": "img_six_chairs",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 91,
+      "narration": "After 2001, the 3D Universe ended there. Rockstar's next games started a new world from scratch.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v129",
+          "kind": "reuse",
+          "of": "img_bridge",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 92,
+      "narration": "Which of the six got the best ending? Tell us in the comments.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "What They Share",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v130",
+          "kind": "text_card",
+          "style": "title",
+          "heading": "UNPLAYED HISTORY",
+          "lines": [
+            "Sources for every claim are linked in the description."
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_six_chairs"
+        }
+      ],
+      "pause_after": 4.0
+    }
+  ],
+  "status": "DRAFT for owner review (2026-12-01) - not approved"
+}
