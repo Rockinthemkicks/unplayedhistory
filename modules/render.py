@@ -282,6 +282,20 @@ def normalize_loudness(path, target):
                description="normalize loudness")
     os.replace(tmp, path)
     out = measure_loudness(path)
+    # loudnorm's linear mode quietly stops short when peaks sit near the ceiling (episode 2: -16.75 LUFS for a
+    # -14 target). Only in that case, close the gap with gain plus the same gentle limiter, re-measuring each time.
+    limit = 10 ** ((tp - 1.5) / 20)
+    for _ in range(3):
+        short = i - out["integrated_lufs"]
+        if short <= 0.3:
+            break
+        tmp = path + ".fix.mp4"
+        run_ffmpeg(["-i", path, "-map", "0:v", "-map", "0:a", "-c:v", "copy",
+                    "-af", f"volume={short:.2f}dB,alimiter=limit={limit:.4f}:attack=5:release=60:level=false",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp],
+                   description="close the loudness gap with a limiter")
+        os.replace(tmp, path)
+        out = measure_loudness(path)
     over = out["true_peak_dbtp"] - tp
     if over > 0.05:
         # encoding can add small inter-sample overs; trim just enough to stay under the peak ceiling

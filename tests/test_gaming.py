@@ -736,3 +736,18 @@ def test_loudness_reaches_target_when_peaks_limit_linear_gain(tmp_path):
     assert before["true_peak_dbtp"] + (-14 - before["integrated_lufs"]) > -1.5   # linear gain alone can't get there
     after = normalize_loudness(f, {"integrated_lufs": -14, "true_peak_dbtp": -1.5, "lra": 11})
     assert abs(after["integrated_lufs"] + 14) <= 1.0 and after["true_peak_dbtp"] <= -1.4
+
+
+def test_loudness_closes_gap_when_loudnorm_stops_short(tmp_path):
+    # quiet speech-like bed with sharp near-full-scale clicks: the limiter + linear loudnorm path alone ended
+    # ~1.3 LU short here (episode 2 ended 2.75 LU short); the correction pass must close the gap
+    from modules.render import measure_loudness, normalize_loudness
+    wav, f = str(tmp_path / "a.wav"), str(tmp_path / "a.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i",
+                    "anoisesrc=color=pink:amplitude=0.05:d=30,volume='if(lt(mod(t,3),1.5),1,0.15)':eval=frame",
+                    "-f", "lavfi", "-i", "aevalsrc='0.98*sin(2*PI*900*t)*lt(mod(t,4),0.004)':d=30",
+                    "-filter_complex", "[0][1]amix=inputs=2:normalize=0", "-ar", "48000", wav], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=black:s=160x90:d=30", "-i", wav,
+                    "-shortest", "-c:v", "libx264", "-c:a", "aac", "-b:a", "192k", f], check=True)
+    after = normalize_loudness(f, {"integrated_lufs": -14, "true_peak_dbtp": -1.5, "lra": 11})
+    assert abs(after["integrated_lufs"] + 14) <= 0.5 and after["true_peak_dbtp"] <= -1.4
