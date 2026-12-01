@@ -103,7 +103,7 @@
       "id": "ch06",
       "title": "Toni Cipriani: The Loyal Soldier",
       "purpose": "1998. The man who stayed loyal.",
-      "target_words": 240,
+      "target_words": 270,
       "claim_ids": [
         "C03",
         "C14",
@@ -112,28 +112,32 @@
         "C17",
         "C47",
         "C48",
-        "C49"
+        "C49",
+        "C54",
+        "C55",
+        "C58"
       ]
     },
     {
       "id": "ch07",
       "title": "Mike: The Forgotten One",
       "purpose": "2000. The man who got out.",
-      "target_words": 180,
+      "target_words": 200,
       "claim_ids": [
         "C18",
         "C19",
         "C20",
         "C21",
         "C22",
-        "C52"
+        "C52",
+        "C56"
       ]
     },
     {
       "id": "ch08",
       "title": "Claude: The Silent One",
       "purpose": "2001. The man who never spoke.",
-      "target_words": 250,
+      "target_words": 280,
       "claim_ids": [
         "C23",
         "C24",
@@ -145,6 +149,7 @@
         "C40",
         "C41",
         "C50",
+        "C57",
         "C159",
         "C162"
       ]
@@ -153,7 +158,7 @@
       "id": "ch09",
       "title": "What They Share",
       "purpose": "The pattern across six lives.",
-      "target_words": 125,
+      "target_words": 140,
       "claim_ids": [
         "C01",
         "C02",
@@ -164,6 +169,7 @@
         "C30",
         "C33",
         "C42",
+        "C47",
         "C120"
       ]
     }

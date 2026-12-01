@@ -26,6 +26,7 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Sportskeeda - Looking at the backstory of the three GTA trilogy protagonists: https://www.sportskeeda.com/gta/looking-backstory-three-gta-trilogy-protagonists
   - Grand Theft Wiki - Protagonist: https://www.grandtheftwiki.com/Protagonist
   - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
+  - GTA Wiki (gta.wiki) - Farewell, My Love... (with transcript): https://gta.wiki/w/Farewell,_My_Love...
   - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
   - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
 - **C17**: In GTA III (2001) Toni is still a Leone capo, older and heavier, and gives work to Claude; at the end of GTA III the Leone family's fate is unknown.
@@ -123,20 +124,20 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - SVG - The endings of every GTA game explained: https://svg.com/374435/the-endings-of-every-gta-game-explained
 ## Tommy Vercetti: The Inheritor
 
-- **C118**: Tommy Vercetti spent fifteen years in prison before 1986; in the finale Sonny calls him 'the Harwood Butcher' and says those fifteen years were his to spend.
-  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
-  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
-  - GTA Wiki (Fandom) - Forelli Mafia Family: https://gta.fandom.com/wiki/Forelli_Mafia-Family
-  - Grand Theft Wiki - 'Keep Your Friends Close...' mission script: https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script
-- **C119**: In 1986 Sonny Forelli sends the newly released Tommy to Vice City to oversee a drug deal and expand the family's business south.
-  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
-  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
-  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
 - **C163**: Sonny sends Tommy south to keep him away from Liberty City and to expand into the money being made there: 'Vice City is twenty-four carat gold these days.'
   - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
   - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
   - GTA Wiki (gta.wiki) - 'In The Beginning...' walkthrough: https://gta.wiki/w/In_The_Beginning.../Walkthrough
   - Grand Theft Wiki - Introduction (GTA VC)/Script: https://www.grandtheftwiki.com/Introduction_%28GTA_VC%29/Script
+- **C119**: In 1986 Sonny Forelli sends the newly released Tommy to Vice City to oversee a drug deal and expand the family's business south.
+  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (Fandom) - Grand Theft Auto: Vice City: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City
+- **C118**: Tommy Vercetti spent fifteen years in prison before 1986; in the finale Sonny calls him 'the Harwood Butcher' and says those fifteen years were his to spend.
+  - GTA: Vice City - opening cutscene (the docks drug deal): Vice City, game opening: Introduction cutscene and drug deal at the docks
+  - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
+  - GTA Wiki (Fandom) - Forelli Mafia Family: https://gta.fandom.com/wiki/Forelli_Mafia-Family
+  - Grand Theft Wiki - 'Keep Your Friends Close...' mission script: https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script
 - **C121**: While working for Diaz, Lance learns that Diaz's gang carried out the ambush; he and Tommy then turn on Diaz.
   - GTA: Vice City - mission 'Rub Out': Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)
   - Wikipedia - Tommy Vercetti: https://en.wikipedia.org/wiki/Tommy_Vercetti
@@ -259,6 +260,10 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
 ## Toni Cipriani: The Loyal Soldier
 
+- **C47**: Toni's mother, unimpressed with him, puts a hit on her own son; it is called off once he is made.
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - GTA Wiki (gta.wiki) - Missions in GTA Liberty City Stories: https://gta.wiki/w/Missions_in_GTA_Liberty_City_Stories
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
 - **C14**: In 1998 Toni Cipriani returns to Liberty City after four years abroad, laying low after killing a made man for the Leone family.
   - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
   - GTABase - Toni Cipriani: https://www.gtabase.com/gta-liberty-city-stories/characters/toni-cipriani
@@ -268,20 +273,33 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
   - GTA Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
   - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
-- **C47**: Toni's mother, unimpressed with him, puts a hit on her own son; it is called off once he is made.
-  - Rockstar Games Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
-  - GTA Wiki (gta.wiki) - Missions in GTA Liberty City Stories: https://gta.wiki/w/Missions_in_GTA_Liberty_City_Stories
-  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
 - **C48**: On Salvatore's orders Toni kills the Forelli-controlled mayor and campaigns for Donald Love, who loses to Miles O'Donovan; the new mayor has Salvatore arrested, and Toni keeps working for him in prison, posing as his lawyer.
   - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
   - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228
   - Grand Theft Wiki - Characters in GTA Liberty City Stories: https://www.grandtheftwiki.com/Characters_in_GTA_Liberty_City_Stories
   - Giant Bomb - Grand Theft Auto: Liberty City Stories: https://www.giantbomb.com/games/3030-6731/
   - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C54**: On Donald Love's orders, Toni drives a van of 8-Ball's explosives into old subway tunnels under Fort Staunton, and the district on Staunton Island is largely destroyed.
+  - Grand Theft Wiki - Fort Staunton: https://www.grandtheftwiki.com/Fort_Staunton
+  - GTA Wiki (gta.wiki) - Fort Staunton: https://gta.wiki/w/Fort_Staunton
+  - Grand Theft Wiki - Bringing the House Down: https://www.grandtheftwiki.com/Bringing_The_House_Down
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C55**: In GTA III (2001), Fort Staunton is a construction site for the Staunton Plaza redevelopment, run by Panlantic Construction, a front for the Colombian Cartel, which controls the area.
+  - GTA Wiki (Fandom) - Fort Staunton: https://gta.fandom.com/wiki/Fort_Staunton
+  - Grand Theft Wiki - Fort Staunton: https://www.grandtheftwiki.com/Fort_Staunton
+  - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
 - **C16**: Toni kills Paulie Sindacco; when Torini kidnaps Mayor O'Donovan, Toni kills Torini at Portland Rock. The Leones become the city's dominant Mafia family and Toni becomes a capo.
   - GTA Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://gta.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
   - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228
   - GTABase - Toni Cipriani: https://www.gtabase.com/gta-liberty-city-stories/characters/toni-cipriani
+  - Grand Theft Wiki - The Sicilian Gambit (with script): https://www.grandtheftwiki.com/The_Sicilian_Gambit
+  - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
+- **C58**: At Portland Rock, Torini flees to a helicopter and Toni destroys it, killing him.
+  - Grand Theft Wiki - The Sicilian Gambit (with script): https://www.grandtheftwiki.com/The_Sicilian_Gambit
+  - Grand Theft Wiki - Characters in GTA Liberty City Stories: https://www.grandtheftwiki.com/Characters_in_GTA_Liberty_City_Stories
   - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
 - **C49**: After the rescue, Salvatore makes Mayor O'Donovan grant the Leone family protection.
   - Wikipedia - Grand Theft Auto: Liberty City Stories: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
@@ -289,14 +307,19 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Grand Theft Auto: Liberty City Stories (2005) - story missions: Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions
 ## Mike: The Forgotten One
 
-- **C18**: GTA Advance, a top-down Game Boy Advance game, is set in Liberty City in 2000, a year before GTA III, and is part of the 3D-universe canon.
-  - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
-  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
+- **C56**: When Mike arrives to meet Vinnie before they leave the city, Vinnie's car explodes.
+  - Grand Theft Wiki - Getaway (GTA Advance): https://www.grandtheftwiki.com/Getaway
+  - GTA Wiki (gta.wiki) - Getaway (GTA Advance), with transcript: https://gta.wiki/w/Getaway
+  - GTA Wiki (Fandom) - Grand Theft Auto Advance: https://gta.fandom.com/wiki/Grand_Theft_Auto_Advance
+  - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
 - **C19**: Mike and his partner Vinnie have saved enough to leave Liberty City; Vinnie talks him into a few more jobs, then apparently dies, and Mike works for the city's criminals hunting his killer.
   - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
   - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
   - TV Tropes - Grand Theft Auto Advance: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance
   - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
+- **C18**: GTA Advance, a top-down Game Boy Advance game, is set in Liberty City in 2000, a year before GTA III, and is part of the 3D-universe canon.
+  - Wikipedia - Grand Theft Auto Advance: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
 - **C52**: GTA III characters including 8-Ball and Asuka Kasen reappear in GTA Advance.
   - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
   - GTA Wiki (Fandom) - Yakuza (3D Universe): https://gta.fandom.com/wiki/Yakuza_(3D_Universe)
@@ -307,12 +330,15 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
   - TV Tropes - Grand Theft Auto Advance: https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance
   - Grand Theft Wiki - Protagonist: https://www.grandtheftwiki.com/Protagonist
+  - GTA Wiki (gta.wiki) - Freedom Flies (GTA Advance): https://gta.wiki/w/Freedom_Flies
   - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
 - **C21**: In GTA Advance 8-Ball is injured and arrested; GTA III opens with 8-Ball in the prison convoy with Claude, both hands bandaged after an arrest.
   - Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance
   - SVG - The endings of every GTA game explained: https://svg.com/374435/the-endings-of-every-gta-game-explained
   - Grand Theft Wiki - Introduction (GTA III): https://www.grandtheftwiki.com/Introduction_(GTA_III)
   - GTA Wiki (gta.wiki) - Introduction (GTA III): https://gta.wiki/w/Introduction_(GTA_III)
+  - GTA Wiki (gta.wiki) - Freedom Flies (GTA Advance): https://gta.wiki/w/Freedom_Flies
+  - Grand Theft Wiki - 'Another Punch in the Gut for Organized Crime' (Liberty Tree article on 8-Ball's arrest): https://www.grandtheftwiki.com/Another_Punch_in_the_Gut_for_Organized_Crime
   - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
   - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
 - **C22**: Mike and GTA Advance are never directly referenced in later games.
@@ -321,6 +347,11 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - Grand Theft Auto Advance (2004) - story missions: GTA Advance: opening missions through 'Freedom Flies'
 ## Claude: The Silent One
 
+- **C23**: GTA III opens with Claude and Catalina robbing a bank in Liberty City; Catalina shoots Claude and leaves him to be arrested.
+  - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
+  - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
+  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
 - **C39**: Claude does not speak in any of his appearances.
   - Grand Theft Wiki - Claude: https://www.grandtheftwiki.com/Claude
   - GamesRadar - Grand Theft Auto: Loose ends: https://www.gamesradar.com/grand-theft-auto-loose-ends/5
@@ -331,11 +362,6 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
   - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
   - Grand Theft Auto: San Andreas (2004) - story missions: San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'
-- **C23**: GTA III opens with Claude and Catalina robbing a bank in Liberty City; Catalina shoots Claude and leaves him to be arrested.
-  - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
-  - GTA Wiki (gta.wiki) - Claude: https://gta.wiki/w/Claude
-  - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
-  - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
 - **C24**: Claude's prison convoy is ambushed by the Colombian Cartel on the Callahan Bridge; a bomb wrecks the bridge and Claude escapes with 8-Ball.
   - Grand Theft Wiki - Introduction (GTA III): https://www.grandtheftwiki.com/Introduction_(GTA_III)
   - GTA Wiki (gta.wiki) - Introduction (GTA III): https://gta.wiki/w/Introduction_(GTA_III)
@@ -358,22 +384,28 @@ Every factual claim in the video, in order, with the sources it rests on. Lines 
   - IMDb - Grand Theft Auto III, plot summary: https://www.imdb.com/title/tt0277723/plotsummary
   - Wikipedia - Grand Theft Auto III: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
   - Grand Theft Wiki - The Exchange (GTA III): https://www.grandtheftwiki.com/The_Exchange_(GTA_III)
+  - Grand Theft Wiki - The Exchange (GTA III)/Script: https://www.grandtheftwiki.com/The_Exchange_(GTA_III)/Script
   - Grand Theft Auto III (2001) - story missions: GTA III: intro cutscenes through 'The Exchange'
 - **C29**: Asked in 2011 whether Claude shot Maria, Rockstar answered: 'Some think he did, and some think he didn't.'
   - GTAForums - copy of Rockstar's 'GTA III: Your Questions Answered - Part One' (Dec 15, 2011): https://gtaforums.com/topic/495759-gta-iii/
   - iGrandTheftAuto - GTA III: Your Questions Answered (Part 1): https://www.igrandtheftauto.com/news/gtaiii/623/gta-iii-your-questions-answered-part-1/
   - PowerUp Gaming - Did GTA 3's developer just settle its 25-year ending debate?: https://powerupgaming.co.uk/2026/10/25/did-gta-3-developer-just-settle-its-25-year-ending-debate/
+  - Rockstar Newswire - Grand Theft Auto III: Your Questions Answered, Part One (Dec 15, 2011): https://www.rockstargames.com/newswire/article/19861/grand-theft-auto-iii-your-questions-answered-part-one-claude-dar.html
+- **C57**: In an October 2026 interview with MattJ155, GTA III's former technical director Obbe Vermeij said: 'Yeah, he kills her obviously. That's the joke.' Rockstar has not confirmed it.
+  - PowerUp Gaming - Did GTA 3's developer just settle its 25-year ending debate?: https://powerupgaming.co.uk/2026/10/25/did-gta-3-developer-just-settle-its-25-year-ending-debate/
 - **C28**: In a 2011 Newswire Q&A, Rockstar said of Claude: 'He certainly isn't dead. What else became of him, we don't know.'
   - GTAForums - copy of Rockstar's 'GTA III: Your Questions Answered - Part One' (Dec 15, 2011): https://gtaforums.com/topic/495759-gta-iii/
   - iGrandTheftAuto - GTA III: Your Questions Answered (Part 1): https://www.igrandtheftauto.com/news/gtaiii/623/gta-iii-your-questions-answered-part-1/
   - GGRecon - 23 years later, GTA fans think they know what happened to Claude: https://www.ggrecon.com/articles/23-years-later-gta-fans-think-they-know-what-happened-to-claude/
+  - Rockstar Newswire - Grand Theft Auto III: Your Questions Answered, Part One (Dec 15, 2011): https://www.rockstargames.com/newswire/article/19861/grand-theft-auto-iii-your-questions-answered-part-one-claude-dar.html
 ## What They Share
 
-- **C30** *(interpretation)*: Five of the six stories turn on a betrayal by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Vinnie fakes his death on Mike, and Catalina shoots Claude.
+- **C30** *(interpretation)*: Every one of the six is betrayed by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Toni's mother puts a hit on him, Vinnie fakes his death on Mike, and Catalina shoots Claude.
   - Sportskeeda - Which GTA game has the best ending?: https://sportskeeda.com/gta/which-gta-game-best-ending
   - GTA Wiki (gta.wiki) - Mike: https://gta.wiki/wiki/Mike
   - Giant Bomb - Claude: https://giantbomb.com/claude/3005-322/
   - GameSpot - GTA protagonists: https://gamespot.com/articles/gta-protagonists/1100-6486211/
-- **C42** *(interpretation)*: Toni is the exception: he stays loyal to the Leone family throughout.
+  - Rockstar Games Wiki (Fandom) - Grand Theft Auto: Liberty City Stories: https://rockstargames.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+- **C42** *(interpretation)*: Toni is the exception in loyalty: despite his mother's hit, he never turns on the Leones; even with Salvatore in prison he keeps working for him.
   - G2A News - All GTA protagonists ranked: https://www.g2a.com/news/features/all-gta-protagonists-ranked-from-worst-to-best/
   - GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026): https://gta.wiki/?diff=2300228

@@ -45,6 +45,46 @@ def outcome(text, bg):
 
 CARD = {"kind": "chapter_card"}
 
+# ---------------------------------------------------------------- gameplay footage slots (review 2026-12-01)
+# Footage is used only when a clip has been registered in assets/provenance.json with its source and rights
+# (draft/register_footage.py). Nothing is downloaded by this pipeline. With no clip registered, the slot is
+# dropped and the illustration beside it carries the shot. Clips are trimmed to the line they illustrate, so no
+# cutscene plays uninterrupted for long (MAX_CLIP_SECONDS).
+MAX_CLIP_SECONDS = 6
+FOOTAGE = {
+    "gta3_intro_betrayal": {"want": "GTA III intro: the bank job, Catalina turning on Claude (official trailer or own capture)",
+                            "game": "gta3", "chapter": "ch08"},
+    "gta3_bridge": {"want": "GTA III intro: the convoy and the Callahan Bridge explosion", "game": "gta3", "chapter": "ch08"},
+    "gta3_dam": {"want": "GTA III 'The Exchange': the dam and the helicopter (gameplay, no ending cutscene)",
+                 "game": "gta3", "chapter": "ch08"},
+    "toni_fort_staunton": {"want": "Liberty City Stories 'Bringing the House Down': driving the van through the tunnels",
+                           "game": "gtalcs", "chapter": "ch06"},
+    "gta3_fort_staunton": {"want": "GTA III free roam: the Fort Staunton construction site", "game": "gta3", "chapter": "ch06"},
+    "vcs_base": {"want": "Vice City Stories: Fort Baxter air base, free roam", "game": "gtavcs", "chapter": "ch03"},
+    "vc_mansion": {"want": "Vice City: the mansion on Starfish Island, free roam", "game": "gtavc", "chapter": "ch04"},
+    "sa_grove_street": {"want": "San Andreas: Grove Street cul-de-sac, free roam", "game": "gtasa", "chapter": "ch05"},
+    "sa_bridge_finale": {"want": "San Andreas 'End of the Line': the fire-truck chase (gameplay portion)", "game": "gtasa",
+                         "chapter": "ch05"},
+}
+
+
+def FOOT(slot):
+    return {"kind": "_footage", "slot": slot}
+
+
+def resolve_footage(chs, registered):
+    """Swap each footage slot for the registered clip, or drop it."""
+    for _, _, _, _, segs in chs:
+        for sg in segs:
+            out = []
+            for v in sg[2]:
+                if v.get("kind") != "_footage":
+                    out.append(v)
+                elif v["slot"] in registered:
+                    out.append({"kind": "user_asset", "id": f"clip_{v['slot']}", "asset_id": v["slot"],
+                                "max_seconds": MAX_CLIP_SECONDS})
+            sg[2][:] = out
+
 # ---------------------------------------------------------------- sources (new research, 2026-12-01)
 def src(id, title, url, family, note="Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."):
     return {"id": id, "type": "secondary", "family": family, "title": title, "url": url, "accessed": TODAY,
@@ -148,6 +188,33 @@ SOURCES = [
     src("S67", "GTA Wiki (Fandom) - The Green Sabre (mission screenshots page)",
         "https://gta.fandom.com/wiki/File:TheGreenSabre-GTASA-SS12.png", "fan_wiki"),
     src("S68", "Sportskeeda - A brief look at Ryder", "https://www.sportskeeda.com/gta/who-s-ryder-gta-san-andreas", "press"),
+]
+
+SOURCES += [
+    src("S69", "Grand Theft Wiki - Fort Staunton", "https://www.grandtheftwiki.com/Fort_Staunton", "fan_wiki"),
+    src("S70", "GTA Wiki (gta.wiki) - Fort Staunton", "https://gta.wiki/w/Fort_Staunton", "fan_wiki"),
+    src("S71", "Grand Theft Wiki - Bringing the House Down", "https://www.grandtheftwiki.com/Bringing_The_House_Down",
+        "fan_wiki"),
+    src("S72", "GTA Wiki (Fandom) - Fort Staunton", "https://gta.fandom.com/wiki/Fort_Staunton", "fan_wiki"),
+    src("S73", "Grand Theft Wiki - Getaway (GTA Advance)", "https://www.grandtheftwiki.com/Getaway", "fan_wiki"),
+    src("S74", "GTA Wiki (gta.wiki) - Getaway (GTA Advance), with transcript", "https://gta.wiki/w/Getaway", "fan_wiki"),
+    src("S75", "GTA Wiki (Fandom) - Grand Theft Auto Advance", "https://gta.fandom.com/wiki/Grand_Theft_Auto_Advance",
+        "fan_wiki"),
+    src("S76", "Grand Theft Wiki - The Exchange (GTA III)/Script", "https://www.grandtheftwiki.com/The_Exchange_(GTA_III)/Script",
+        "fan_wiki"),
+    src("S77", "GTA Wiki (gta.wiki) - Farewell, My Love... (with transcript)", "https://gta.wiki/w/Farewell,_My_Love...",
+        "fan_wiki"),
+    src("S78", "Grand Theft Wiki - The Sicilian Gambit (with script)", "https://www.grandtheftwiki.com/The_Sicilian_Gambit",
+        "fan_wiki"),
+    src("S79", "GTA Wiki (gta.wiki) - Freedom Flies (GTA Advance)", "https://gta.wiki/w/Freedom_Flies", "fan_wiki"),
+    src("S80", "Grand Theft Wiki - 'Another Punch in the Gut for Organized Crime' (Liberty Tree article on 8-Ball's arrest)",
+        "https://www.grandtheftwiki.com/Another_Punch_in_the_Gut_for_Organized_Crime", "fan_wiki",
+        "Reproduces an article from Rockstar's 2001 GTA III promotional website (Liberty Tree). Read as a search-result "
+        "excerpt on 2026-12-01."),
+    src("S81", "Rockstar Newswire - Grand Theft Auto III: Your Questions Answered, Part One (Dec 15, 2011)",
+        "https://www.rockstargames.com/newswire/article/19861/grand-theft-auto-iii-your-questions-answered-part-one-claude-dar.html",
+        "official", "Original Rockstar page. Could not be opened from Claude's workspace (blocked); URL found via GameVicio. "
+                    "Wording known from independent reproductions (S07, S08, S52). Owner can open the link to confirm."),
 ]
 
 # The games themselves: primary sources every story claim cites. Not checked in-game (the owner has no copies).
@@ -349,14 +416,14 @@ CLAIMS = [
            ("S11", "Claude escapes, rescues Maria, and destroys the helicopter Catalina attempts to flee in, killing her."),
            ("S51", "She now wants Claude to bring $500,000 to the Cartel mansion")]),
     claim("C28", "In a 2011 Newswire Q&A, Rockstar said of Claude: 'He certainly isn't dead. What else became of him, we "
-          "don't know.'", "real_world_fact", ["gta3"], ["S07", "S08", "S53"],
+          "don't know.'", "real_world_fact", ["gta3"], ["S07", "S08", "S53", "S81"],
           [("S07", "Is he dead in the GTAIII canon or he alive? Rockstar says:He certainly isn't dead. What else became of "
                    "him, we don't know."),
            ("S08", "\"He certainly isn't dead. What else became of him, we don't know.\""),
            ("S53", "a 2011 Rockstar Newswire confirmed, \"He certainly isn't dead. What else became of him, we don't know.\"")],
           spoiler="none"),
     claim("C29", "Asked in 2011 whether Claude shot Maria, Rockstar answered: 'Some think he did, and some think he didn't.'",
-          "real_world_fact", ["gta3"], ["S07", "S08", "S52"],
+          "real_world_fact", ["gta3"], ["S07", "S08", "S52", "S81"],
           [("S07", "At the end of Grand theft Auto 3, did Claude actually shoot Maria? Rockstar says:We're not sure about "
                    "this. Some think he did, and some think he didn't."),
            ("S52", "Rockstar again declined to settle it: \"Some think he did, and some think he didn't.\"")]),
@@ -428,15 +495,52 @@ CLAIMS = [
           [("S35", "Tommy eventually sends Ken into rehab at the Fort Carson Medical Center in Fort Carson, San Andreas, later "
                    "refusing to answer his telephone calls."),
            ("S34", "\"The Introduction\" in which we see lawyer Ken Rosenberg trying to call Tommy via a payphone.")]),
+    claim("C54", "On Donald Love's orders, Toni drives a van of 8-Ball's explosives into old subway tunnels under Fort "
+          "Staunton, and the district on Staunton Island is largely destroyed.", "confirmed_canon", ["gtalcs"],
+          ["S69", "S70", "S71", "S23"],
+          [("S69", "Fort Staunton was destroyed by Toni Cipriani in GTA Liberty City Stories, after he placed several "
+                   "explosives in an abandoned subway line connected to an unfinished section of the Porter Tunnel. Many "
+                   "buildings, including the opera house, were destroyed. Donald Love, who secretly gave Cipriani the orders"),
+           ("S71", "Toni returns to 8-Ball who has all the explosives ready. Donald Love phones 8-Ball and informs Toni that "
+                   "the weakest points under Fort Staunton is the new Porter Tunnel development and the old subway tunnels."),
+           ("S23", "Fort Staunton, initially a 'Little Italy' district in the game, until events later in the storyline "
+                   "lead to it being mostly destroyed and becoming a construction site by 2001.")]),
+    claim("C55", "In GTA III (2001), Fort Staunton is a construction site for the Staunton Plaza redevelopment, run by "
+          "Panlantic Construction, a front for the Colombian Cartel, which controls the area.", "confirmed_canon",
+          ["gta3", "gtalcs"], ["S72", "S69", "S23"],
+          [("S72", "the Panlantic Construction Company eventually moved in to redevelop Fort Staunton, clearing away nearly "
+                   "all remnants of the district to start the construction of Staunton Plaza ... By this time, the Colombian "
+                   "Cartel has full control of the Fort Staunton area."),
+           ("S69", "In GTA III, set in 2001, the area is in the process of demolition of old buildings and large-scale "
+                   "redevelopment with the construction of Staunton Plaza")]),
+    claim("C56", "When Mike arrives to meet Vinnie before they leave the city, Vinnie's car explodes.", "confirmed_canon",
+          ["gta-advance"], ["S73", "S74", "S75"],
+          [("S73", "Vinnie's car explode shortly after Mike arrived."),
+           ("S74", "OH MY GOD! VINNIE! NOOOOOOOOOOO!!! Mike witnesses Vinnie's death"),
+           ("S75", "During one of these missions, Vinnie is apparently killed in a car bomb, taking his and Mike's money with "
+                   "him.")]),
+    claim("C57", "In an October 2026 interview with MattJ155, GTA III's former technical director Obbe Vermeij said: "
+          "'Yeah, he kills her obviously. That's the joke.' Rockstar has not confirmed it.", "real_world_fact", ["gta3"],
+          ["S52"],
+          [("S52", "Speaking to MattJ155 in an interview marking GTA 3's 25th anniversary, Obbe Vermeij was unequivocal ... "
+                   "'Yeah, he kills her obviously. That's the joke,' he said.")]),
+    claim("C58", "At Portland Rock, Torini flees to a helicopter and Toni destroys it, killing him.", "confirmed_canon",
+          ["gtalcs"], ["S78", "S63"],
+          [("S78", "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini in the "
+                   "process."),
+           ("S63", "Torini is killed by Salvatore and Toni after attempting to take the mayor hostage.")]),
     # ---- across the six (interpretation)
-    claim("C30", "Five of the six stories turn on a betrayal by someone close: Martinez frames Vic, Lance turns on Tommy, "
-          "Big Smoke and Ryder turn on CJ, Vinnie fakes his death on Mike, and Catalina shoots Claude.", "interpretation",
-          ["gtavcs", "gtavc", "gtasa", "gta-advance", "gta3"], ["S40", "S29", "S06", "S03"],
+    claim("C30", "Every one of the six is betrayed by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke "
+          "and Ryder turn on CJ, Toni's mother puts a hit on him, Vinnie fakes his death on Mike, and Catalina shoots "
+          "Claude.", "interpretation",
+          ["gtavcs", "gtavc", "gtasa", "gtalcs", "gta-advance", "gta3"], ["S40", "S29", "S06", "S03", "S61"],
           [("S40", "Tenpenny, along with Big Smoke, Ryder, and Ballas conspired to kill CJ's older brother Sweet"),
            ("S29", "Vinnie explains that he faked his death to leave Liberty City with all their money"),
            ("S06", "After a bank robbery, Catalina shoots Claude and leaves him to be arrested by the police.")]),
-    claim("C42", "Toni is the exception: he stays loyal to the Leone family throughout.", "interpretation", ["gtalcs"],
-          ["S55", "S24"], [("S55", "Toni Cipriani (GTA: Liberty City Stories) - Fiercely loyal to his crime family")]),
+    claim("C42", "Toni is the exception in loyalty: despite his mother's hit, he never turns on the Leones; even with "
+          "Salvatore in prison he keeps working for him.", "interpretation", ["gtalcs"],
+          ["S55", "S24"], [("S55", "Toni Cipriani (GTA: Liberty City Stories) - Fiercely loyal to his crime family"),
+                           ("S24", "Toni remains loyal to his boss and continues to accept jobs from him in prison")]),
 ]
 
 # Episode 1 claims carried over (new ids C1xx; their sources become S1xx)
@@ -515,7 +619,7 @@ CHAPTERS = [
   ("Victor Vance is a corporal in the U.S. Army, stationed at Fort Baxter outside Vice City.", [E("C10")],
    [CARD, ill("Calm, non-graphic. A fictional 1980s army base by a subtropical coast at dawn: chain-link fence, a guard tower, "
               "olive barracks, palm trees beyond, a single folded uniform on a footlocker in the foreground. No people, no insignia.",
-              id="img_base")]),
+              id="img_base"), FOOT("vcs_base")]),
   ("He's there for family. His brother Pete needs asthma medication, and Vic needs the money.", [E("C31")],
    [case_file("VICTOR VANCE", "Vice City Stories", 1984, "Vice City", "Army corporal", "img_base")]),
   ("His sergeant, Jerry Martinez, uses that. He makes Vic the middleman in a drug business on the base, then frames him, "
@@ -552,20 +656,21 @@ CHAPTERS = [
    [reuse("img_empty_case", "zoom_in"), outcome("KILLED, 1986", "img_empty_case")], {"pause_after": 0.8}),
  ]),
  ("ch04", "Tommy Vercetti: The Inheritor", "1986. The man who took the city.", 230, [
-  ("Tommy Vercetti has spent fifteen years in prison.", [E("C18")],
-   [CARD, ill("Moody, non-graphic. A 1980s prison release: a steel gate opening onto a grey northern street, a paper bag of "
-              "belongings on a bench, a cold sky. No people.", id="img_release")]),
-  ("In 1986, his old boss Sonny Forelli sends him to Vice City to oversee a drug deal and expand the family's business south.",
-   [E("C19")], [case_file("TOMMY VERCETTI", "Vice City", 1986, "Vice City", "Mob soldier, just out of prison", "img_release")]),
-  ("As Sonny puts it: Vice City is twenty-four carat gold these days.", [E("C63")],
-   [card("stamp", "\u201cTWENTY-FOUR CARAT GOLD.\u201d", ["SONNY FORELLI, 1986"], bg_of="img_release")]),
+  ("Vice City is twenty-four carat gold these days. That's how Sonny Forelli sends Tommy Vercetti south in 1986.",
+   [E("C63"), E("C19")],
+   [CARD, card("stamp", "\u201cTWENTY-FOUR CARAT GOLD.\u201d", ["SONNY FORELLI, 1986"], bg_of="img_release")]),
+  ("Tommy has just served fifteen years in prison. His job is to oversee a drug deal and expand the family's business.",
+   [E("C18"), E("C19")],
+   [ill("Moody, non-graphic. A 1980s prison release: a steel gate opening onto a grey northern street, a paper bag of "
+        "belongings on a bench, a cold sky. No people.", id="img_release"),
+    case_file("TOMMY VERCETTI", "Vice City", 1986, "Vice City", "Mob soldier, just out of prison", "img_release")]),
   ("That's the deal where Vic Vance dies. It's ambushed, and the money and the cocaine are gone.", [E("C20")],
    [reuse("img_empty_case", "pan_left")]),
   ("Working with Lance Vance, Vic's brother, Tommy learns that Ricardo Diaz's gang carried out the ambush.", [E("C21")],
    [ill("Lavish, tense, non-graphic. The grand marble foyer of a fictional 1980s island mansion at night, a sweeping double "
         "staircase, gold fixtures, a chandelier, palm shadows on the walls. No people.", id="img_mansion")]),
   ("Tommy and Lance storm Diaz's mansion and kill him, and Tommy takes the mansion and Diaz's empire.", [E("C22")],
-   [reuse("img_mansion", "zoom_to:0.5,0.4,0.5")]),
+   [reuse("img_mansion", "zoom_to:0.5,0.4,0.5"), FOOT("vc_mansion")]),
   ("Along the way, a real-estate developer named Avery Carrington has him start a gang war at a funeral, just to drive "
    "property prices down. Avery's young protégé, Donald Love, takes notes.", [E("C35"), E("C59")],
    [ill("Somber, non-graphic. A 1980s cemetery under palm trees at noon, mourners' umbrellas abandoned on the grass, a "
@@ -620,30 +725,31 @@ CHAPTERS = [
   ("In Las Venturas, he pulls off a casino heist with the Triads.", ["C09"],
    [ill("Glittering, non-graphic. A fictional early-1990s desert casino strip at night, a generic casino tower with abstract "
         "lights and no readable signs, a vault door glinting in the foreground. No people.", id="img_casino")]),
-  ("Toreno keeps his word. Sweet is released, and the brothers take Grove Street's territory back.", ["C45", "C37"], [reuse("img_culdesac", "zoom_out")]),
+  ("Toreno keeps his word. Sweet is released, and the brothers take Grove Street's territory back.", ["C45", "C37"],
+   [reuse("img_culdesac", "zoom_out"), FOOT("sa_grove_street")]),
   ("When Tenpenny is acquitted in court, the city erupts in riots.", ["C38"],
    [ill("Chaotic, non-graphic. Smoke over an early-1990s city skyline at dusk, a burning car far in the distance, helicopters "
         "with searchlights, an empty street in the foreground littered with debris. No people visible.", id="img_riot")]),
   ("In the final mission, CJ kills Big Smoke, who dies insisting that everyone will remember his name.", ["C11", "C12"],
    [card("stamp", "“EVERYONE'S GONNA REMEMBER MY NAME.”", ["BIG SMOKE, 1992"], bg_of="img_riot")]),
   ("Tenpenny flees in a fire truck, crashes off a bridge over Grove Street, and dies there. The riots end.", ["C11"],
-   [reuse("img_riot", "pan_right")]),
+   [reuse("img_riot", "pan_right"), FOOT("sa_bridge_finale")]),
   ("After the credits, CJ is back on Grove Street. Rockstar has never shown him again.", ["C13"],
    [reuse("img_culdesac", "zoom_in"), outcome("HOME", "img_culdesac")], {"pause_after": 0.8}),
  ]),
- ("ch06", "Toni Cipriani: The Loyal Soldier", "1998. The man who stayed loyal.", 240, [
-  ("Six years later, on the other side of the country, Toni Cipriani comes home to Liberty City.", ["C14", "C03"],
-   [CARD, ill("Cold, moody, non-graphic. " + CITY_LC + ", a ferry arriving at a foggy pier at dawn, a single suitcase on the "
-              "dock. No people.", id="img_pier")]),
-  ("He's been gone four years, laying low abroad after killing a made man for the Leone family.", ["C14"],
-   [case_file("TONI CIPRIANI", "Liberty City Stories", 1998, "Liberty City", "Mob soldier in hiding", "img_pier")]),
+ ("ch06", "Toni Cipriani: The Loyal Soldier", "1998. The man who stayed loyal.", 270, [
+  ("Toni Cipriani's own mother puts a hit on him.", ["C47"],
+   [CARD, ill("Darkly comic, non-graphic. A small Italian restaurant kitchen in the late 1990s, a pot simmering on the stove, "
+              "a rolling pin and a framed family photo turned face-down on the counter. No people.", id="img_ma_kitchen")]),
+  ("She's unimpressed with her son, and she only calls it off once he's made.", ["C47"],
+   [case_file("TONI CIPRIANI", "Liberty City Stories", 1998, "Liberty City", "Mob soldier back from hiding", "img_ma_kitchen")]),
+  ("It's 1998, six years after San Andreas. Toni has just come home to Liberty City after four years laying low abroad, "
+   "for killing a made man for the Leone family.", ["C14", "C03"],
+   [ill("Cold, moody, non-graphic. " + CITY_LC + ", a ferry arriving at a foggy pier at dawn, a single suitcase on the "
+        "dock. No people.", id="img_pier")]),
   ("He returns to a three-way war between the Leones and two rival families, the Sindaccos and the Forellis.", ["C15"],
    [card("rows", "THE WAR, 1998", rows=[["LEONE", "Toni's family"], ["SINDACCO", "rival family"], ["FORELLI", "rival family"]],
          reveal=True, bg_of="img_pier")]),
-  ("His own mother is so unimpressed with him that she puts a hit on her son. She only calls it off once he's made.",
-   ["C47"],
-   [ill("Darkly comic, non-graphic. A small Italian restaurant kitchen in the late 1990s, a pot simmering on the stove, a "
-        "rolling pin and a framed family photo turned face-down on the counter. No people.", id="img_ma_kitchen")]),
   ("On Salvatore's orders he kills the mayor, who is in the Forellis' pocket, and campaigns for the Leones' candidate, "
    "Donald Love.", ["C48"],
    [ill("Retro, non-graphic. Late-1990s election campaign posters peeling on a brick wall at night with abstract shapes "
@@ -651,12 +757,23 @@ CHAPTERS = [
         id="img_campaign")]),
   ("Love loses, and the new mayor has Salvatore arrested. Toni keeps taking orders anyway, visiting him in prison posing as "
    "his lawyer.", ["C48"], [reuse("img_campaign", "pan_left")]),
+  ("Love also has a job of his own for Toni: a van full of 8-Ball's explosives, driven into old subway tunnels under Fort "
+   "Staunton, a whole neighborhood on Staunton Island. The district comes down.", ["C54"],
+   [ill("Dramatic, non-graphic. A dark disused subway tunnel with old tiled walls, a delivery van parked on the tracks with "
+        "its rear doors open, dust falling from the ceiling, a faint orange glow far down the tunnel. No people.",
+        id="img_tunnel"), FOOT("toni_fort_staunton")]),
+  ("If you played GTA III first, you've already seen what's left. Three years later, Fort Staunton is a fenced-off "
+   "construction site, held through a front company for the Colombian Cartel.", ["C55"],
+   [ill("Bleak, non-graphic. A fenced-off urban construction site at dusk on a fictional East Coast island, cranes, a huge "
+        "excavated pit, the shells of a few old brick buildings at the edge, generic hoardings with no logos or text. "
+        "No people.", id="img_construction"), FOOT("gta3_fort_staunton")]),
   ("He also kills Paulie Sindacco, the head of a rival family.", ["C16"], [reuse("img_envelope", "zoom_in")]),
   ("Behind the whole war is the Sicilian Mafia. Its underboss, Massimo Torini, has been setting the families against each "
    "other.", ["C15"],
    [ill("Shadowy, non-graphic. A grand old-world office at night with heavy curtains, a chessboard mid-game on a desk, three "
         "pieces knocked over, a single lamp. No people.", id="img_chess")]),
-  ("When Torini kidnaps the mayor, Toni chases him to the lighthouse on Portland Rock and kills him.", ["C16"],
+  ("When Torini kidnaps the new mayor, Toni and Salvatore chase him out to the lighthouse on Portland Rock, and Toni "
+   "shoots down his escape helicopter.", ["C16", "C58"],
    [ill("Stormy, dramatic, non-graphic. A small rocky island with a lighthouse in a dark harbour at night, its beam cutting "
         "through rain, a speedboat wake heading toward it. No people.", id="img_lighthouse")]),
   ("The rescued mayor has to grant the Leones protection.", ["C49"], [reuse("img_lighthouse", "zoom_out")]),
@@ -668,17 +785,18 @@ CHAPTERS = [
   ("That's the last we see of him. By the end of GTA III, the Leone family's fate is unknown.", ["C17"],
    [outcome("LAST SEEN, 2001", "img_envelope")], {"pause_after": 0.8}),
  ]),
- ("ch07", "Mike: The Forgotten One", "2000. The man who got out.", 180, [
-  ("Mike's game, Grand Theft Auto Advance, was a top-down game for the Game Boy Advance. It still belongs to the 3D "
-   "Universe, set in Liberty City in 2000, a year before GTA III.", ["C18"],
-   [CARD, ill("Nostalgic, non-graphic. A top-down view of a fictional late-1990s city block at night drawn like a vintage "
-              "pixel-art map, with tiny cars and streetlights and no text or logos.", id="img_topdown")]),
-  ("Mike is a small-time criminal. He and his partner Vinnie have saved enough money to leave the city for good.", ["C19"],
-   [case_file("MIKE", "GTA Advance", 2000, "Liberty City", "Small-time criminal", "img_topdown")]),
-  ("Vinnie talks him into a few more jobs first. Then Vinnie appears to be killed, and Mike goes to work for the city's "
-   "criminals, hunting whoever did it.", ["C19"],
-   [ill("Somber, non-graphic. A burned-out late-1990s car in an empty Liberty City parking lot at dawn, smoke still rising, "
-        "a single duffel bag left on the ground nearby. No people, no bodies.", id="img_burned_car")]),
+ ("ch07", "Mike: The Forgotten One", "2000. The man who got out.", 200, [
+  ("Mike arrives to meet his partner Vinnie, and watches Vinnie's car explode.", ["C56"],
+   [CARD, ill("Somber, non-graphic. A burned-out late-1990s car in an empty city parking lot at dawn, smoke still rising, a "
+              "single duffel bag left on the ground nearby. No people, no bodies.", id="img_burned_car")]),
+  ("They were supposed to leave Liberty City that day. They had saved enough money to quit crime for good.", ["C19", "C56"],
+   [case_file("MIKE", "GTA Advance", 2000, "Liberty City", "Small-time criminal", "img_burned_car")]),
+  ("His game, Grand Theft Auto Advance, was a top-down game for the Game Boy Advance, but it belongs to the 3D Universe: "
+   "Liberty City, 2000, a year before GTA III.", ["C18"],
+   [ill("Nostalgic, non-graphic. A top-down view of a fictional late-1990s city block at night drawn like a vintage "
+        "pixel-art map, with tiny cars and streetlights and no text or logos.", id="img_topdown")]),
+  ("Mike goes to work for the city's criminals, hunting whoever killed his friend.", ["C19"],
+   [reuse("img_topdown", "pan_left")]),
   ("Familiar faces show up along the way, including the bomb maker 8-Ball and Asuka Kasen of the Yakuza.", ["C52"],
    [reuse("img_topdown", "pan_right")]),
   ("The truth is worse. Vinnie faked his death to run off with all their money, and killed people to keep Mike from finding "
@@ -694,19 +812,22 @@ CHAPTERS = [
         "on one, a roll of white bandage on the other, rain on the small barred window. No people.", id="img_van")]),
   ("Mike himself is never mentioned again.", ["C22"], [outcome("ESCAPED", "img_jet")], {"pause_after": 0.8}),
  ]),
- ("ch08", "Claude: The Silent One", "2001. The man who never spoke.", 250, [
-  ("Claude never says a word.", ["C39"],
-   [CARD, ill("Moody, non-graphic. An anonymous man seen only from behind as a dark silhouette, standing at the edge of a "
-              "broken bridge at night, rain, city lights across the water. No face, no recognisable clothing details.",
-              id="img_bridge")]),
-  ("After leaving San Andreas with Catalina in 1992, he spends years robbing banks with her across the country.", ["C40"],
-   [case_file("CLAUDE", "GTA III", 2001, "Liberty City", "Bank robber", "img_bridge")]),
-  ("In 2001 they hit a bank in Liberty City. On the way out, Catalina shoots him and leaves him for the police.", ["C23"],
-   [ill("Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a getaway "
-        "car's taillights disappearing around the corner. No people.", id="img_alley")]),
+ ("ch08", "Claude: The Silent One", "2001. The man who never spoke.", 280, [
+  ("The first thing that happens to Claude in GTA III: his girlfriend shoots him.", ["C23"],
+   [CARD, ill("Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a "
+              "getaway car's taillights disappearing around the corner. No people.", id="img_alley"),
+    FOOT("gta3_intro_betrayal")]),
+  ("He and Catalina have just robbed a bank in Liberty City. On the way out, she shoots him and leaves him for the police.",
+   ["C23"],
+   [case_file("CLAUDE", "GTA III", 2001, "Liberty City", "Bank robber, betrayed", "img_alley")]),
+  ("Claude never says a word, so his past comes from other people. In San Andreas, in 1992, he and Catalina leave together, "
+   "and they spend years robbing banks across the country.", ["C39", "C40"],
+   [ill("Moody, non-graphic. An anonymous man seen only from behind as a dark silhouette, standing at the edge of a "
+        "broken bridge at night, rain, city lights across the water. No face, no recognisable clothing details.",
+        id="img_bridge")]),
   ("On the way to prison, his convoy is ambushed on the Callahan Bridge. A bomb wrecks the bridge, and Claude escapes with "
    "a fellow prisoner, 8-Ball.", ["C24"],
-   [reuse("img_van", "zoom_out"), reuse("img_bridge", "zoom_in")]),
+   [reuse("img_van", "zoom_out"), reuse("img_bridge", "zoom_in"), FOOT("gta3_bridge")]),
   ("8-Ball gets him work with the Leone family, and he rises fast.", ["C25"], [reuse("img_envelope", "pan_right")]),
   ("Then Don Salvatore Leone turns on him, and Salvatore's wife Maria saves his life.", ["C25"],
    [card("rows", "CLAUDE'S BOSSES", rows=[["LEONE FAMILY", "turned on him"], ["THE YAKUZA", "next employer"]],
@@ -714,9 +835,9 @@ CHAPTERS = [
   ("Claude goes to work for the Yakuza. His first job for them is killing Salvatore.", ["C25"],
    [ill("Sleek, non-graphic. A modern 2001 high-rise condo terrace at night overlooking a fictional East Coast city, a "
         "katana on a stand and a single paper lantern. No people.", id="img_condo")]),
-  ("Then a media and real-estate mogul named Donald Love hires him to kill Asuka's brother Kenji while posing as the "
-   "Cartel, so the two gangs go to war and property prices fall.", ["C50"],
-   [reuse("img_funeral", "zoom_in")]),
+  ("Then Donald Love hires him to kill Asuka's brother Kenji while posing as the Cartel, so the two gangs go to war and "
+   "property prices fall.", ["C50"],
+   [reuse("img_construction", "zoom_in")]),
   ("It's the trick Love watched Avery Carrington use in Vice City fifteen years earlier. The apprentice learned his lesson.",
    [E("C62"), E("C59")],
    [card("rows", "THE SAME PLAYBOOK", rows=[["1986, VICE CITY", "Avery starts a gang war"], ["2001, LIBERTY CITY",
@@ -727,23 +848,29 @@ CHAPTERS = [
   ("In the final mission, she holds Maria and demands half a million dollars.", ["C26"],
    [ill("Dramatic, non-graphic. A huge concrete dam at night with floodlights, a helicopter silhouette rising from the top, "
         "a briefcase on the ground in the foreground. No people visible.", id="img_dam")]),
-  ("Claude brings down her helicopter, killing her, and rescues Maria.", ["C26"], [reuse("img_dam", "zoom_out")]),
+  ("Claude brings down her helicopter, killing her, and rescues Maria.", ["C26"],
+   [reuse("img_dam", "zoom_out"), FOOT("gta3_dam")]),
   ("As they walk away, Maria starts complaining. A gunshot. Black screen.", ["C26"],
    [reuse("img_dam", "zoom_to:0.5,0.7,0.6")], {"pause_after": 1.5}),
   ("Asked in 2011 whether Claude shot her, Rockstar said: some think he did, and some think he didn't.", ["C29"],
-   [card("stamp", "“SOME THINK HE DID, AND SOME THINK HE DIDN'T.”", ["ROCKSTAR, 2011"], bg_of="img_dam")]),
-  ("Asked whether Claude survived, they were clearer: he certainly isn't dead. What else became of him, they don't know.",
+   [card("stamp", "\u201cSOME THINK HE DID, AND SOME THINK HE DIDN'T.\u201d", ["ROCKSTAR, 2011"], bg_of="img_dam")]),
+  ("In 2026, the game's former technical director, Obbe Vermeij, was blunter in an interview: he kills her, obviously. "
+   "Rockstar itself has never confirmed it.", ["C57", "C29"],
+   [card("stamp", "\u201cHE KILLS HER OBVIOUSLY.\u201d", ["FORMER TECHNICAL DIRECTOR, 2026"], bg_of="img_dam")]),
+  ("Asked whether Claude survived, Rockstar was clearer: he certainly isn't dead. What else became of him, they don't know.",
    ["C28"], [outcome("ALIVE. WHEREABOUTS UNKNOWN.", "img_bridge")], {"pause_after": 0.8}),
  ]),
- ("ch09", "What They Share", "The pattern across six lives.", 125, [
-  ("Five of these six stories turn on a betrayal by someone close.", ["C30"],
+ ("ch09", "What They Share", "The pattern across six lives.", 140, [
+  ("Every one of these six is betrayed by someone close.", ["C30"],
    [CARD, reuse("img_six_chairs", "zoom_in")]),
-  ("A sergeant framed Vic. Lance turned on Tommy. Big Smoke and Ryder turned on CJ. Vinnie faked his death on Mike. "
-   "Catalina shot Claude.", ["C30"],
+  ("A sergeant framed Vic. Lance turned on Tommy. Big Smoke and Ryder turned on CJ. Toni's own mother put a hit on him. "
+   "Vinnie faked his death on Mike. Catalina shot Claude.", ["C30", "C47"],
    [card("rows", "BETRAYED BY", rows=[["VIC", "his sergeant", "sergeant"], ["TOMMY", "Lance", "Lance"],
-                                      ["CJ", "Big Smoke and Ryder", "Ryder"], ["MIKE", "Vinnie", "Vinnie"],
-                                      ["CLAUDE", "Catalina", "Catalina"]], reveal=True, bg_of="img_six_chairs")]),
-  ("Toni is the exception. He stays loyal to his family the whole way.", ["C42"], [reuse("img_chess", "pan_left")]),
+                                      ["CJ", "Big Smoke and Ryder", "Ryder"], ["TONI", "his own mother", "mother"],
+                                      ["MIKE", "Vinnie", "Vinnie"], ["CLAUDE", "Catalina", "Catalina"]], reveal=True,
+         bg_of="img_six_chairs")]),
+  ("What sets Toni apart is loyalty. Whatever happens, he never turns on the Leones.", ["C42"],
+   [reuse("img_chess", "pan_left")]),
   ("And only one of them is shown dying: Vic, in the first minutes of Vice City.", [E("C20")],
    [reuse("img_empty_case", "zoom_in")]),
   ("The rest simply walk out of their stories. Tommy stops answering calls, CJ stays on Grove Street, Toni fades from view, "
@@ -758,6 +885,29 @@ CHAPTERS = [
          bg_of="img_six_chairs")], {"pause_after": 4.0}),
  ]),
 ]
+
+
+# Transcript and script checks for the claims the review flagged (2026-12-01)
+EXTRA_EVIDENCE = {
+    "C10": [("S77", "Catalina: It's too late. I don't love you no more. I love another, OK?")],
+    "C26": [("S76", "Maria: I broke a nail, and my hair is ruined! You can believe that? This one cost me fifty dolla... "
+                    "*gunshot*")],
+    "C20": [("S79", "Mike leaves Liberty City, and remembers his friends, the bar-tender Jonnie, and Cisco, both killed, and "
+                    "8-Ball, who was arrested.")],
+    "C21": [("S79", "8-Ball, who was arrested."),
+            ("S80", "In a short struggle, the criminal's hands were badly damaged when a policeman accidentally poured hot fat "
+                    "on them. He appeared in court with both hands wrapped in bandages.")],
+    "C16": [("S78", "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini")],
+}
+
+
+def add_extra_evidence(claims):
+    for c in claims:
+        for sid, passage in EXTRA_EVIDENCE.get(c["id"], []):
+            if sid not in c["source_ids"]:
+                c["source_ids"].append(sid)
+            c["evidence"].append({"source_id": sid, "status": "matched", "passage": passage, "accessed": TODAY})
+    return claims
 
 
 def with_game_sources(claims):
@@ -794,6 +944,14 @@ def engagement_pass(chs):
                 k += 1
 
 
+def registered_footage():
+    path = os.path.join(EP, "assets", "provenance.json")
+    if not os.path.exists(path):
+        return set()
+    return {a["id"] for a in json.load(open(path)).get("assets", []) if a.get("kind") == "user_gameplay_video"}
+
+
+resolve_footage(CHAPTERS, registered_footage())
 engagement_pass(CHAPTERS)
 
 
@@ -807,7 +965,7 @@ def dossier():
                                "story claim); Vic and Tommy claims carried over from episode 1 with their evidence. Nothing "
                                "checked in-game or by a human.",
             "thesis": "Six criminals in one shared world: five undone by someone close, one who stayed loyal.",
-            "sources": SOURCES + carried_sources, "claims": with_game_sources(CLAIMS) + carried,
+            "sources": SOURCES + carried_sources, "claims": with_game_sources(add_extra_evidence(CLAIMS)) + carried,
             "open_questions": ["Human check option: watch the key cutscenes in a published playthrough (viewing only) for "
                                "C10, C11/C12, C16, C20, C21, C26."]}
 

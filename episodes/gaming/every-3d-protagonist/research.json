@@ -753,6 +753,149 @@
       "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
     },
     {
+      "id": "S69",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Fort Staunton",
+      "url": "https://www.grandtheftwiki.com/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S70",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Fort Staunton",
+      "url": "https://gta.wiki/w/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S71",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Bringing the House Down",
+      "url": "https://www.grandtheftwiki.com/Bringing_The_House_Down",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S72",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Fort Staunton",
+      "url": "https://gta.fandom.com/wiki/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S73",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Getaway (GTA Advance)",
+      "url": "https://www.grandtheftwiki.com/Getaway",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S74",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Getaway (GTA Advance), with transcript",
+      "url": "https://gta.wiki/w/Getaway",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S75",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto Advance",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_Advance",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S76",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - The Exchange (GTA III)/Script",
+      "url": "https://www.grandtheftwiki.com/The_Exchange_(GTA_III)/Script",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S77",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Farewell, My Love... (with transcript)",
+      "url": "https://gta.wiki/w/Farewell,_My_Love...",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S78",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - The Sicilian Gambit (with script)",
+      "url": "https://www.grandtheftwiki.com/The_Sicilian_Gambit",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S79",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Freedom Flies (GTA Advance)",
+      "url": "https://gta.wiki/w/Freedom_Flies",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S80",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - 'Another Punch in the Gut for Organized Crime' (Liberty Tree article on 8-Ball's arrest)",
+      "url": "https://www.grandtheftwiki.com/Another_Punch_in_the_Gut_for_Organized_Crime",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Reproduces an article from Rockstar's 2001 GTA III promotional website (Liberty Tree). Read as a search-result excerpt on 2026-12-01."
+    },
+    {
+      "id": "S81",
+      "type": "secondary",
+      "family": "official",
+      "title": "Rockstar Newswire - Grand Theft Auto III: Your Questions Answered, Part One (Dec 15, 2011)",
+      "url": "https://www.rockstargames.com/newswire/article/19861/grand-theft-auto-iii-your-questions-answered-part-one-claude-dar.html",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Original Rockstar page. Could not be opened from Claude's workspace (blocked); URL found via GameVicio. Wording known from independent reproductions (S07, S08, S52). Owner can open the link to confirm."
+    },
+    {
       "id": "S90",
       "type": "primary_game",
       "family": "game",
@@ -1851,6 +1994,7 @@
         "S15",
         "S16",
         "S05",
+        "S77",
         "S91",
         "S90"
       ],
@@ -1872,6 +2016,12 @@
           "source_id": "S16",
           "status": "matched",
           "passage": "Wu Zi Mu - (Carl Johnson partakes in a race with Claude); Farewell, My Love... - (Carl and Claude race again, and Claude leaves with his new g[irlfriend])",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S77",
+          "status": "matched",
+          "passage": "Catalina: It's too late. I don't love you no more. I love another, OK?",
           "accessed": "2026-12-01"
         },
         {
@@ -2123,6 +2273,7 @@
         "S26",
         "S24",
         "S25",
+        "S78",
         "S92"
       ],
       "spoiler": "major",
@@ -2143,6 +2294,12 @@
           "source_id": "S25",
           "status": "matched",
           "passage": "the Leone Family becomes the dominant Mafia in Liberty City, Toni becoming a Capo in the family.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S78",
+          "status": "matched",
+          "passage": "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini",
           "accessed": "2026-12-01"
         },
         {
@@ -2285,6 +2442,7 @@
         "S30",
         "S31",
         "S16",
+        "S79",
         "S93"
       ],
       "spoiler": "major",
@@ -2308,6 +2466,12 @@
           "accessed": "2026-12-01"
         },
         {
+          "source_id": "S79",
+          "status": "matched",
+          "passage": "Mike leaves Liberty City, and remembers his friends, the bar-tender Jonnie, and Cisco, both killed, and 8-Ball, who was arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
           "source_id": "S93",
           "status": "discovered"
         }
@@ -2327,6 +2491,8 @@
         "S32",
         "S12",
         "S13",
+        "S79",
+        "S80",
         "S93",
         "S90"
       ],
@@ -2348,6 +2514,18 @@
           "source_id": "S12",
           "status": "matched",
           "passage": "two other inmates: 8-Ball, following an arrest which left both his hands fully bandaged",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S79",
+          "status": "matched",
+          "passage": "8-Ball, who was arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S80",
+          "status": "matched",
+          "passage": "In a short struggle, the criminal's hands were badly damaged when a policeman accidentally poured hot fat on them. He appeared in court with both hands wrapped in bandages.",
           "accessed": "2026-12-01"
         },
         {
@@ -2612,6 +2790,7 @@
         "S10",
         "S11",
         "S51",
+        "S76",
         "S90"
       ],
       "spoiler": "major",
@@ -2635,6 +2814,12 @@
           "accessed": "2026-12-01"
         },
         {
+          "source_id": "S76",
+          "status": "matched",
+          "passage": "Maria: I broke a nail, and my hair is ruined! You can believe that? This one cost me fifty dolla... *gunshot*",
+          "accessed": "2026-12-01"
+        },
+        {
           "source_id": "S90",
           "status": "discovered"
         }
@@ -2651,7 +2836,8 @@
       "source_ids": [
         "S07",
         "S08",
-        "S53"
+        "S53",
+        "S81"
       ],
       "spoiler": "none",
       "evidence": [
@@ -2686,7 +2872,8 @@
       "source_ids": [
         "S07",
         "S08",
-        "S52"
+        "S52",
+        "S81"
       ],
       "spoiler": "major",
       "evidence": [
@@ -3107,14 +3294,190 @@
       ]
     },
     {
+      "id": "C54",
+      "text": "On Donald Love's orders, Toni drives a van of 8-Ball's explosives into old subway tunnels under Fort Staunton, and the district on Staunton Island is largely destroyed.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S69",
+        "S70",
+        "S71",
+        "S23",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S69",
+          "status": "matched",
+          "passage": "Fort Staunton was destroyed by Toni Cipriani in GTA Liberty City Stories, after he placed several explosives in an abandoned subway line connected to an unfinished section of the Porter Tunnel. Many buildings, including the opera house, were destroyed. Donald Love, who secretly gave Cipriani the orders",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S71",
+          "status": "matched",
+          "passage": "Toni returns to 8-Ball who has all the explosives ready. Donald Love phones 8-Ball and informs Toni that the weakest points under Fort Staunton is the new Porter Tunnel development and the old subway tunnels.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "Fort Staunton, initially a 'Little Italy' district in the game, until events later in the storyline lead to it being mostly destroyed and becoming a construction site by 2001.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C55",
+      "text": "In GTA III (2001), Fort Staunton is a construction site for the Staunton Plaza redevelopment, run by Panlantic Construction, a front for the Colombian Cartel, which controls the area.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S72",
+        "S69",
+        "S23",
+        "S90",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S72",
+          "status": "matched",
+          "passage": "the Panlantic Construction Company eventually moved in to redevelop Fort Staunton, clearing away nearly all remnants of the district to start the construction of Staunton Plaza ... By this time, the Colombian Cartel has full control of the Fort Staunton area.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S69",
+          "status": "matched",
+          "passage": "In GTA III, set in 2001, the area is in the process of demolition of old buildings and large-scale redevelopment with the construction of Staunton Plaza",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C56",
+      "text": "When Mike arrives to meet Vinnie before they leave the city, Vinnie's car explodes.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S73",
+        "S74",
+        "S75",
+        "S93"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S73",
+          "status": "matched",
+          "passage": "Vinnie's car explode shortly after Mike arrived.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S74",
+          "status": "matched",
+          "passage": "OH MY GOD! VINNIE! NOOOOOOOOOOO!!! Mike witnesses Vinnie's death",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S75",
+          "status": "matched",
+          "passage": "During one of these missions, Vinnie is apparently killed in a car bomb, taking his and Mike's money with him.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C57",
+      "text": "In an October 2026 interview with MattJ155, GTA III's former technical director Obbe Vermeij said: 'Yeah, he kills her obviously. That's the joke.' Rockstar has not confirmed it.",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S52"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S52",
+          "status": "matched",
+          "passage": "Speaking to MattJ155 in an interview marking GTA 3's 25th anniversary, Obbe Vermeij was unequivocal ... 'Yeah, he kills her obviously. That's the joke,' he said.",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C58",
+      "text": "At Portland Rock, Torini flees to a helicopter and Toni destroys it, killing him.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S78",
+        "S63",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S78",
+          "status": "matched",
+          "passage": "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini in the process.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S63",
+          "status": "matched",
+          "passage": "Torini is killed by Salvatore and Toni after attempting to take the mayor hostage.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
       "id": "C30",
-      "text": "Five of the six stories turn on a betrayal by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Vinnie fakes his death on Mike, and Catalina shoots Claude.",
+      "text": "Every one of the six is betrayed by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Toni's mother puts a hit on him, Vinnie fakes his death on Mike, and Catalina shoots Claude.",
       "status": "interpretation",
       "continuity": "3D",
       "games": [
         "gtavcs",
         "gtavc",
         "gtasa",
+        "gtalcs",
         "gta-advance",
         "gta3"
       ],
@@ -3122,7 +3485,8 @@
         "S40",
         "S29",
         "S06",
-        "S03"
+        "S03",
+        "S61"
       ],
       "spoiler": "major",
       "evidence": [
@@ -3148,7 +3512,7 @@
     },
     {
       "id": "C42",
-      "text": "Toni is the exception: he stays loyal to the Leone family throughout.",
+      "text": "Toni is the exception in loyalty: despite his mother's hit, he never turns on the Leones; even with Salvatore in prison he keeps working for him.",
       "status": "interpretation",
       "continuity": "3D",
       "games": [
@@ -3164,6 +3528,12 @@
           "source_id": "S55",
           "status": "matched",
           "passage": "Toni Cipriani (GTA: Liberty City Stories) - Fiercely loyal to his crime family",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "Toni remains loyal to his boss and continues to accept jobs from him in prison",
           "accessed": "2026-12-01"
         }
       ]
