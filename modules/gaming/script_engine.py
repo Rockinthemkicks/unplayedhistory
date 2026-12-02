@@ -35,7 +35,7 @@ from .config import word_budget
 from .research import shingles
 
 GENERATED_KINDS = ("illustration", "map", "timeline", "evidence_board")
-LOCAL_KINDS = ("chapter_card", "text_card", "reuse")   # made locally or reused: never paid
+LOCAL_KINDS = ("chapter_card", "text_card", "reuse", "slot")   # made locally, reused or owner-supplied: never paid
 VISUAL_KINDS = GENERATED_KINDS + ("user_asset",) + LOCAL_KINDS
 HEDGES = ("theory", "theories", "theorize", "speculat", "might", "may ", "may,", "perhaps", "possibly",
           "suggest", "rumor", "rumour", "some fans", "fans believe", "unconfirmed", "if true",
@@ -241,6 +241,8 @@ def validate_chapter(ch, outline_ch, dossier, earlier_chapters=(), wpm=140):
                 errors.append(f"{where}: {kind} visual needs a prompt")
             elif kind == "user_asset" and not v.get("asset_id"):
                 errors.append(f"{where}: user_asset visual needs an asset_id")
+            elif kind == "slot" and not v.get("slot"):
+                errors.append(f"{where}: slot visual needs a 'slot' (the asset id the owner will register)")
         seconds = n / wpm * 60
         if seconds > 45 and len(vis) < 2:
             warnings.append(f"{where}: about {seconds:.0f}s on a single visual; consider another")

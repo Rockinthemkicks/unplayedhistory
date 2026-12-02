@@ -1,0 +1,79 @@
+name: Preview an episode opening (free, no API keys)
+
+# Renders the first ~60 seconds of episode 2 from the paid images and narration that are already cached,
+# plus everything the pipeline makes locally (looks, motion graphics, captions, score).
+# - It has NO API keys: it cannot make a paid call, whatever happens.
+# - It only restores the episode's paid-media cache (read-only); it never saves caches or ledgers.
+# - It never publishes or merges anything.
+# Runs when episodes/gaming/every-3d-protagonist/preview_request.json changes on gaming-lore-pilot.
+
+on:
+  push:
+    branches: [gaming-lore-pilot]
+    paths: ["episodes/gaming/every-3d-protagonist/preview_request.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      E: episodes/gaming/every-3d-protagonist
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+
+      # Same paths as the paid workflow's cache, so its already-paid media restores here. Restore only.
+      - name: Restore this episode's paid media (read-only)
+        id: media
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            episodes/gaming/every-3d-protagonist/out/audio
+            episodes/gaming/every-3d-protagonist/out/images
+          key: ep2-media-preview-${{ github.run_id }}
+          restore-keys: ep2-media-
+
+      - name: Stop if the paid media isn't cached
+        if: steps.media.outputs.cache-matched-key == ''
+        run: |
+          echo "::error::The episode's paid media cache wasn't found, and a preview never generates anything. Nothing was spent."
+          exit 1
+
+      - name: Render the opening (free)
+        run: |
+          python3 episodes/gaming/vice-city-dark-history/draft/prepare_pilot.py $E
+          SECONDS_=$(python3 -c "import json;print(json.load(open('$E/preview_request.json')).get('seconds', 60))")
+          python3 main.py --mode gaming-lore --production $E/production.json storyboard
+          python3 main.py --mode gaming-lore --production $E/production.json preview --seconds "$SECONDS_"
+
+      - name: Summary
+        if: always()
+        run: |
+          R=$E/out/preview/preview_report.json
+          if [ -f "$R" ]; then
+            python3 -c "import json;r=json.load(open('$R'));print(json.dumps({k:r[k] for k in ('duration_seconds','spent_usd','loudness','mix','captions','listen_for','variety','open_slots')},indent=1))" | tee -a "$GITHUB_STEP_SUMMARY"
+            # small JPEG copies of the review sheets, printed as base64 so they can be checked from the log
+            python3 -m modules.gaming.review log-images $E/out/preview/contact_sheet.png $E/out/preview/captions_phone_390px.png
+          fi
+
+      - name: Upload the preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-2-opening-preview
+          path: |
+            ${{ env.E }}/out/preview/preview.mp4
+            ${{ env.E }}/out/preview/preview.srt
+            ${{ env.E }}/out/preview/preview_report.json
+            ${{ env.E }}/out/preview/contact_sheet.png
+            ${{ env.E }}/out/preview/captions_phone_390px.png
+          if-no-files-found: warn
+          retention-days: 30

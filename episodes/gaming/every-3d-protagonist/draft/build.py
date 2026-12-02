@@ -5,6 +5,7 @@ Run from the repo root: python3 episodes/gaming/every-3d-protagonist/draft/build
 import json, os, sys
 sys.path.insert(0, os.getcwd())
 from modules.gaming.config import load_production
+from modules.gaming import graphics
 from modules.gaming.research import validate_dossier
 from modules.gaming.script_engine import (validate_chapter, validate_outline, outline_dependencies, word_budget,
                                           assemble_script)
@@ -45,6 +46,55 @@ def outcome(text, bg):
 
 CARD = {"kind": "chapter_card"}
 
+
+# ---------------------------------------------------------------- motion graphics (render review 2026-12-01)
+def hide(v):
+    """Keeps a paid illustration's definition in place (images are cached by prompt and order) without showing it."""
+    return dict(v, show=False)
+
+
+def frame(tag, sub, image, look, motion):
+    """A montage shot: one world's picture in its own look, with a location/year tag."""
+    return dict(card("frame", tag, [sub], motion=motion), bg_of=image, look=look)
+
+
+PEOPLE = [  # ring order: each connected pair sits side by side and no line crosses a name
+    {"id": "vic", "label": "VIC", "name": "VICTOR VANCE", "sub": "Vice City Stories · 1984", "year": "1984",
+     "look": "vice_city", "image": "img_base", "art": "art_vic", "initials": "VV"},
+    {"id": "tommy", "label": "TOMMY", "name": "TOMMY VERCETTI", "sub": "Vice City · 1986", "year": "1986",
+     "look": "vice_city", "image": "img_mansion", "art": "art_tommy", "initials": "TV"},
+    {"id": "mike", "label": "MIKE", "name": "MIKE", "sub": "GTA Advance · 2000", "year": "2000",
+     "look": "handheld", "image": "img_topdown", "art": "art_mike", "initials": "M"},
+    {"id": "cj", "label": "CJ", "name": "CARL JOHNSON", "sub": "San Andreas · 1992", "year": "1992",
+     "look": "san_andreas", "image": "img_culdesac", "art": "art_cj", "initials": "CJ"},
+    {"id": "claude", "label": "CLAUDE", "name": "CLAUDE", "sub": "GTA III · 2001", "year": "2001",
+     "look": "liberty_city", "image": "img_alley", "art": "art_claude", "initials": "C"},
+    {"id": "toni", "label": "TONI", "name": "TONI CIPRIANI", "sub": "Liberty City Stories · 1998", "year": "1998",
+     "look": "liberty_city", "image": "img_pier", "art": "art_toni", "initials": "TC"},
+]
+LINKS = [{"from": "vic", "to": "tommy", "label": "dies in his opening scene"},
+         {"from": "cj", "to": "claude", "label": "wins his garage, loses Catalina to him"},
+         {"from": "toni", "to": "claude", "label": "gives him jobs; he kills Toni's boss"},
+         {"from": "mike", "to": "claude", "label": "8-Ball: ally to both"}]
+
+
+def web(n, cues=(), heading="SIX LIVES, ONE WORLD", start=None):
+    nodes = [{"id": p["id"], "label": p["label"], "sub": p["year"], "look": p["look"], "art": p["art"],
+              "initials": p["initials"]} for p in PEOPLE]
+    v = dict(card("web", heading, motion="none", reveal=bool(cues)), nodes=nodes, edges=LINKS[:n], banner=bool(cues))
+    if cues:
+        v.update(cues=list(cues), reveal_start=n - len(cues))
+    return v
+
+
+def tiles(heading, reveal=False, tags=None, look=None):
+    t = [{"name": p["name"], "sub": p["sub"], "look": p["look"], "image": p["image"], "art": p["art"],
+          **({"tag": tags[i]} if tags else {})} for i, p in enumerate(PEOPLE_STORY)]
+    return dict(card("tiles", heading, motion="none", reveal=reveal), tiles=t)
+
+
+PEOPLE_STORY = sorted(PEOPLE, key=lambda p: p["year"])   # tiles read in story order
+
 # ---------------------------------------------------------------- gameplay footage slots (review 2026-12-01)
 # Footage is used only when a clip has been registered in assets/provenance.json with its source and rights
 # (draft/register_footage.py). Nothing is downloaded by this pipeline. With no clip registered, the slot is
@@ -65,25 +115,36 @@ FOOTAGE = {
     "sa_grove_street": {"want": "San Andreas: Grove Street cul-de-sac, free roam", "game": "gtasa", "chapter": "ch05"},
     "sa_bridge_finale": {"want": "San Andreas 'End of the Line': the fire-truck chase (gameplay portion)", "game": "gtasa",
                          "chapter": "ch05"},
+    "open_vice_city": {"want": "Opening montage: a Vice City establishing shot (official trailer, licensed or permitted)",
+                       "game": "gtavc", "chapter": "ch01"},
+    "open_san_andreas": {"want": "Opening montage: a San Andreas establishing shot (official trailer, licensed or permitted)",
+                         "game": "gtasa", "chapter": "ch01"},
+    "open_liberty_city": {"want": "Opening montage: a Liberty City establishing shot (official trailer, licensed or permitted)",
+                          "game": "gta3", "chapter": "ch01"},
 }
+
+# Official character art (render review 2026-12-01): optional slots shown in the character tiles and the
+# relationship web once the owner registers artwork with its rights (draft/register_footage.py --art).
+# Until then each protagonist is a drawn tile: name, game and year over his own world.
+ART = {"art_vic": "Victor Vance", "art_tommy": "Tommy Vercetti", "art_cj": "Carl Johnson",
+       "art_toni": "Toni Cipriani", "art_mike": "Mike", "art_claude": "Claude"}
 
 
 def FOOT(slot):
     return {"kind": "_footage", "slot": slot}
 
 
-def resolve_footage(chs, registered):
-    """Swap each footage slot for the registered clip, or drop it."""
+def resolve_footage(chs, registered=None):
+    """Each footage slot becomes a pipeline 'slot' visual (2026-12-01 render review): the pipeline uses the clip
+    once the owner registers it in assets/provenance.json, and skips it until then, so registering footage later
+    needs no script change. Rights are checked by the storyboard and again before publishing."""
     for _, _, _, _, segs in chs:
         for sg in segs:
-            out = []
-            for v in sg[2]:
-                if v.get("kind") != "_footage":
-                    out.append(v)
-                elif v["slot"] in registered:
-                    out.append({"kind": "user_asset", "id": f"clip_{v['slot']}", "asset_id": v["slot"],
-                                "max_seconds": MAX_CLIP_SECONDS})
-            sg[2][:] = out
+            for i, v in enumerate(sg[2]):
+                if v.get("kind") == "_footage":
+                    info = FOOTAGE[v["slot"]]
+                    sg[2][i] = {"kind": "slot", "id": f"clip_{v['slot']}", "slot": v["slot"], "want": info["want"],
+                                "max_seconds": MAX_CLIP_SECONDS}
 
 # ---------------------------------------------------------------- sources (new research, 2026-12-01)
 def src(id, title, url, family, note="Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."):
@@ -582,38 +643,65 @@ CITY_LC = "Fictional East Coast American city of the late 1990s: brick tenements
 
 CHAPTERS = [
  ("ch01", "Six Lives, One World", "Hook: six protagonists whose stories cross.", 90, [
+  # Opening (render review 2026-12-01): establish the games at once. A fast montage of the three worlds in their
+  # own looks, then the six as a relationship web, then their tiles. The four original illustrations are kept
+  # here, hidden, because paid images are cached by prompt and order; they first appear in their own chapters.
   ("Six criminals. One shared world. Seventeen years of story, from 1984 to 2001.", ["C01", "C03"],
-   [ill("Atmospheric, non-graphic. Six empty chairs in a row in a dim interrogation-style room, a single hanging lamp, each chair "
+   [hide(ill("Atmospheric, non-graphic. Six empty chairs in a row in a dim interrogation-style room, a single hanging lamp, each chair "
         "with a different small object on its seat: a folded army cap, a gold wristwatch, a green bandana, a fedora, a set of car "
-        "keys, a cracked leather glove. No people. No text.", id="img_six_chairs", motion="zoom_in")]),
+        "keys, a cracked leather glove. No people. No text.", id="img_six_chairs", motion="zoom_in")),
+    FOOT("open_vice_city"),
+    frame("VICE CITY", "1984", "img_tower", "vice_city", "zoom_in"),
+    frame("VICE CITY", "1986", "img_mansion", "vice_city", "zoom_to:0.5,0.4,0.3"),
+    FOOT("open_san_andreas"),
+    frame("SAN ANDREAS", "1992", "img_culdesac", "san_andreas", "pan_right"),
+    frame("LAS VENTURAS", "1992", "img_casino", "san_andreas", "zoom_in"),
+    FOOT("open_liberty_city"),
+    frame("LIBERTY CITY", "1998", "img_pier", "liberty_city", "pan_left"),
+    frame("GTA ADVANCE", "2000", "img_topdown", "handheld", "zoom_in"),
+    frame("LIBERTY CITY", "2001", "img_construction", "liberty_city", "zoom_out")]),
   ("One of them dies in another's opening scene.", [E("C20")],
-   [ill("Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, "
-        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")]),
+   [hide(ill("Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, "
+        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")), web(1, ["dies"])]),
   ("One wins another's garage in a street race, and loses his girlfriend to him.", ["C10"],
-   [ill("Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep "
-        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")]),
+   [hide(ill("Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep "
+        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")), web(2, ["garage"])]),
   ("And one gives jobs to a silent newcomer who will end up killing his boss.", ["C17", "C25"],
-   [ill("Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash "
-        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")]),
+   [hide(ill("Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash "
+        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")), web(3, ["jobs"])]),
   ("These are the six protagonists of Grand Theft Auto's 3D era: how they rose, how their stories ended, and what "
    "happened after.", ["C01"],
-   [card("title", "EVERY 3D-ERA PROTAGONIST", ["How they rose & what happened after"], motion="zoom_in")]),
+   [tiles("THE SIX", reveal=True),
+    dict(card("title", "EVERY 3D-ERA PROTAGONIST", ["How they rose & what happened after"], motion="zoom_in"),
+         bg_of="img_tower", look="vice_city")]),
   ("Full spoilers ahead for all six games. Nothing here spoils GTA VI.", [E("C52")],
-   [reuse("img_six_chairs", "zoom_out")], {"pause_after": 0.8}),
+   [dict(card("map", "ONE SHARED WORLD", motion="none", reveal=True), markers=[
+       {"label": "VICE CITY", "sub": "1984 · 1986", "lonlat": [-80.2, 25.8], "look": "vice_city"},
+       {"label": "SAN ANDREAS", "sub": "1992", "lonlat": [-118.2, 34.0], "look": "san_andreas"},
+       {"label": "LIBERTY CITY", "sub": "1998 · 2000 · 2001", "lonlat": [-74.0, 40.7], "look": "liberty_city",
+        "side": "left"}])], {"pause_after": 0.8}),
  ]),
  ("ch02", "One Universe", "Continuity and the story-order timeline.", 80, [
   ("Rockstar calls this world the 3D Universe. It began with Grand Theft Auto III and ended with Vice City Stories.",
-   ["C01", "C02"], [CARD]),
+   ["C01", "C02"], [CARD, frame("THE 3D UNIVERSE", "1984 – 2001", "img_mansion", "vice_city", "zoom_out")]),
   ("It is its own continuity. Before it came the 2D Universe, the original top-down games. After it came the HD "
-   "Universe, from GTA IV to GTA VI. Both reuse the city names, but their stories don't connect to these six.", ["C02", E("C03"), E("C52")],
-   [card("rows", "THREE SEPARATE WORLDS", rows=[["2D UNIVERSE", "the top-down originals"], ["3D UNIVERSE", "this video"],
-                                                ["HD UNIVERSE", "GTA IV, V and VI"]], reveal=True)]),
+   "Universe, from GTA IV to GTA VI. Both reuse the city names, but their stories don't connect to these six.",
+   ["C02", E("C03"), E("C52")],
+   [dict(card("worlds", "THREE SEPARATE WORLDS", reveal=True, cues=["2D", "HD"]), panels=[
+       {"title": "2D UNIVERSE", "sub": "the top-down originals", "look": "handheld", "image": "img_topdown", "at": 2},
+       {"title": "3D UNIVERSE", "sub": "1984 – 2001", "look": "vice_city", "image": "img_tower", "focus": True,
+        "badge": "THIS VIDEO", "at": 1},
+       {"title": "HD UNIVERSE", "sub": "GTA IV, V and VI", "look": "hd_universe", "at": 3}])]),
   ("So we'll go in story order, not release order: 1984 and 1986 in Vice City, 1992 in San Andreas, then 1998, 2000 and "
    "2001 in Liberty City.", ["C03"],
-   [dict(card("rows", "STORY ORDER", rows=[["1984", "Vice City Stories", "1984"], ["1986", "Vice City", "1986"],
-                                            ["1992", "San Andreas", "1992"], ["1998", "Liberty City Stories", "1998"],
-                                            ["2000", "GTA Advance", "2000"], ["2001", "GTA III", "2001"]]), reveal=True,
-         id="v_timeline")]),
+   [dict(card("timeline", "STORY ORDER", reveal=True, cues=["1984", "1986", "1992", "1998", "2000", "2001"]),
+         id="v_timeline", events=[
+       {"year": 1984, "label": "VIC", "sub": "Vice City Stories", "look": "vice_city"},
+       {"year": 1986, "label": "TOMMY", "sub": "Vice City", "look": "vice_city"},
+       {"year": 1992, "label": "CJ", "sub": "San Andreas", "look": "san_andreas"},
+       {"year": 1998, "label": "TONI", "sub": "Liberty City Stories", "look": "liberty_city"},
+       {"year": 2000, "label": "MIKE", "sub": "GTA Advance", "look": "handheld"},
+       {"year": 2001, "label": "CLAUDE", "sub": "GTA III", "look": "liberty_city"}])]),
  ]),
  ("ch03", "Victor Vance: The Soldier", "1984. The man who wanted out.", 270, [
   ("Victor Vance is a corporal in the U.S. Army, stationed at Fort Baxter outside Vice City.", [E("C10")],
@@ -714,7 +802,11 @@ CHAPTERS = [
                   bg_of="img_squadcar")]),
   ("With Sweet behind bars, CJ is forced out of Los Santos, and his rise happens across the rest of the state.", ["C36"],
    [ill("Wide, hopeful, non-graphic. A long early-1990s desert highway at dawn leading toward a distant hilly bay city with a "
-        "large suspension bridge, an old car's taillights heading away. No people visible.", id="img_highway")]),
+        "large suspension bridge, an old car's taillights heading away. No people visible.", id="img_highway"),
+    dict(card("map", "CJ'S ROAD, 1992", motion="none", reveal=True), outline="none", route=True, loop=True, markers=[
+        {"label": "LOS SANTOS", "sub": "home, then exile", "x": 0.6, "y": 0.6, "look": "san_andreas"},
+        {"label": "SAN FIERRO", "sub": "Ryder, the garage", "x": 0.2, "y": 0.36, "look": "san_andreas"},
+        {"label": "LAS VENTURAS", "sub": "the casino heist", "x": 0.66, "y": 0.26, "look": "san_andreas"}])]),
   ("Along the way, government agent Mike Toreno offers a deal: work for him, and Sweet gets out of prison.", ["C45"],
    [reuse("img_squadcar", "pan_right")]),
   ("In San Fierro, CJ settles one score. He corners Ryder at Pier 69 and kills him.", ["C46"],
@@ -767,7 +859,11 @@ CHAPTERS = [
    "construction site, held through a front company for the Colombian Cartel.", ["C55"],
    [ill("Bleak, non-graphic. A fenced-off urban construction site at dusk on a fictional East Coast island, cranes, a huge "
         "excavated pit, the shells of a few old brick buildings at the edge, generic hoardings with no logos or text. "
-        "No people.", id="img_construction"), FOOT("gta3_fort_staunton")]),
+        "No people.", id="img_construction"), FOOT("gta3_fort_staunton"),
+    dict(card("compare", "FORT STAUNTON", motion="none", reveal=True, cues=["Three"]),
+         left={"label": "1998", "sub": "Liberty City Stories: the tunnels", "image": "img_tunnel", "look": "liberty_city"},
+         right={"label": "2001", "sub": "GTA III: a fenced-off construction site", "image": "img_construction",
+                "look": "liberty_city"})]),
   ("Back in the war, Toni kills Paulie Sindacco, head of a rival family. But the families were never the real enemy.", ["C16"], [reuse("img_envelope", "zoom_in")]),
   ("Behind the whole war is the Sicilian Mafia: its underboss, Massimo Torini, has been setting the families against each "
    "other.", ["C15"],
@@ -841,9 +937,10 @@ CHAPTERS = [
    [reuse("img_construction", "zoom_in")]),
   ("It's the trick Love watched Avery Carrington use in Vice City fifteen years earlier. The apprentice learned his lesson.",
    [E("C62"), E("C59")],
-   [card("rows", "THE SAME PLAYBOOK", rows=[["1986, VICE CITY", "Avery starts a gang war"], ["2001, LIBERTY CITY",
-                                                                                           "Love starts a gang war"]],
-         reveal=True, bg_of="img_funeral")]),
+   [dict(card("compare", "THE SAME PLAYBOOK", motion="none", reveal=True, cues=["apprentice"]),
+         left={"label": "1986 · VICE CITY", "sub": "Avery starts a gang war", "image": "img_funeral", "look": "vice_city"},
+         right={"label": "2001 · LIBERTY CITY", "sub": "Love starts a gang war", "image": "img_condo",
+                "look": "liberty_city"})]),
   ("And the trail leads back to Catalina, who is now running the Colombian Cartel.", ["C41"],
    [reuse("img_alley", "zoom_in")]),
   ("In the final mission, she holds Maria and demands half a million dollars.", ["C26"],
@@ -863,32 +960,32 @@ CHAPTERS = [
  ]),
  ("ch09", "What They Share", "The pattern across six lives.", 140, [
   ("Six protagonists, and every one of them is betrayed by someone close.", ["C30"],
-   [CARD, reuse("img_six_chairs", "zoom_in")]),
+   [CARD, dict(web(4), motion="zoom_in")]),
   ("A sergeant framed Vic. Lance turned on Tommy. Big Smoke and Ryder turned on CJ. Toni's own mother put a hit on him. "
    "Vinnie faked his death on Mike. And Catalina left Claude for the police.", ["C30", "C47"],
    [card("rows", "BETRAYED BY", rows=[["VIC", "his sergeant", "sergeant"], ["TOMMY", "Lance", "Lance"],
                                       ["CJ", "Big Smoke and Ryder", "Ryder"], ["TONI", "his own mother", "mother"],
                                       ["MIKE", "Vinnie", "Vinnie"], ["CLAUDE", "Catalina", "Catalina"]], reveal=True,
-         bg_of="img_six_chairs")]),
+         bg_of="img_alley")]),
   ("Toni is the exception in a different way. Even after his own mother's hit, he never turns on the Leones.", ["C42"],
    [reuse("img_chess", "pan_left")]),
   ("And only one of the six is shown dying: Vic, in the first minutes of Vice City.", [E("C20")],
    [reuse("img_empty_case", "zoom_in")]),
   ("The rest simply walk out of their stories. Tommy stops answering calls, CJ stays on Grove Street, Toni fades from view, "
    "Mike flies away, and Claude walks off after a gunshot.", ["C33", "C13", "C17", "C20", "C26"],
-   [card("rows", "LAST SEEN", rows=[["VIC", "killed, 1986"], ["TOMMY", "not taking calls"], ["CJ", "Grove Street"],
-                                    ["TONI", "a capo, 2001"], ["MIKE", "on a jet out"], ["CLAUDE", "alive, whereabouts unknown"]],
-         reveal=True, bg_of="img_six_chairs")]),
+   [dict(tiles("LAST SEEN", reveal=True, tags=["KILLED, 1986", "NOT TAKING CALLS", "GROVE STREET", "A CAPO, 2001",
+                                                "ON A JET OUT", "ALIVE, WHEREABOUTS UNKNOWN"]),
+         cues=["Tommy", "CJ", "Toni", "Mike", "Claude"])]),
   ("That's what makes this world special. One man's ending is another's opening scene, and six games add up to a "
    "single seventeen-year criminal history.", ["C01", "C03"],
-   [reuse("img_six_chairs", "zoom_out")]),
+   [dict(web(4, heading="ONE STORY, SIX LIVES"), motion="zoom_out")]),
   ("Then it stops. The 3D Universe's timeline ends in 2001, Rockstar's next games started a new world from scratch, "
    "and none of these six has been seen since.", ["C02", "C03"],
-   [reuse("img_bridge", "zoom_out")]),
+   [reuse("v_timeline", "zoom_out")]),
   ("Which of the six got the best ending? And whose story do you wish Rockstar had finished? Tell us in the comments.",
    ["C01"],
    [dict(card("title", "UNPLAYED HISTORY", ["Sources for every claim are linked in the description."]),
-         bg_of="img_six_chairs")], {"pause_after": 4.0}),
+         bg_of="img_mansion", look="vice_city")], {"pause_after": 4.0}),
  ]),
 ]
 
@@ -940,7 +1037,14 @@ def engagement_pass(chs):
             if len(sg) > 3 and sg[3].get("pause_after", 0) >= 3:
                 continue  # the end card holds
             secs = len(sg[0].split()) / SPEECH_WPS + (sg[3].get("pause_after", 0.45) if len(sg) > 3 else 0.45)
-            while secs / max(len(visuals), 1) > MAX_HOLD:
+            def shots():
+                n = 0
+                for v in visuals:
+                    if v.get("show") is False or v.get("kind") == "slot":
+                        continue
+                    n += len(graphics.steps(v)) if v.get("reveal") and v.get("style") in graphics.STYLES else 1
+                return n
+            while secs / max(shots(), 1) > MAX_HOLD:
                 src = next((v for v in reversed(visuals) if v.get("kind") in ("illustration", "reuse")), None)
                 bg = next((v.get("bg_of") for v in reversed(visuals) if v.get("bg_of")), None)
                 if src is None and bg is None:

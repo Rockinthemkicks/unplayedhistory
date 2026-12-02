@@ -17,7 +17,120 @@
           "id": "img_six_chairs",
           "kind": "illustration",
           "prompt": "Atmospheric, non-graphic. Six empty chairs in a row in a dim interrogation-style room, a single hanging lamp, each chair with a different small object on its seat: a folded army cap, a gold wristwatch, a green bandana, a fedora, a set of car keys, a cracked leather glove. No people. No text.",
-          "motion": "zoom_in"
+          "motion": "zoom_in",
+          "show": false
+        },
+        {
+          "id": "clip_open_vice_city",
+          "kind": "slot",
+          "slot": "open_vice_city",
+          "want": "Opening montage: a Vice City establishing shot (official trailer, licensed or permitted)",
+          "max_seconds": 6
+        },
+        {
+          "id": "v003",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "VICE CITY",
+          "lines": [
+            "1984"
+          ],
+          "rows": [],
+          "motion": "zoom_in",
+          "bg_of": "img_tower",
+          "look": "vice_city"
+        },
+        {
+          "id": "v004",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "VICE CITY",
+          "lines": [
+            "1986"
+          ],
+          "rows": [],
+          "motion": "zoom_to:0.5,0.4,0.3",
+          "bg_of": "img_mansion",
+          "look": "vice_city"
+        },
+        {
+          "id": "clip_open_san_andreas",
+          "kind": "slot",
+          "slot": "open_san_andreas",
+          "want": "Opening montage: a San Andreas establishing shot (official trailer, licensed or permitted)",
+          "max_seconds": 6
+        },
+        {
+          "id": "v006",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "SAN ANDREAS",
+          "lines": [
+            "1992"
+          ],
+          "rows": [],
+          "motion": "pan_right",
+          "bg_of": "img_culdesac",
+          "look": "san_andreas"
+        },
+        {
+          "id": "v007",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "LAS VENTURAS",
+          "lines": [
+            "1992"
+          ],
+          "rows": [],
+          "motion": "zoom_in",
+          "bg_of": "img_casino",
+          "look": "san_andreas"
+        },
+        {
+          "id": "clip_open_liberty_city",
+          "kind": "slot",
+          "slot": "open_liberty_city",
+          "want": "Opening montage: a Liberty City establishing shot (official trailer, licensed or permitted)",
+          "max_seconds": 6
+        },
+        {
+          "id": "v009",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "LIBERTY CITY",
+          "lines": [
+            "1998"
+          ],
+          "rows": [],
+          "motion": "pan_left",
+          "bg_of": "img_pier",
+          "look": "liberty_city"
+        },
+        {
+          "id": "v010",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "GTA ADVANCE",
+          "lines": [
+            "2000"
+          ],
+          "rows": [],
+          "motion": "zoom_in",
+          "bg_of": "img_topdown",
+          "look": "handheld"
+        },
+        {
+          "id": "v011",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "LIBERTY CITY",
+          "lines": [
+            "2001"
+          ],
+          "rows": [],
+          "motion": "zoom_out",
+          "bg_of": "img_construction",
+          "look": "liberty_city"
         }
       ]
     },
@@ -34,7 +147,80 @@
         {
           "id": "img_empty_case",
           "kind": "illustration",
-          "prompt": "Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, scattered cash blown by the wind, distant flashing police lights. No people, no bodies."
+          "prompt": "Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, scattered cash blown by the wind, distant flashing police lights. No people, no bodies.",
+          "show": false
+        },
+        {
+          "id": "v013",
+          "kind": "text_card",
+          "style": "web",
+          "heading": "SIX LIVES, ONE WORLD",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "nodes": [
+            {
+              "id": "vic",
+              "label": "VIC",
+              "sub": "1984",
+              "look": "vice_city",
+              "art": "art_vic",
+              "initials": "VV"
+            },
+            {
+              "id": "tommy",
+              "label": "TOMMY",
+              "sub": "1986",
+              "look": "vice_city",
+              "art": "art_tommy",
+              "initials": "TV"
+            },
+            {
+              "id": "mike",
+              "label": "MIKE",
+              "sub": "2000",
+              "look": "handheld",
+              "art": "art_mike",
+              "initials": "M"
+            },
+            {
+              "id": "cj",
+              "label": "CJ",
+              "sub": "1992",
+              "look": "san_andreas",
+              "art": "art_cj",
+              "initials": "CJ"
+            },
+            {
+              "id": "claude",
+              "label": "CLAUDE",
+              "sub": "2001",
+              "look": "liberty_city",
+              "art": "art_claude",
+              "initials": "C"
+            },
+            {
+              "id": "toni",
+              "label": "TONI",
+              "sub": "1998",
+              "look": "liberty_city",
+              "art": "art_toni",
+              "initials": "TC"
+            }
+          ],
+          "edges": [
+            {
+              "from": "vic",
+              "to": "tommy",
+              "label": "dies in his opening scene"
+            }
+          ],
+          "banner": true,
+          "cues": [
+            "dies"
+          ],
+          "reveal_start": 0
         }
       ]
     },
@@ -51,7 +237,85 @@
         {
           "id": "img_race",
           "kind": "illustration",
-          "prompt": "Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates."
+          "prompt": "Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.",
+          "show": false
+        },
+        {
+          "id": "v015",
+          "kind": "text_card",
+          "style": "web",
+          "heading": "SIX LIVES, ONE WORLD",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "nodes": [
+            {
+              "id": "vic",
+              "label": "VIC",
+              "sub": "1984",
+              "look": "vice_city",
+              "art": "art_vic",
+              "initials": "VV"
+            },
+            {
+              "id": "tommy",
+              "label": "TOMMY",
+              "sub": "1986",
+              "look": "vice_city",
+              "art": "art_tommy",
+              "initials": "TV"
+            },
+            {
+              "id": "mike",
+              "label": "MIKE",
+              "sub": "2000",
+              "look": "handheld",
+              "art": "art_mike",
+              "initials": "M"
+            },
+            {
+              "id": "cj",
+              "label": "CJ",
+              "sub": "1992",
+              "look": "san_andreas",
+              "art": "art_cj",
+              "initials": "CJ"
+            },
+            {
+              "id": "claude",
+              "label": "CLAUDE",
+              "sub": "2001",
+              "look": "liberty_city",
+              "art": "art_claude",
+              "initials": "C"
+            },
+            {
+              "id": "toni",
+              "label": "TONI",
+              "sub": "1998",
+              "look": "liberty_city",
+              "art": "art_toni",
+              "initials": "TC"
+            }
+          ],
+          "edges": [
+            {
+              "from": "vic",
+              "to": "tommy",
+              "label": "dies in his opening scene"
+            },
+            {
+              "from": "cj",
+              "to": "claude",
+              "label": "wins his garage, loses Catalina to him"
+            }
+          ],
+          "banner": true,
+          "cues": [
+            "garage"
+          ],
+          "reveal_start": 1
         }
       ]
     },
@@ -69,7 +333,90 @@
         {
           "id": "img_envelope",
           "kind": "illustration",
-          "prompt": "Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash and a single key pushed across the table, smoke from an ashtray. No people."
+          "prompt": "Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash and a single key pushed across the table, smoke from an ashtray. No people.",
+          "show": false
+        },
+        {
+          "id": "v017",
+          "kind": "text_card",
+          "style": "web",
+          "heading": "SIX LIVES, ONE WORLD",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "nodes": [
+            {
+              "id": "vic",
+              "label": "VIC",
+              "sub": "1984",
+              "look": "vice_city",
+              "art": "art_vic",
+              "initials": "VV"
+            },
+            {
+              "id": "tommy",
+              "label": "TOMMY",
+              "sub": "1986",
+              "look": "vice_city",
+              "art": "art_tommy",
+              "initials": "TV"
+            },
+            {
+              "id": "mike",
+              "label": "MIKE",
+              "sub": "2000",
+              "look": "handheld",
+              "art": "art_mike",
+              "initials": "M"
+            },
+            {
+              "id": "cj",
+              "label": "CJ",
+              "sub": "1992",
+              "look": "san_andreas",
+              "art": "art_cj",
+              "initials": "CJ"
+            },
+            {
+              "id": "claude",
+              "label": "CLAUDE",
+              "sub": "2001",
+              "look": "liberty_city",
+              "art": "art_claude",
+              "initials": "C"
+            },
+            {
+              "id": "toni",
+              "label": "TONI",
+              "sub": "1998",
+              "look": "liberty_city",
+              "art": "art_toni",
+              "initials": "TC"
+            }
+          ],
+          "edges": [
+            {
+              "from": "vic",
+              "to": "tommy",
+              "label": "dies in his opening scene"
+            },
+            {
+              "from": "cj",
+              "to": "claude",
+              "label": "wins his garage, loses Catalina to him"
+            },
+            {
+              "from": "toni",
+              "to": "claude",
+              "label": "gives him jobs; he kills Toni's boss"
+            }
+          ],
+          "banner": true,
+          "cues": [
+            "jobs"
+          ],
+          "reveal_start": 2
         }
       ]
     },
@@ -84,7 +431,61 @@
       ],
       "visuals": [
         {
-          "id": "v005",
+          "id": "v018",
+          "kind": "text_card",
+          "style": "tiles",
+          "heading": "THE SIX",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "tiles": [
+            {
+              "name": "VICTOR VANCE",
+              "sub": "Vice City Stories · 1984",
+              "look": "vice_city",
+              "image": "img_base",
+              "art": "art_vic"
+            },
+            {
+              "name": "TOMMY VERCETTI",
+              "sub": "Vice City · 1986",
+              "look": "vice_city",
+              "image": "img_mansion",
+              "art": "art_tommy"
+            },
+            {
+              "name": "CARL JOHNSON",
+              "sub": "San Andreas · 1992",
+              "look": "san_andreas",
+              "image": "img_culdesac",
+              "art": "art_cj"
+            },
+            {
+              "name": "TONI CIPRIANI",
+              "sub": "Liberty City Stories · 1998",
+              "look": "liberty_city",
+              "image": "img_pier",
+              "art": "art_toni"
+            },
+            {
+              "name": "MIKE",
+              "sub": "GTA Advance · 2000",
+              "look": "handheld",
+              "image": "img_topdown",
+              "art": "art_mike"
+            },
+            {
+              "name": "CLAUDE",
+              "sub": "GTA III · 2001",
+              "look": "liberty_city",
+              "image": "img_alley",
+              "art": "art_claude"
+            }
+          ]
+        },
+        {
+          "id": "v019",
           "kind": "text_card",
           "style": "title",
           "heading": "EVERY 3D-ERA PROTAGONIST",
@@ -92,7 +493,9 @@
             "How they rose & what happened after"
           ],
           "rows": [],
-          "motion": "zoom_in"
+          "motion": "zoom_in",
+          "bg_of": "img_tower",
+          "look": "vice_city"
         }
       ]
     },
@@ -107,10 +510,44 @@
       ],
       "visuals": [
         {
-          "id": "v006",
-          "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "zoom_out"
+          "id": "v020",
+          "kind": "text_card",
+          "style": "map",
+          "heading": "ONE SHARED WORLD",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "markers": [
+            {
+              "label": "VICE CITY",
+              "sub": "1984 · 1986",
+              "lonlat": [
+                -80.2,
+                25.8
+              ],
+              "look": "vice_city"
+            },
+            {
+              "label": "SAN ANDREAS",
+              "sub": "1992",
+              "lonlat": [
+                -118.2,
+                34.0
+              ],
+              "look": "san_andreas"
+            },
+            {
+              "label": "LIBERTY CITY",
+              "sub": "1998 · 2000 · 2001",
+              "lonlat": [
+                -74.0,
+                40.7
+              ],
+              "look": "liberty_city",
+              "side": "left"
+            }
+          ]
         }
       ],
       "pause_after": 0.8
@@ -127,8 +564,21 @@
       ],
       "visuals": [
         {
-          "id": "v007",
+          "id": "v021",
           "kind": "chapter_card"
+        },
+        {
+          "id": "v022",
+          "kind": "text_card",
+          "style": "frame",
+          "heading": "THE 3D UNIVERSE",
+          "lines": [
+            "1984 – 2001"
+          ],
+          "rows": [],
+          "motion": "zoom_out",
+          "bg_of": "img_mansion",
+          "look": "vice_city"
         }
       ]
     },
@@ -145,27 +595,42 @@
       ],
       "visuals": [
         {
-          "id": "v008",
+          "id": "v023",
           "kind": "text_card",
-          "style": "rows",
+          "style": "worlds",
           "heading": "THREE SEPARATE WORLDS",
           "lines": [],
-          "rows": [
-            [
-              "2D UNIVERSE",
-              "the top-down originals"
-            ],
-            [
-              "3D UNIVERSE",
-              "this video"
-            ],
-            [
-              "HD UNIVERSE",
-              "GTA IV, V and VI"
-            ]
-          ],
+          "rows": [],
           "motion": "none",
-          "reveal": true
+          "reveal": true,
+          "cues": [
+            "2D",
+            "HD"
+          ],
+          "panels": [
+            {
+              "title": "2D UNIVERSE",
+              "sub": "the top-down originals",
+              "look": "handheld",
+              "image": "img_topdown",
+              "at": 2
+            },
+            {
+              "title": "3D UNIVERSE",
+              "sub": "1984 – 2001",
+              "look": "vice_city",
+              "image": "img_tower",
+              "focus": true,
+              "badge": "THIS VIDEO",
+              "at": 1
+            },
+            {
+              "title": "HD UNIVERSE",
+              "sub": "GTA IV, V and VI",
+              "look": "hd_universe",
+              "at": 3
+            }
+          ]
         }
       ]
     },
@@ -182,43 +647,58 @@
         {
           "id": "v_timeline",
           "kind": "text_card",
-          "style": "rows",
+          "style": "timeline",
           "heading": "STORY ORDER",
           "lines": [],
-          "rows": [
-            [
-              "1984",
-              "Vice City Stories",
-              "1984"
-            ],
-            [
-              "1986",
-              "Vice City",
-              "1986"
-            ],
-            [
-              "1992",
-              "San Andreas",
-              "1992"
-            ],
-            [
-              "1998",
-              "Liberty City Stories",
-              "1998"
-            ],
-            [
-              "2000",
-              "GTA Advance",
-              "2000"
-            ],
-            [
-              "2001",
-              "GTA III",
-              "2001"
-            ]
-          ],
+          "rows": [],
           "motion": "none",
-          "reveal": true
+          "reveal": true,
+          "cues": [
+            "1984",
+            "1986",
+            "1992",
+            "1998",
+            "2000",
+            "2001"
+          ],
+          "events": [
+            {
+              "year": 1984,
+              "label": "VIC",
+              "sub": "Vice City Stories",
+              "look": "vice_city"
+            },
+            {
+              "year": 1986,
+              "label": "TOMMY",
+              "sub": "Vice City",
+              "look": "vice_city"
+            },
+            {
+              "year": 1992,
+              "label": "CJ",
+              "sub": "San Andreas",
+              "look": "san_andreas"
+            },
+            {
+              "year": 1998,
+              "label": "TONI",
+              "sub": "Liberty City Stories",
+              "look": "liberty_city"
+            },
+            {
+              "year": 2000,
+              "label": "MIKE",
+              "sub": "GTA Advance",
+              "look": "handheld"
+            },
+            {
+              "year": 2001,
+              "label": "CLAUDE",
+              "sub": "GTA III",
+              "look": "liberty_city"
+            }
+          ]
         }
       ]
     },
@@ -233,13 +713,20 @@
       ],
       "visuals": [
         {
-          "id": "v010",
+          "id": "v025",
           "kind": "chapter_card"
         },
         {
           "id": "img_base",
           "kind": "illustration",
           "prompt": "Calm, non-graphic. A fictional 1980s army base by a subtropical coast at dawn: chain-link fence, a guard tower, olive barracks, palm trees beyond, a single folded uniform on a footlocker in the foreground. No people, no insignia."
+        },
+        {
+          "id": "clip_vcs_base",
+          "kind": "slot",
+          "slot": "vcs_base",
+          "want": "Vice City Stories: Fort Baxter air base, free roam",
+          "max_seconds": 6
         }
       ]
     },
@@ -254,7 +741,7 @@
       ],
       "visuals": [
         {
-          "id": "v012",
+          "id": "v028",
           "kind": "text_card",
           "style": "rows",
           "heading": "VICTOR VANCE",
@@ -294,7 +781,7 @@
           "prompt": "Tense, non-graphic. A drab 1980s army office desk: a discharge form with a red stamp (no legible words), a dog tag chain, a ceiling fan's shadow, harsh light through blinds. No people."
         },
         {
-          "id": "v014",
+          "id": "v030",
           "kind": "reuse",
           "of": "img_discharge",
           "motion": "zoom_to:0.3,0.4,0.5"
@@ -317,7 +804,7 @@
           "prompt": "Gritty, non-graphic. A run-down 1980s trailer park at the edge of a subtropical city at sunset: rusted trailers, a chain-link fence, a pickup truck, the neon skyline far behind. No people."
         },
         {
-          "id": "v016",
+          "id": "v032",
           "kind": "reuse",
           "of": "img_trailer",
           "motion": "pan_left"
@@ -335,7 +822,7 @@
       ],
       "visuals": [
         {
-          "id": "v017",
+          "id": "v033",
           "kind": "reuse",
           "of": "img_trailer",
           "motion": "pan_left"
@@ -359,7 +846,7 @@
           "prompt": "Tense, non-graphic. A downtown 1980s office tower at night with a lit penthouse, seen from a dark parking lot, a stack of taped packages in an open car trunk in the foreground. No people, no text on the building."
         },
         {
-          "id": "v019",
+          "id": "v035",
           "kind": "reuse",
           "of": "img_tower",
           "motion": "zoom_to:0.7,0.55,0.5"
@@ -382,7 +869,7 @@
           "prompt": "Close-up, playful but tense, non-graphic. A generic laminated ID card on a desk with a blank photo square, scissors, a glue stick and a cut-out portrait silhouette with no face details, under a desk lamp. No readable text."
         },
         {
-          "id": "v021",
+          "id": "v037",
           "kind": "reuse",
           "of": "img_fake_id",
           "motion": "zoom_out"
@@ -407,7 +894,7 @@
           "prompt": "Somber, non-graphic. Rain on the window of a 1980s apartment at night, a single wilting flower in a glass on the sill, a downtown tower lit up in the distance. No people."
         },
         {
-          "id": "v023",
+          "id": "v039",
           "kind": "reuse",
           "of": "img_rain_window",
           "motion": "zoom_to:0.5,0.3,0.45"
@@ -442,7 +929,7 @@
       ],
       "visuals": [
         {
-          "id": "v025",
+          "id": "v041",
           "kind": "text_card",
           "style": "stamp",
           "heading": "“I AM NOT INTERESTED.”",
@@ -466,7 +953,7 @@
       ],
       "visuals": [
         {
-          "id": "v026",
+          "id": "v042",
           "kind": "reuse",
           "of": "img_rain_window",
           "motion": "pan_right"
@@ -485,13 +972,13 @@
       ],
       "visuals": [
         {
-          "id": "v027",
+          "id": "v043",
           "kind": "reuse",
           "of": "img_empty_case",
           "motion": "zoom_in"
         },
         {
-          "id": "v028",
+          "id": "v044",
           "kind": "text_card",
           "style": "stamp",
           "heading": "KILLED, 1986",
@@ -517,11 +1004,11 @@
       ],
       "visuals": [
         {
-          "id": "v029",
+          "id": "v045",
           "kind": "chapter_card"
         },
         {
-          "id": "v030",
+          "id": "v046",
           "kind": "text_card",
           "style": "stamp",
           "heading": "“TWENTY-FOUR CARAT GOLD.”",
@@ -551,7 +1038,7 @@
           "prompt": "Moody, non-graphic. A 1980s prison release: a steel gate opening onto a grey northern street, a paper bag of belongings on a bench, a cold sky. No people."
         },
         {
-          "id": "v032",
+          "id": "v048",
           "kind": "text_card",
           "style": "rows",
           "heading": "TOMMY VERCETTI",
@@ -586,7 +1073,7 @@
       ],
       "visuals": [
         {
-          "id": "v033",
+          "id": "v049",
           "kind": "reuse",
           "of": "img_empty_case",
           "motion": "pan_left"
@@ -627,7 +1114,7 @@
           "prompt": "Somber, non-graphic. A 1980s cemetery under palm trees at noon, mourners' umbrellas abandoned on the grass, a small open notebook and pen left on a bench in the foreground. No people."
         },
         {
-          "id": "v036",
+          "id": "v052",
           "kind": "reuse",
           "of": "img_funeral",
           "motion": "pan_right"
@@ -645,10 +1132,17 @@
       ],
       "visuals": [
         {
-          "id": "v037",
+          "id": "v053",
           "kind": "reuse",
           "of": "img_mansion",
           "motion": "zoom_to:0.5,0.4,0.5"
+        },
+        {
+          "id": "clip_vc_mansion",
+          "kind": "slot",
+          "slot": "vc_mansion",
+          "want": "Vice City: the mansion on Starfish Island, free roam",
+          "max_seconds": 6
         }
       ]
     },
@@ -663,7 +1157,7 @@
       ],
       "visuals": [
         {
-          "id": "v038",
+          "id": "v055",
           "kind": "text_card",
           "style": "title",
           "heading": "EL BANCO CORRUPTO GRANDE",
@@ -675,7 +1169,7 @@
           "bg_of": "img_print"
         },
         {
-          "id": "v039",
+          "id": "v056",
           "kind": "reuse",
           "of": "img_print",
           "motion": "zoom_to:0.3,0.4,0.5"
@@ -713,13 +1207,13 @@
       ],
       "visuals": [
         {
-          "id": "v041",
+          "id": "v058",
           "kind": "reuse",
           "of": "img_mansion",
           "motion": "zoom_out"
         },
         {
-          "id": "v042",
+          "id": "v059",
           "kind": "text_card",
           "style": "stamp",
           "heading": "1986: THE TOP",
@@ -748,7 +1242,7 @@
           "prompt": "Lonely, non-graphic. A desert payphone outside a small 1990s rehab clinic at dusk, the receiver dangling off its hook, long shadows, heat haze. No people."
         },
         {
-          "id": "v044",
+          "id": "v061",
           "kind": "reuse",
           "of": "img_payphone",
           "motion": "pan_left"
@@ -766,7 +1260,7 @@
       ],
       "visuals": [
         {
-          "id": "v045",
+          "id": "v062",
           "kind": "text_card",
           "style": "stamp",
           "heading": "FATE: UNKNOWN",
@@ -791,7 +1285,7 @@
       ],
       "visuals": [
         {
-          "id": "v046",
+          "id": "v063",
           "kind": "chapter_card"
         },
         {
@@ -812,7 +1306,7 @@
       ],
       "visuals": [
         {
-          "id": "v048",
+          "id": "v065",
           "kind": "text_card",
           "style": "rows",
           "heading": "CARL JOHNSON",
@@ -852,7 +1346,7 @@
           "prompt": "Tense, non-graphic. The back seat of an early-1990s unmarked police car at night, seen through the rear window: a city street rolling past, a cheap badge on the dashboard with no insignia, an empty wallet on the seat. No people."
         },
         {
-          "id": "v050",
+          "id": "v067",
           "kind": "reuse",
           "of": "img_squadcar",
           "motion": "zoom_to:0.7,0.55,0.5"
@@ -870,7 +1364,7 @@
       ],
       "visuals": [
         {
-          "id": "v051",
+          "id": "v068",
           "kind": "reuse",
           "of": "img_culdesac",
           "motion": "pan_left"
@@ -893,7 +1387,7 @@
           "prompt": "Ominous, non-graphic. A dark green early-1970s-style muscle car parked half inside a dim garage at dusk, its headlights off, a single bare bulb overhead. No logos, no readable plates, no people."
         },
         {
-          "id": "v053",
+          "id": "v070",
           "kind": "reuse",
           "of": "img_sabre",
           "motion": "zoom_out"
@@ -912,7 +1406,7 @@
       ],
       "visuals": [
         {
-          "id": "v054",
+          "id": "v071",
           "kind": "text_card",
           "style": "rows",
           "heading": "THE BETRAYAL",
@@ -936,7 +1430,7 @@
           "bg_of": "img_squadcar"
         },
         {
-          "id": "v055",
+          "id": "v072",
           "kind": "reuse",
           "of": "img_squadcar",
           "motion": "zoom_to:0.5,0.3,0.45"
@@ -959,10 +1453,40 @@
           "prompt": "Wide, hopeful, non-graphic. A long early-1990s desert highway at dawn leading toward a distant hilly bay city with a large suspension bridge, an old car's taillights heading away. No people visible."
         },
         {
-          "id": "v057",
-          "kind": "reuse",
-          "of": "img_highway",
-          "motion": "pan_right"
+          "id": "v074",
+          "kind": "text_card",
+          "style": "map",
+          "heading": "CJ'S ROAD, 1992",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "outline": "none",
+          "route": true,
+          "loop": true,
+          "markers": [
+            {
+              "label": "LOS SANTOS",
+              "sub": "home, then exile",
+              "x": 0.6,
+              "y": 0.6,
+              "look": "san_andreas"
+            },
+            {
+              "label": "SAN FIERRO",
+              "sub": "Ryder, the garage",
+              "x": 0.2,
+              "y": 0.36,
+              "look": "san_andreas"
+            },
+            {
+              "label": "LAS VENTURAS",
+              "sub": "the casino heist",
+              "x": 0.66,
+              "y": 0.26,
+              "look": "san_andreas"
+            }
+          ]
         }
       ]
     },
@@ -977,7 +1501,7 @@
       ],
       "visuals": [
         {
-          "id": "v058",
+          "id": "v075",
           "kind": "reuse",
           "of": "img_squadcar",
           "motion": "pan_right"
@@ -1012,16 +1536,16 @@
       ],
       "visuals": [
         {
-          "id": "v060",
+          "id": "v077",
           "kind": "reuse",
           "of": "img_race",
           "motion": "zoom_in"
         },
         {
-          "id": "v061",
+          "id": "v078",
           "kind": "reuse",
           "of": "img_race",
-          "motion": "zoom_to:0.3,0.4,0.5"
+          "motion": "pan_right"
         }
       ]
     },
@@ -1054,10 +1578,17 @@
       ],
       "visuals": [
         {
-          "id": "v063",
+          "id": "v080",
           "kind": "reuse",
           "of": "img_culdesac",
           "motion": "zoom_out"
+        },
+        {
+          "id": "clip_sa_grove_street",
+          "kind": "slot",
+          "slot": "sa_grove_street",
+          "want": "San Andreas: Grove Street cul-de-sac, free roam",
+          "max_seconds": 6
         }
       ]
     },
@@ -1090,7 +1621,7 @@
       ],
       "visuals": [
         {
-          "id": "v065",
+          "id": "v083",
           "kind": "text_card",
           "style": "stamp",
           "heading": "“EVERYONE'S GONNA REMEMBER MY NAME.”",
@@ -1114,10 +1645,17 @@
       ],
       "visuals": [
         {
-          "id": "v066",
+          "id": "v084",
           "kind": "reuse",
           "of": "img_riot",
           "motion": "pan_right"
+        },
+        {
+          "id": "clip_sa_bridge_finale",
+          "kind": "slot",
+          "slot": "sa_bridge_finale",
+          "want": "San Andreas 'End of the Line': the fire-truck chase (gameplay portion)",
+          "max_seconds": 6
         }
       ]
     },
@@ -1132,13 +1670,13 @@
       ],
       "visuals": [
         {
-          "id": "v067",
+          "id": "v086",
           "kind": "reuse",
           "of": "img_culdesac",
           "motion": "zoom_in"
         },
         {
-          "id": "v068",
+          "id": "v087",
           "kind": "text_card",
           "style": "stamp",
           "heading": "HOME",
@@ -1163,7 +1701,7 @@
       ],
       "visuals": [
         {
-          "id": "v069",
+          "id": "v088",
           "kind": "chapter_card"
         },
         {
@@ -1184,7 +1722,7 @@
       ],
       "visuals": [
         {
-          "id": "v071",
+          "id": "v090",
           "kind": "text_card",
           "style": "rows",
           "heading": "TONI CIPRIANI",
@@ -1225,10 +1763,10 @@
           "prompt": "Cold, moody, non-graphic. Fictional East Coast American city of the late 1990s: brick tenements, elevated rail, wet streets, sodium streetlights, a ferry arriving at a foggy pier at dawn, a single suitcase on the dock. No people."
         },
         {
-          "id": "v073",
+          "id": "v092",
           "kind": "reuse",
           "of": "img_pier",
-          "motion": "pan_left"
+          "motion": "zoom_to:0.3,0.4,0.5"
         }
       ]
     },
@@ -1243,7 +1781,7 @@
       ],
       "visuals": [
         {
-          "id": "v074",
+          "id": "v093",
           "kind": "text_card",
           "style": "rows",
           "heading": "THE WAR, 1998",
@@ -1284,10 +1822,10 @@
           "prompt": "Retro, non-graphic. Late-1990s election campaign posters peeling on a brick wall at night with abstract shapes instead of faces or words, confetti in a puddle, a campaign van parked below. No people, no readable text."
         },
         {
-          "id": "v076",
+          "id": "v095",
           "kind": "reuse",
           "of": "img_campaign",
-          "motion": "zoom_to:0.7,0.55,0.5"
+          "motion": "pan_left"
         }
       ]
     },
@@ -1302,16 +1840,16 @@
       ],
       "visuals": [
         {
-          "id": "v077",
+          "id": "v096",
           "kind": "reuse",
           "of": "img_campaign",
           "motion": "pan_left"
         },
         {
-          "id": "v078",
+          "id": "v097",
           "kind": "reuse",
           "of": "img_campaign",
-          "motion": "zoom_out"
+          "motion": "zoom_to:0.7,0.55,0.5"
         }
       ]
     },
@@ -1331,10 +1869,17 @@
           "prompt": "Dramatic, non-graphic. A dark disused subway tunnel with old tiled walls, a delivery van parked on the tracks with its rear doors open, dust falling from the ceiling, a faint orange glow far down the tunnel. No people."
         },
         {
-          "id": "v080",
+          "id": "clip_toni_fort_staunton",
+          "kind": "slot",
+          "slot": "toni_fort_staunton",
+          "want": "Liberty City Stories 'Bringing the House Down': driving the van through the tunnels",
+          "max_seconds": 6
+        },
+        {
+          "id": "v100",
           "kind": "reuse",
           "of": "img_tunnel",
-          "motion": "zoom_to:0.5,0.3,0.45"
+          "motion": "zoom_out"
         }
       ]
     },
@@ -1354,10 +1899,36 @@
           "prompt": "Bleak, non-graphic. A fenced-off urban construction site at dusk on a fictional East Coast island, cranes, a huge excavated pit, the shells of a few old brick buildings at the edge, generic hoardings with no logos or text. No people."
         },
         {
-          "id": "v082",
-          "kind": "reuse",
-          "of": "img_construction",
-          "motion": "pan_right"
+          "id": "clip_gta3_fort_staunton",
+          "kind": "slot",
+          "slot": "gta3_fort_staunton",
+          "want": "GTA III free roam: the Fort Staunton construction site",
+          "max_seconds": 6
+        },
+        {
+          "id": "v103",
+          "kind": "text_card",
+          "style": "compare",
+          "heading": "FORT STAUNTON",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "Three"
+          ],
+          "left": {
+            "label": "1998",
+            "sub": "Liberty City Stories: the tunnels",
+            "image": "img_tunnel",
+            "look": "liberty_city"
+          },
+          "right": {
+            "label": "2001",
+            "sub": "GTA III: a fenced-off construction site",
+            "image": "img_construction",
+            "look": "liberty_city"
+          }
         }
       ]
     },
@@ -1372,16 +1943,16 @@
       ],
       "visuals": [
         {
-          "id": "v083",
+          "id": "v104",
           "kind": "reuse",
           "of": "img_envelope",
           "motion": "zoom_in"
         },
         {
-          "id": "v084",
+          "id": "v105",
           "kind": "reuse",
           "of": "img_envelope",
-          "motion": "zoom_to:0.3,0.4,0.5"
+          "motion": "zoom_to:0.5,0.3,0.45"
         }
       ]
     },
@@ -1401,10 +1972,10 @@
           "prompt": "Shadowy, non-graphic. A grand old-world office at night with heavy curtains, a chessboard mid-game on a desk, three pieces knocked over, a single lamp. No people."
         },
         {
-          "id": "v086",
+          "id": "v107",
           "kind": "reuse",
           "of": "img_chess",
-          "motion": "pan_left"
+          "motion": "pan_right"
         }
       ]
     },
@@ -1425,10 +1996,10 @@
           "prompt": "Stormy, dramatic, non-graphic. A small rocky island with a lighthouse in a dark harbour at night, its beam cutting through rain, a speedboat wake heading toward it. No people."
         },
         {
-          "id": "v088",
+          "id": "v109",
           "kind": "reuse",
           "of": "img_lighthouse",
-          "motion": "zoom_to:0.7,0.55,0.5"
+          "motion": "zoom_to:0.3,0.4,0.5"
         }
       ]
     },
@@ -1443,7 +2014,7 @@
       ],
       "visuals": [
         {
-          "id": "v089",
+          "id": "v110",
           "kind": "reuse",
           "of": "img_lighthouse",
           "motion": "zoom_out"
@@ -1461,7 +2032,7 @@
       ],
       "visuals": [
         {
-          "id": "v090",
+          "id": "v111",
           "kind": "text_card",
           "style": "stamp",
           "heading": "MADE CAPO",
@@ -1485,16 +2056,16 @@
       ],
       "visuals": [
         {
-          "id": "v091",
+          "id": "v112",
           "kind": "reuse",
           "of": "img_envelope",
           "motion": "pan_left"
         },
         {
-          "id": "v092",
+          "id": "v113",
           "kind": "reuse",
           "of": "img_envelope",
-          "motion": "zoom_out"
+          "motion": "pan_left"
         }
       ]
     },
@@ -1509,7 +2080,7 @@
       ],
       "visuals": [
         {
-          "id": "v093",
+          "id": "v114",
           "kind": "text_card",
           "style": "stamp",
           "heading": "LAST SEEN, 2001",
@@ -1521,10 +2092,10 @@
           "bg_of": "img_envelope"
         },
         {
-          "id": "v094",
+          "id": "v115",
           "kind": "reuse",
           "of": "img_envelope",
-          "motion": "zoom_to:0.5,0.3,0.45"
+          "motion": "zoom_to:0.7,0.55,0.5"
         }
       ],
       "pause_after": 0.8
@@ -1540,7 +2111,7 @@
       ],
       "visuals": [
         {
-          "id": "v095",
+          "id": "v116",
           "kind": "chapter_card"
         },
         {
@@ -1562,7 +2133,7 @@
       ],
       "visuals": [
         {
-          "id": "v097",
+          "id": "v118",
           "kind": "text_card",
           "style": "rows",
           "heading": "MIKE",
@@ -1602,16 +2173,16 @@
           "prompt": "Nostalgic, non-graphic. A top-down view of a fictional late-1990s city block at night drawn like a vintage pixel-art map, with tiny cars and streetlights and no text or logos."
         },
         {
-          "id": "v099",
+          "id": "v120",
           "kind": "reuse",
           "of": "img_topdown",
-          "motion": "pan_right"
+          "motion": "zoom_out"
         },
         {
-          "id": "v100",
+          "id": "v121",
           "kind": "reuse",
           "of": "img_topdown",
-          "motion": "zoom_to:0.3,0.4,0.5"
+          "motion": "zoom_to:0.5,0.3,0.45"
         }
       ]
     },
@@ -1626,7 +2197,7 @@
       ],
       "visuals": [
         {
-          "id": "v101",
+          "id": "v122",
           "kind": "reuse",
           "of": "img_topdown",
           "motion": "pan_left"
@@ -1644,7 +2215,7 @@
       ],
       "visuals": [
         {
-          "id": "v102",
+          "id": "v123",
           "kind": "reuse",
           "of": "img_topdown",
           "motion": "pan_right"
@@ -1662,7 +2233,7 @@
       ],
       "visuals": [
         {
-          "id": "v103",
+          "id": "v124",
           "kind": "text_card",
           "style": "rows",
           "heading": "WHAT VINNIE DID",
@@ -1686,10 +2257,10 @@
           "bg_of": "img_burned_car"
         },
         {
-          "id": "v104",
+          "id": "v125",
           "kind": "reuse",
           "of": "img_burned_car",
-          "motion": "pan_left"
+          "motion": "pan_right"
         }
       ]
     },
@@ -1726,10 +2297,10 @@
           "prompt": "Gritty, non-graphic. The inside of a late-1990s police prison van at night, two empty benches, a pair of handcuffs on one, a roll of white bandage on the other, rain on the small barred window. No people."
         },
         {
-          "id": "v107",
+          "id": "v128",
           "kind": "reuse",
           "of": "img_van",
-          "motion": "zoom_to:0.7,0.55,0.5"
+          "motion": "zoom_to:0.3,0.4,0.5"
         }
       ]
     },
@@ -1744,7 +2315,7 @@
       ],
       "visuals": [
         {
-          "id": "v108",
+          "id": "v129",
           "kind": "text_card",
           "style": "stamp",
           "heading": "ESCAPED",
@@ -1769,13 +2340,20 @@
       ],
       "visuals": [
         {
-          "id": "v109",
+          "id": "v130",
           "kind": "chapter_card"
         },
         {
           "id": "img_alley",
           "kind": "illustration",
           "prompt": "Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a getaway car's taillights disappearing around the corner. No people."
+        },
+        {
+          "id": "clip_gta3_intro_betrayal",
+          "kind": "slot",
+          "slot": "gta3_intro_betrayal",
+          "want": "GTA III intro: the bank job, Catalina turning on Claude (official trailer or own capture)",
+          "max_seconds": 6
         }
       ]
     },
@@ -1790,7 +2368,7 @@
       ],
       "visuals": [
         {
-          "id": "v111",
+          "id": "v133",
           "kind": "text_card",
           "style": "rows",
           "heading": "CLAUDE",
@@ -1813,10 +2391,10 @@
           "bg_of": "img_alley"
         },
         {
-          "id": "v112",
+          "id": "v134",
           "kind": "reuse",
           "of": "img_alley",
-          "motion": "zoom_out"
+          "motion": "pan_left"
         }
       ]
     },
@@ -1837,10 +2415,10 @@
           "prompt": "Moody, non-graphic. An anonymous man seen only from behind as a dark silhouette, standing at the edge of a broken bridge at night, rain, city lights across the water. No face, no recognisable clothing details."
         },
         {
-          "id": "v114",
+          "id": "v136",
           "kind": "reuse",
           "of": "img_bridge",
-          "motion": "zoom_to:0.5,0.3,0.45"
+          "motion": "zoom_to:0.7,0.55,0.5"
         }
       ]
     },
@@ -1855,16 +2433,23 @@
       ],
       "visuals": [
         {
-          "id": "v115",
+          "id": "v137",
           "kind": "reuse",
           "of": "img_van",
           "motion": "zoom_out"
         },
         {
-          "id": "v116",
+          "id": "v138",
           "kind": "reuse",
           "of": "img_bridge",
           "motion": "zoom_in"
+        },
+        {
+          "id": "clip_gta3_bridge",
+          "kind": "slot",
+          "slot": "gta3_bridge",
+          "want": "GTA III intro: the convoy and the Callahan Bridge explosion",
+          "max_seconds": 6
         }
       ]
     },
@@ -1879,7 +2464,7 @@
       ],
       "visuals": [
         {
-          "id": "v117",
+          "id": "v140",
           "kind": "reuse",
           "of": "img_envelope",
           "motion": "pan_right"
@@ -1897,7 +2482,7 @@
       ],
       "visuals": [
         {
-          "id": "v118",
+          "id": "v141",
           "kind": "text_card",
           "style": "rows",
           "heading": "CLAUDE'S BOSSES",
@@ -1946,16 +2531,16 @@
       ],
       "visuals": [
         {
-          "id": "v120",
+          "id": "v143",
           "kind": "reuse",
           "of": "img_construction",
           "motion": "zoom_in"
         },
         {
-          "id": "v121",
+          "id": "v144",
           "kind": "reuse",
           "of": "img_construction",
-          "motion": "pan_right"
+          "motion": "zoom_out"
         }
       ]
     },
@@ -1971,24 +2556,29 @@
       ],
       "visuals": [
         {
-          "id": "v122",
+          "id": "v145",
           "kind": "text_card",
-          "style": "rows",
+          "style": "compare",
           "heading": "THE SAME PLAYBOOK",
           "lines": [],
-          "rows": [
-            [
-              "1986, VICE CITY",
-              "Avery starts a gang war"
-            ],
-            [
-              "2001, LIBERTY CITY",
-              "Love starts a gang war"
-            ]
-          ],
+          "rows": [],
           "motion": "none",
           "reveal": true,
-          "bg_of": "img_funeral"
+          "cues": [
+            "apprentice"
+          ],
+          "left": {
+            "label": "1986 · VICE CITY",
+            "sub": "Avery starts a gang war",
+            "image": "img_funeral",
+            "look": "vice_city"
+          },
+          "right": {
+            "label": "2001 · LIBERTY CITY",
+            "sub": "Love starts a gang war",
+            "image": "img_condo",
+            "look": "liberty_city"
+          }
         }
       ]
     },
@@ -2003,7 +2593,7 @@
       ],
       "visuals": [
         {
-          "id": "v123",
+          "id": "v146",
           "kind": "reuse",
           "of": "img_alley",
           "motion": "zoom_in"
@@ -2038,10 +2628,17 @@
       ],
       "visuals": [
         {
-          "id": "v125",
+          "id": "v148",
           "kind": "reuse",
           "of": "img_dam",
           "motion": "zoom_out"
+        },
+        {
+          "id": "clip_gta3_dam",
+          "kind": "slot",
+          "slot": "gta3_dam",
+          "want": "GTA III 'The Exchange': the dam and the helicopter (gameplay, no ending cutscene)",
+          "max_seconds": 6
         }
       ]
     },
@@ -2056,7 +2653,7 @@
       ],
       "visuals": [
         {
-          "id": "v126",
+          "id": "v150",
           "kind": "reuse",
           "of": "img_dam",
           "motion": "zoom_to:0.5,0.7,0.6"
@@ -2075,7 +2672,7 @@
       ],
       "visuals": [
         {
-          "id": "v127",
+          "id": "v151",
           "kind": "text_card",
           "style": "stamp",
           "heading": "“SOME THINK HE DID, AND SOME THINK HE DIDN'T.”",
@@ -2100,7 +2697,7 @@
       ],
       "visuals": [
         {
-          "id": "v128",
+          "id": "v152",
           "kind": "text_card",
           "style": "stamp",
           "heading": "“HE KILLS HER OBVIOUSLY.”",
@@ -2112,10 +2709,10 @@
           "bg_of": "img_dam"
         },
         {
-          "id": "v129",
+          "id": "v153",
           "kind": "reuse",
           "of": "img_dam",
-          "motion": "zoom_to:0.3,0.4,0.5"
+          "motion": "zoom_to:0.5,0.3,0.45"
         }
       ]
     },
@@ -2130,7 +2727,7 @@
       ],
       "visuals": [
         {
-          "id": "v130",
+          "id": "v154",
           "kind": "text_card",
           "style": "stamp",
           "heading": "ALIVE. WHEREABOUTS UNKNOWN.",
@@ -2142,10 +2739,10 @@
           "bg_of": "img_bridge"
         },
         {
-          "id": "v131",
+          "id": "v155",
           "kind": "reuse",
           "of": "img_bridge",
-          "motion": "pan_left"
+          "motion": "pan_right"
         }
       ],
       "pause_after": 0.8
@@ -2161,14 +2758,91 @@
       ],
       "visuals": [
         {
-          "id": "v132",
+          "id": "v156",
           "kind": "chapter_card"
         },
         {
-          "id": "v133",
-          "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "zoom_in"
+          "id": "v157",
+          "kind": "text_card",
+          "style": "web",
+          "heading": "SIX LIVES, ONE WORLD",
+          "lines": [],
+          "rows": [],
+          "motion": "zoom_in",
+          "reveal": false,
+          "nodes": [
+            {
+              "id": "vic",
+              "label": "VIC",
+              "sub": "1984",
+              "look": "vice_city",
+              "art": "art_vic",
+              "initials": "VV"
+            },
+            {
+              "id": "tommy",
+              "label": "TOMMY",
+              "sub": "1986",
+              "look": "vice_city",
+              "art": "art_tommy",
+              "initials": "TV"
+            },
+            {
+              "id": "mike",
+              "label": "MIKE",
+              "sub": "2000",
+              "look": "handheld",
+              "art": "art_mike",
+              "initials": "M"
+            },
+            {
+              "id": "cj",
+              "label": "CJ",
+              "sub": "1992",
+              "look": "san_andreas",
+              "art": "art_cj",
+              "initials": "CJ"
+            },
+            {
+              "id": "claude",
+              "label": "CLAUDE",
+              "sub": "2001",
+              "look": "liberty_city",
+              "art": "art_claude",
+              "initials": "C"
+            },
+            {
+              "id": "toni",
+              "label": "TONI",
+              "sub": "1998",
+              "look": "liberty_city",
+              "art": "art_toni",
+              "initials": "TC"
+            }
+          ],
+          "edges": [
+            {
+              "from": "vic",
+              "to": "tommy",
+              "label": "dies in his opening scene"
+            },
+            {
+              "from": "cj",
+              "to": "claude",
+              "label": "wins his garage, loses Catalina to him"
+            },
+            {
+              "from": "toni",
+              "to": "claude",
+              "label": "gives him jobs; he kills Toni's boss"
+            },
+            {
+              "from": "mike",
+              "to": "claude",
+              "label": "8-Ball: ally to both"
+            }
+          ],
+          "banner": false
         }
       ]
     },
@@ -2184,7 +2858,7 @@
       ],
       "visuals": [
         {
-          "id": "v134",
+          "id": "v158",
           "kind": "text_card",
           "style": "rows",
           "heading": "BETRAYED BY",
@@ -2223,13 +2897,13 @@
           ],
           "motion": "none",
           "reveal": true,
-          "bg_of": "img_six_chairs"
+          "bg_of": "img_alley"
         },
         {
-          "id": "v135",
+          "id": "v159",
           "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "zoom_to:0.7,0.55,0.5"
+          "of": "img_alley",
+          "motion": "zoom_to:0.3,0.4,0.5"
         }
       ]
     },
@@ -2244,16 +2918,16 @@
       ],
       "visuals": [
         {
-          "id": "v136",
+          "id": "v160",
           "kind": "reuse",
           "of": "img_chess",
           "motion": "pan_left"
         },
         {
-          "id": "v137",
+          "id": "v161",
           "kind": "reuse",
           "of": "img_chess",
-          "motion": "zoom_out"
+          "motion": "pan_left"
         }
       ]
     },
@@ -2268,7 +2942,7 @@
       ],
       "visuals": [
         {
-          "id": "v138",
+          "id": "v162",
           "kind": "reuse",
           "of": "img_empty_case",
           "motion": "zoom_in"
@@ -2290,46 +2964,71 @@
       ],
       "visuals": [
         {
-          "id": "v139",
+          "id": "v163",
           "kind": "text_card",
-          "style": "rows",
+          "style": "tiles",
           "heading": "LAST SEEN",
           "lines": [],
-          "rows": [
-            [
-              "VIC",
-              "killed, 1986"
-            ],
-            [
-              "TOMMY",
-              "not taking calls"
-            ],
-            [
-              "CJ",
-              "Grove Street"
-            ],
-            [
-              "TONI",
-              "a capo, 2001"
-            ],
-            [
-              "MIKE",
-              "on a jet out"
-            ],
-            [
-              "CLAUDE",
-              "alive, whereabouts unknown"
-            ]
-          ],
+          "rows": [],
           "motion": "none",
           "reveal": true,
-          "bg_of": "img_six_chairs"
-        },
-        {
-          "id": "v140",
-          "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "zoom_to:0.5,0.3,0.45"
+          "tiles": [
+            {
+              "name": "VICTOR VANCE",
+              "sub": "Vice City Stories · 1984",
+              "look": "vice_city",
+              "image": "img_base",
+              "art": "art_vic",
+              "tag": "KILLED, 1986"
+            },
+            {
+              "name": "TOMMY VERCETTI",
+              "sub": "Vice City · 1986",
+              "look": "vice_city",
+              "image": "img_mansion",
+              "art": "art_tommy",
+              "tag": "NOT TAKING CALLS"
+            },
+            {
+              "name": "CARL JOHNSON",
+              "sub": "San Andreas · 1992",
+              "look": "san_andreas",
+              "image": "img_culdesac",
+              "art": "art_cj",
+              "tag": "GROVE STREET"
+            },
+            {
+              "name": "TONI CIPRIANI",
+              "sub": "Liberty City Stories · 1998",
+              "look": "liberty_city",
+              "image": "img_pier",
+              "art": "art_toni",
+              "tag": "A CAPO, 2001"
+            },
+            {
+              "name": "MIKE",
+              "sub": "GTA Advance · 2000",
+              "look": "handheld",
+              "image": "img_topdown",
+              "art": "art_mike",
+              "tag": "ON A JET OUT"
+            },
+            {
+              "name": "CLAUDE",
+              "sub": "GTA III · 2001",
+              "look": "liberty_city",
+              "image": "img_alley",
+              "art": "art_claude",
+              "tag": "ALIVE, WHEREABOUTS UNKNOWN"
+            }
+          ],
+          "cues": [
+            "Tommy",
+            "CJ",
+            "Toni",
+            "Mike",
+            "Claude"
+          ]
         }
       ]
     },
@@ -2345,16 +3044,87 @@
       ],
       "visuals": [
         {
-          "id": "v141",
-          "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "zoom_out"
-        },
-        {
-          "id": "v142",
-          "kind": "reuse",
-          "of": "img_six_chairs",
-          "motion": "pan_right"
+          "id": "v164",
+          "kind": "text_card",
+          "style": "web",
+          "heading": "ONE STORY, SIX LIVES",
+          "lines": [],
+          "rows": [],
+          "motion": "zoom_out",
+          "reveal": false,
+          "nodes": [
+            {
+              "id": "vic",
+              "label": "VIC",
+              "sub": "1984",
+              "look": "vice_city",
+              "art": "art_vic",
+              "initials": "VV"
+            },
+            {
+              "id": "tommy",
+              "label": "TOMMY",
+              "sub": "1986",
+              "look": "vice_city",
+              "art": "art_tommy",
+              "initials": "TV"
+            },
+            {
+              "id": "mike",
+              "label": "MIKE",
+              "sub": "2000",
+              "look": "handheld",
+              "art": "art_mike",
+              "initials": "M"
+            },
+            {
+              "id": "cj",
+              "label": "CJ",
+              "sub": "1992",
+              "look": "san_andreas",
+              "art": "art_cj",
+              "initials": "CJ"
+            },
+            {
+              "id": "claude",
+              "label": "CLAUDE",
+              "sub": "2001",
+              "look": "liberty_city",
+              "art": "art_claude",
+              "initials": "C"
+            },
+            {
+              "id": "toni",
+              "label": "TONI",
+              "sub": "1998",
+              "look": "liberty_city",
+              "art": "art_toni",
+              "initials": "TC"
+            }
+          ],
+          "edges": [
+            {
+              "from": "vic",
+              "to": "tommy",
+              "label": "dies in his opening scene"
+            },
+            {
+              "from": "cj",
+              "to": "claude",
+              "label": "wins his garage, loses Catalina to him"
+            },
+            {
+              "from": "toni",
+              "to": "claude",
+              "label": "gives him jobs; he kills Toni's boss"
+            },
+            {
+              "from": "mike",
+              "to": "claude",
+              "label": "8-Ball: ally to both"
+            }
+          ],
+          "banner": false
         }
       ]
     },
@@ -2370,16 +3140,16 @@
       ],
       "visuals": [
         {
-          "id": "v143",
+          "id": "v165",
           "kind": "reuse",
-          "of": "img_bridge",
+          "of": "v_timeline",
           "motion": "zoom_out"
         },
         {
-          "id": "v144",
+          "id": "v166",
           "kind": "reuse",
-          "of": "img_bridge",
-          "motion": "zoom_to:0.3,0.4,0.5"
+          "of": "v_timeline",
+          "motion": "zoom_to:0.7,0.55,0.5"
         }
       ]
     },
@@ -2394,7 +3164,7 @@
       ],
       "visuals": [
         {
-          "id": "v145",
+          "id": "v167",
           "kind": "text_card",
           "style": "title",
           "heading": "UNPLAYED HISTORY",
@@ -2403,7 +3173,8 @@
           ],
           "rows": [],
           "motion": "none",
-          "bg_of": "img_six_chairs"
+          "bg_of": "img_mansion",
+          "look": "vice_city"
         }
       ],
       "pause_after": 4.0

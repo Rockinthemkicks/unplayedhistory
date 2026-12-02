@@ -751,3 +751,122 @@ def test_loudness_closes_gap_when_loudnorm_stops_short(tmp_path):
                     "-shortest", "-c:v", "libx264", "-c:a", "aac", "-b:a", "192k", f], check=True)
     after = normalize_loudness(f, {"integrated_lufs": -14, "true_peak_dbtp": -1.5, "lra": 11})
     assert abs(after["integrated_lufs"] + 14) <= 0.5 and after["true_peak_dbtp"] <= -1.4
+
+
+# ---------------------------------------------------------------- render review 2026-12-01: looks, graphics, score
+def _test_picture(path):
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (480, 320), (90, 110, 160))
+    ImageDraw.Draw(im).rectangle([40, 120, 200, 320], fill=(60, 60, 60))
+    im.save(path)
+    return path
+
+
+def test_looks_grade_is_cached_and_neutral_is_untouched(tmp_path):
+    from modules.gaming import looks
+    src = _test_picture(str(tmp_path / "a.png"))
+    assert looks.graded_path(src, "neutral", str(tmp_path / "g")) == src
+    a = looks.graded_path(src, "vice_city", str(tmp_path / "g"))
+    b = looks.graded_path(src, "vice_city", str(tmp_path / "g"))
+    assert a == b and a != src and os.path.exists(a)
+    assert {looks.graded_path(src, n, str(tmp_path / "g")) for n in ("san_andreas", "liberty_city", "handheld")} \
+        .isdisjoint({a})
+
+
+def test_look_prompts_only_when_production_opts_in():
+    from modules.gaming import looks
+    prod = {"chapter_looks": {"ch03": "vice_city"}}
+    assert looks.prompt_suffix(prod, "ch03") == ""              # existing paid images keep their inputs
+    assert "neon" in looks.prompt_suffix({**prod, "look_prompts": True}, "ch03")
+    assert looks.look_for(prod, "ch03", {"look": "handheld"}) == "handheld"
+    assert looks.look_for(prod, "ch09") == "neutral"
+
+
+def test_every_graphics_style_draws_and_reveals(tmp_path):
+    from modules.gaming import graphics
+    from modules.gaming.packaging import reveal_steps, text_card
+    pic = _test_picture(str(tmp_path / "p.png"))
+    specs = [
+        {"style": "frame", "heading": "VICE CITY", "lines": ["1986"], "_bg_path": pic, "_look": "vice_city"},
+        {"style": "tiles", "heading": "THE SIX", "tiles": [{"name": "A", "sub": "x", "look": "vice_city",
+                                                          "_image_path": pic}] * 6},
+        {"style": "web", "nodes": [{"id": str(i), "label": f"N{i}"} for i in range(6)],
+         "edges": [{"from": "0", "to": "1", "label": "x"}, {"from": "2", "to": "3", "label": "y"}]},
+        {"style": "map", "markers": [{"label": "A", "lonlat": [-80, 26]}, {"label": "B", "x": 0.3, "y": 0.4}],
+         "route": True, "loop": True},
+        {"style": "timeline", "events": [{"year": 1984, "label": "A"}, {"year": 1992, "label": "B"}]},
+        {"style": "worlds", "panels": [{"title": "2D", "at": 2}, {"title": "3D", "focus": True, "at": 1}]},
+        {"style": "compare", "left": {"label": "1998", "_image_path": pic}, "right": {"label": "2001"}},
+    ]
+    for i, sp in enumerate(specs):
+        steps = reveal_steps(sp)
+        assert steps, sp["style"]
+        for k, st in enumerate(steps):
+            p = text_card(st, str(tmp_path / f"{i}_{k}.png"), size=(640, 360))
+            assert os.path.exists(p)
+    web = {"style": "web", "nodes": [], "edges": [1, 2, 3], "reveal_start": 2}
+    assert [s["_step"] for s in graphics.steps(web)] == [2, 3]
+
+
+def test_chapter_card_without_look_is_unchanged(tmp_path):
+    from PIL import Image
+    from modules.gaming.packaging import chapter_card
+    a = chapter_card(3, "A Title", str(tmp_path / "a.png"), size=(320, 180))
+    b = chapter_card(3, "A Title", str(tmp_path / "b.png"), size=(320, 180), look=None)
+    assert Image.open(a).tobytes() == Image.open(b).tobytes()
+    assert Image.open(a).getpixel((5, 5)) == (14, 14, 18)
+    c = chapter_card(3, "A Title", str(tmp_path / "c.png"), size=(320, 180), look="vice_city")
+    assert Image.open(c).tobytes() != Image.open(a).tobytes()
+
+
+def test_ambient_filter_matches_the_original_mix():
+    from modules.render import ambient_filter
+    assert ambient_filter(-8) == (
+        "[2:a]volume=-8dB,aresample=48000[bed];[1:a]aresample=48000,asplit=2[nar][key];"
+        "[bed][key]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck];"
+        "[nar][duck]amix=inputs=2:duration=first:normalize=0[aout]")
+
+
+def test_score_builds_cached_and_quiet(tmp_path):
+    from modules.gaming import score
+    from modules.render import measure_loudness
+    p = score.build_score([(0, 6, "neon"), (6, 12, "industrial"), (12, 18, "chip")], 18, str(tmp_path))
+    assert p == score.build_score([(0, 6, "neon"), (6, 12, "industrial"), (12, 18, "chip")], 18, str(tmp_path))
+    m = measure_loudness(p)
+    assert -36 < m["integrated_lufs"] < -24
+    assert score.plan([(0, 5, "a"), (5, 9, "a"), (9, 12, "b")]) == [(0, 9, "a"), (9, 12, "b")]
+
+
+def test_caption_check_new_size_passes_old_size_fails():
+    from modules.gaming.review import caption_check
+    assert caption_check(60, 1920, 175)["passed"]
+    assert not caption_check(44, 1920, 145)["passed"]
+
+
+def test_variety_counts_new_repeat_reframe_and_hidden():
+    from modules.gaming.review import variety
+    script = {"scenes": [
+        {"scene_number": 1, "chapter": "ch01", "visuals": [
+            {"id": "a", "kind": "illustration", "prompt": "empty room. No people.", "show": False},
+            {"id": "b", "kind": "illustration", "prompt": "a street"},
+            {"id": "b2", "kind": "reuse", "of": "b", "motion": "pan_left"}]},
+        {"scene_number": 2, "chapter": "ch01", "visuals": [
+            {"id": "c", "kind": "reuse", "of": "a"}, {"id": "s", "kind": "slot", "slot": "x"},
+            {"id": "g", "kind": "text_card", "style": "web"}]}]}
+    t = variety(script)["totals"]
+    assert (t["new_pictures"], t["reframes"], t["repeats"], t["graphics"], t["footage_slots"]) == (1, 1, 1, 1, 1)
+
+
+def test_preview_dry_run_renders_opening_and_spends_nothing(tmp_path):
+    import shutil
+    from modules.gaming.pipeline import main as gaming_main
+    src = os.path.join(os.path.dirname(__file__), "fixtures", "gaming_synthetic")
+    dst = str(tmp_path / "prod")
+    shutil.copytree(src, dst)
+    P = os.path.join(dst, "production.json")
+    for cmd in ("outline", "write"):
+        gaming_main(["--production", P, cmd, "--dry-run"])
+    assert gaming_main(["--production", P, "preview", "--dry-run", "--seconds", "8"]) == 0
+    rep = json.load(open(os.path.join(dst, "out", "preview", "preview_report.json")))
+    assert rep["spent_usd"] == 0 and rep["qc"]["passed"] and rep["duration_seconds"] >= 8
+    assert os.path.exists(os.path.join(dst, "out", "preview", "contact_sheet.png"))

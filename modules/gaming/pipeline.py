@@ -12,6 +12,7 @@ Commands, in order (see workflow.py for the approval stages):
   estimate                    stage 5: cost of narration + images (free)
   seed --from <production>    free: reuse identical paid images/narration from another production
   produce                     stages 6-7: narration, images, render, QC (paid)
+  preview [--seconds 60]      free: render the opening from cached paid media + local graphics; never spends
   package                     stage 8: description, chapters, sources
   approve <stage>             record owner approval of a stage's current files
 
@@ -28,15 +29,11 @@ import sys
 
 from .. import images as images_mod
 from .. import narration as narration_mod
-from ..assemble import concat_audio
-from ..caption_images import render_all_captions
-from ..captions import build_caption_cues
 from ..costs import BudgetExceeded, CostLedger, image_unit_cost, narration_unit_cost
 from ..prompt_lint import lint_prompt
 from ..qc import check_video, format_report
-from ..render import render_episode
 from ..utils import load_env, save_json
-from . import provenance, workflow
+from . import assembly, provenance, review, workflow
 from .config import ConfigError, load_production, word_budget
 from .dryrun import synthetic_image, synthetic_narration
 from .llm import FixtureLLM, LLMError, OpenAIText
@@ -223,7 +220,9 @@ def _storyboard(prod, script):
     and the ad-safe opening rule."""
     franchise = prod["_franchise"]
     manifest = provenance.load(prod["_dir"])
-    errors, warnings, items, used_assets = [], [], [], []
+    errors, warnings, items, used_assets, open_slots = [], [], [], [], {}
+    registered = {a["id"] for a in manifest.get("assets", [])
+                  if a.get("kind") in ("user_gameplay_video", "user_screenshot")}
     wpm = prod["_settings"].get("words_per_minute", 140)
     t = 0.0
     for sc in script["scenes"]:
@@ -250,11 +249,40 @@ def _storyboard(prod, script):
             elif v["kind"] == "user_asset":
                 item["asset_id"] = v["asset_id"]
                 used_assets.append(v["asset_id"])
+            elif v["kind"] == "slot":
+                item["slot"] = v["slot"]
+                if v["slot"] in registered:
+                    used_assets.append(v["slot"])
+                else:
+                    open_slots.setdefault(v["slot"], v.get("want", ""))
+            for art in _art_refs(v):
+                if art in registered:
+                    used_assets.append(art)
+                else:
+                    open_slots.setdefault(art, "official character art (optional; a drawn tile is used until then)")
             items.append(item)
-    rights = provenance.check(prod["_dir"], manifest, used_assets)
+    rights = provenance.check(prod["_dir"], manifest, sorted(set(used_assets)))
     errors += rights["errors"]
     warnings += rights["warnings"]
-    return {"visuals": items, "errors": errors, "warnings": warnings, "passed": not errors}
+    var = review.variety(script)
+    return {"visuals": items, "errors": errors, "warnings": warnings, "passed": not errors,
+            "open_slots": open_slots, "variety": var}
+
+
+def _art_refs(v):
+    out = []
+    def walk(n):
+        if isinstance(n, dict):
+            if isinstance(n.get("art"), str):
+                out.append(n["art"])
+            for x in n.values():
+                walk(x)
+        elif isinstance(n, list):
+            for x in n:
+                walk(x)
+    if v.get("kind") == "text_card":
+        walk(v)
+    return out
 
 
 def cmd_storyboard(prod, args):
@@ -265,6 +293,15 @@ def cmd_storyboard(prod, args):
     for it in sb["visuals"]:
         counts[it["kind"]] = counts.get(it["kind"], 0) + 1
     print(f"Storyboard: {len(sb['visuals'])} visuals {counts}")
+    t = sb["variety"]["totals"]
+    print(f"Variety: {t.get('new_pictures', 0)} new pictures, {t.get('repeats', 0)} repeats, "
+          f"{t.get('reframes', 0)} reframes, {t.get('graphics', 0)} motion graphics, {t.get('cards', 0)} text cards, "
+          f"{t.get('footage', 0)} footage, {t.get('footage_slots', 0)} footage slots waiting for clips")
+    for w in sb["variety"]["warnings"][:10]:
+        print(f"  [vary ] {w}")
+    if sb["open_slots"]:
+        print(f"Open slots (owner-supplied footage/art; the drawn fallback is used until registered): "
+              f"{', '.join(sorted(sb['open_slots']))}")
     _report("Storyboard check", sb)
     return 0 if sb["passed"] else 1
 
@@ -273,8 +310,7 @@ def _estimate(prod, script, args):
     s = prod["_settings"]
     quality = s.get("image_quality", "medium")
     voice = prod.get("voice_id") or os.environ.get("ELEVENLABS_VOICE_ID") or "unset"
-    gen = [v for sc in script["scenes"] for v in sc.get("visuals", []) if v["kind"] in GENERATED_KINDS]
-    gen += _extra_visuals(prod)
+    gen = [v for _, v in _gen_list(prod, script)]
     pseudo = [{"scene_number": i + 1} for i in range(len(gen))]
     prompts = {i + 1: v["prompt"] for i, v in enumerate(gen)}
     style = _style(prod)
@@ -299,6 +335,19 @@ def _estimate(prod, script, args):
         "note": "Estimates; prices in modules/costs.py. Limits are never raised automatically.",
     }
     return est
+
+
+def _gen_list(prod, script):
+    """Generated pictures in order, with their final prompts (the look's colour note is added only when
+    the production sets look_prompts, so existing paid images keep their inputs)."""
+    from . import looks
+    out = []
+    for sc in script["scenes"]:
+        for v in sc.get("visuals", []):
+            if v["kind"] in GENERATED_KINDS:
+                suffix = looks.prompt_suffix(prod, sc.get("chapter"), v)
+                out.append((sc, {**v, "prompt": f"{v['prompt']} {suffix}".strip() if suffix else v["prompt"]}))
+    return out + [(None, v) for v in _extra_visuals(prod)]
 
 
 def _style(prod):
@@ -378,8 +427,8 @@ def _reveal_segments(steps, card, nar, scene_dur):
                     t_, wi = words[j]["start"], j + 1
                     break
         times.append(t_)
-    if not words or any(x is None for x in times):
-        return [dict(s_) for s_ in steps]
+    if not words or len(times) != len(steps) - 1 or any(x is None for x in times):
+        return [dict(s_) for s_ in steps]      # no usable cues: the steps split the time evenly
     bounds = [0.0] + [max(0.0, x) for x in times] + [scene_dur]
     out = []
     for k, st in enumerate(steps):
@@ -440,8 +489,7 @@ def cmd_seed(prod, args):
     src = args.source
     script = _read(prod, "script.json")
     s = prod["_settings"]
-    gen = [v for sc in script["scenes"] for v in sc.get("visuals", []) if v["kind"] in GENERATED_KINDS]
-    gen += _extra_visuals(prod)
+    gen = [v for _, v in _gen_list(prod, script)]
     pseudo = [{"scene_number": i + 1} for i in range(len(gen))]
     prompts = {i + 1: v["prompt"] for i, v in enumerate(gen)}
     img_dir = os.path.join(prod["_dir"], "out", "images")
@@ -498,8 +546,7 @@ def cmd_produce(prod, args):
 
     # ---- visuals ----
     print("[6] Visuals" + (" (placeholders)" if args.dry_run else ""))
-    gen = [(sc, v) for sc in script["scenes"] for v in sc.get("visuals", []) if v["kind"] in GENERATED_KINDS]
-    gen += [(None, v) for v in _extra_visuals(prod)]
+    gen = _gen_list(prod, script)
     files = {}
     img_dir = os.path.join(out, "images")
     if args.dry_run:
@@ -519,106 +566,19 @@ def cmd_produce(prod, args):
             provenance.register(prod["_dir"], manifest, v["id"], r["image_path"], "generated_image",
                                 "OpenAI gpt-image-2 via pipeline", "generated",
                                 "documentary illustration", notes=v["prompt"][:200])
-    assets = {a["id"]: a for a in manifest["assets"]}
-    for sc in script["scenes"]:
-        for v in sc.get("visuals", []):
-            if v["kind"] == "chapter_card":
-                num = int((sc.get("chapter") or "ch00")[2:])
-                path = chapter_card(num, sc.get("chapter_title", ""), os.path.join(out, "cards", f"{v['id']}.png"))
-                files[v["id"]] = {"path": path, "motion": "none"}
-                provenance.register(prod["_dir"], manifest, v["id"], path, "chapter_card",
-                                    "made locally by the pipeline", "generated", "chapter title card")
-            elif v["kind"] == "text_card":
-                spec = {**v, "_bg_path": _card_bg(script, v, files)}
-                size_ = _size_fps(prod)[0]
-                if v.get("reveal"):
-                    paths = [text_card(st, os.path.join(out, "cards", f"{v['id']}_{k}.png"), size=size_)
-                             for k, st in enumerate(reveal_steps(spec))]
-                    files[v["id"]] = {"reveal": [{"path": p_, "motion": "none"} for p_ in paths]}
-                    path = paths[-1]
-                else:
-                    path = text_card(spec, os.path.join(out, "cards", f"{v['id']}.png"), size=size_)
-                    files[v["id"]] = {"path": path, "motion": v.get("motion", "zoom_in")}
-                provenance.register(prod["_dir"], manifest, v["id"], path, "chapter_card",
-                                    "made locally by the pipeline", "generated", "documentary typography")
-            elif v["kind"] == "user_asset":
-                files[v["id"]] = os.path.join(prod["_dir"], assets[v["asset_id"]]["path"])
-    for sc in script["scenes"]:
-        for v in sc.get("visuals", []):
-            if v["kind"] in GENERATED_KINDS and v.get("motion") and v["id"] in files:
-                p = files[v["id"]]
-                files[v["id"]] = {"path": p["path"] if isinstance(p, dict) else p, "motion": v["motion"]}
-    for sc in script["scenes"]:
-        for v in sc.get("visuals", []):
-            if v["kind"] == "reuse":
-                src = files.get(v["of"])
-                if src is None:
-                    raise SystemExit(f"{v['id']}: reuses {v.get('of')!r}, which has no file")
-                if isinstance(src, dict) and "reveal" in src:
-                    src = src["reveal"][-1]  # reusing a revealed card shows it complete
-                files[v["id"]] = {"path": src["path"] if isinstance(src, dict) else src,
-                                  "motion": v.get("motion")}
+    size, fps = _size_fps(prod)
+    files = assembly.build_files(prod, script, out, files, manifest, size)
     provenance.save(prod["_dir"], manifest)
 
     # ---- assembly ----
     print("[7] Assembly")
-    pause = s.get("pause_seconds", 0.35)
-    from ..assemble import generate_silence
-    silences = {}
-
-    def silence_for(sec):
-        key = round(sec, 2)
-        if key not in silences:
-            silences[key] = generate_silence(key, os.path.join(out, "audio", f"pause_{key:.2f}.mp3")) or \
-                os.path.join(out, "audio", f"pause_{key:.2f}.mp3")
-        return silences[key]
-
-    audio_list, specs, cap_scenes, t = [], [], [], 0.0
-    last = len(script["scenes"]) - 1
-    for i, sc in enumerate(script["scenes"]):
-        n = nar[sc["scene_number"]]
-        # pause after this scene: a scene's own 'pause_after' (dramatic pause, title hold) or the default
-        gap = sc.get("pause_after", pause if i < last else 0)
-        dur = n["duration"] + gap
-        audio_list.append(n["audio_path"])
-        if gap > 0:
-            audio_list.append(silence_for(gap))
-        segs = []
-        for v in sc.get("visuals", []):
-            f = files.get(v["id"])
-            if f is None:
-                continue
-            if isinstance(f, dict) and "reveal" in f:
-                segs += _reveal_segments(f["reveal"], v, n, dur)
-            else:
-                segs.append(f)
-        if not segs:
-            raise SystemExit(f"scene {sc['scene_number']} has no usable visual")
-        specs.append({"image_paths": segs, "duration": dur})
-        cap_scenes.append({"start": t, "words": n["words"], "duration": n["duration"], "text": sc["narration"]})
-        t += dur
-    _chapter_transitions(script, specs, s.get("chapter_transition_seconds", 0), s.get("end_fade_seconds", 0))
-    full_audio = os.path.join(out, "narration_full.mp3")
-    concat_audio(audio_list, full_audio)
-    cap_cfg = s.get("captions", {})
-    cues = build_caption_cues(cap_scenes, max_words=cap_cfg.get("max_words", 7),
-                              max_chars=cap_cfg.get("max_chars", 42), uppercase=cap_cfg.get("uppercase", False),
-                              phrased=cap_cfg.get("phrased", True))
-    caps = render_all_captions(cues, os.path.join(out, "captions"), font_size=cap_cfg.get("font_size", 44))
-    from ..captions import write_srt
-    write_srt(cues, os.path.join(out, "captions.srt"))
-    ambient = None
-    bed = s.get("ambient_asset_id") or prod.get("ambient_asset_id")
-    if bed:
-        if bed not in assets or assets[bed]["kind"] not in ("licensed_music", "licensed_sfx"):
-            raise SystemExit(f"ambient asset {bed!r} must be licensed audio in assets/provenance.json")
-        ambient = {"path": os.path.join(prod["_dir"], assets[bed]["path"]),
-                   "gain_db": s.get("ambient_gain_db", -26)}
+    specs, audio_list, cap_scenes, spans = assembly.timeline(prod, script, nar, files, out,
+                                                             reveal_segments=_reveal_segments,
+                                                             transitions=_chapter_transitions)
     video = os.path.join(out, "documentary.mp4")
-    size, fps = _size_fps(prod)
-    res = render_episode(specs, full_audio, caps, video, os.path.join(out, "render_cache"), size=size,
-                         fps=fps, motion=s.get("motion", "kenburns"), bottom_margin_frac=-0.06,
-                         ambient=ambient, loudness=s.get("loudness"))
+    res, full_audio, ambient, _ = assembly.render(prod, specs, audio_list, cap_scenes, spans, out, video, size, fps,
+                                                  srt_path=os.path.join(out, "captions.srt"),
+                                                  audio_path=os.path.join(out, "narration_full.mp3"))
     print(f"      {len(res['rendered'])} scene clip(s) rendered, {len(res['reused'])} reused")
     total = res["scene_ends"][-1]
     markers = chapter_markers(script, res["scene_starts"], total)
@@ -629,12 +589,141 @@ def cmd_produce(prod, args):
               "duration_seconds": total, "chapters": markers, "chapter_problems": chapter_problems,
               "qc": qc, "spent_this_run_usd": round(ledger.run_spent, 4),
               "loudness": _loudness_report(video, s),
-              "pacing": _pacing_report(script, nar, total)}
+              "pacing": _pacing_report(script, nar, total),
+              "mix": review.mix_check(full_audio, ambient) if ambient else None}
     _write(prod, "out/qc_report.json", report)
     _write(prod, "out/chapters.json", markers)
     for p in chapter_problems:
         print(f"  [warn ] chapters: {p}")
     print(f"Done: {video} ({total / 60:.1f} min, {len(markers)} chapters)")
+    return 0 if qc["passed"] else 1
+
+
+def _cached_narration(prod, script, scenes):
+    """Narration for `scenes` from the paid-clip cache only. Never calls the API: a clip that isn't
+    cached stops the preview (nothing is generated or charged)."""
+    s = prod["_settings"]
+    voice = prod.get("voice_id") or os.environ.get("ELEVENLABS_VOICE_ID")
+    if not voice:
+        raise SystemExit("preview: set the production's voice_id (or ELEVENLABS_VOICE_ID) to find the cached narration")
+    cache = os.path.join(prod["_dir"], "out", "audio", "cache")
+    out, missing = {}, []
+    for sc in scenes:
+        key = narration_mod.cache_key(sc["narration"], voice, speed=s.get("narration_speed", 1.0))
+        mp3, js = os.path.join(cache, f"{key}.mp3"), os.path.join(cache, f"{key}.json")
+        if not (os.path.exists(mp3) and os.path.exists(js)):
+            missing.append(sc["scene_number"])
+            continue
+        with open(js) as f:
+            timing = json.load(f)
+        out[sc["scene_number"]] = {"scene_number": sc["scene_number"], "audio_path": mp3,
+                                   "duration": timing["duration"], "words": timing["words"]}
+    if missing:
+        raise SystemExit(f"preview: narration for scene(s) {missing} isn't cached; a preview never generates "
+                         f"narration. Nothing was spent.")
+    return out
+
+
+def cmd_preview(prod, args):
+    """Free: renders the first --seconds of the documentary from paid media that already exists
+    (cached narration and images) plus everything made locally (looks, graphics, captions, score).
+    Makes no paid call and needs no API keys; stops if anything paid would be needed."""
+    script = _read(prod, "script.json")
+    sb = _storyboard(prod, script)
+    if not sb["passed"]:
+        _report("Storyboard check", sb)
+        raise SystemExit("Fix the storyboard problems first.")
+    s = prod["_settings"]
+    out = os.path.join(prod["_dir"], "out")
+    pdir = os.path.join(out, "preview")
+    os.makedirs(pdir, exist_ok=True)
+    manifest = provenance.load(prod["_dir"])
+    size, fps = _size_fps(prod)
+    # which scenes: whole scenes until the preview is at least --seconds long
+    wpm = s.get("words_per_minute", 140)
+    if args.dry_run:
+        nar_all = {n["scene_number"]: n for n in synthetic_narration(_tts_scenes(script), os.path.join(out, "audio"),
+                                                                       wpm=wpm)}
+    else:
+        nar_all = _cached_narration(prod, script, script["scenes"])
+    upto, t = 0, 0.0
+    pause = s.get("pause_seconds", 0.35)
+    for sc in script["scenes"]:
+        upto += 1
+        t += nar_all[sc["scene_number"]]["duration"] + sc.get("pause_after", pause)
+        if t >= args.seconds:
+            break
+    scenes = script["scenes"][:upto]
+    nar = nar_all
+    # pictures: only already-made ones (by input hash), never generated here
+    gen = _gen_list(prod, script)
+    files, img_dir = {}, os.path.join(out, "images")
+    needed = {v["id"] for sc in scenes for v in sc.get("visuals", [])}
+    if args.dry_run:
+        for sc, v in gen:
+            files[v["id"]] = synthetic_image(v["prompt"], os.path.join(img_dir, f"{v['id']}.png"))
+    else:
+        pseudo = [{"scene_number": i + 1} for i in range(len(gen))]
+        prompts = {i + 1: v["prompt"] for i, (_, v) in enumerate(gen)}
+        plan = images_mod.plan_images(pseudo, img_dir, prompts, use_reference=True,
+                                      quality=s.get("image_quality", "medium"), style=_style(prod), **_reference(prod))
+        have = set(plan["existing"])
+        for i, (_, v) in enumerate(gen):
+            if f"scene{i + 1:02d}" in have:
+                files[v["id"]] = os.path.join(img_dir, f"scene{i + 1:02d}.png")
+        by_id = {v["id"]: v for sc in script["scenes"] for v in sc.get("visuals", [])}
+
+        def deps(vid, acc):
+            v = by_id.get(vid)
+            if not v or vid in acc:
+                return acc
+            acc.add(vid)
+            for k in ("of", "bg_of"):
+                if v.get(k):
+                    deps(v[k], acc)
+            for art in json.dumps(v).split('"image": "')[1:]:
+                deps(art.split('"')[0], acc)
+            return acc
+        want = set()
+        for vid in needed:
+            deps(vid, want)
+        missing = sorted(vid for vid in want if by_id[vid]["kind"] in GENERATED_KINDS and vid not in files)
+        if missing:
+            raise SystemExit(f"preview: picture(s) {missing} would need paid generation; a preview never generates. "
+                             f"Nothing was spent.")
+    files = assembly.build_files(prod, script, out, files, manifest, size)
+    provenance.save(prod["_dir"], manifest)
+    specs, audio_list, cap_scenes, spans = assembly.timeline(prod, script, nar, files, out, upto=upto,
+                                                             reveal_segments=_reveal_segments,
+                                                             transitions=_chapter_transitions)
+    specs[-1]["image_paths"][-1] = {**specs[-1]["image_paths"][-1], "fade_out": s.get("end_fade_seconds", 1.0) or 1.0}
+    video = os.path.join(pdir, "preview.mp4")
+    res, full_audio, ambient, caps = assembly.render(prod, specs, audio_list, cap_scenes, spans, out, video, size, fps)
+    total = res["scene_ends"][-1]
+    qc = check_video(video, expected_size=size, expected_duration=total, duration_tolerance=1.0)
+    print(format_report(qc))
+    # review aids
+    starts = res["scene_starts"]
+    shots = [min(st + 0.6, total - 0.1) for st in starts]
+    sheet = review.contact_sheet(review.frames(video, shots, os.path.join(pdir, "frames"), width=480),
+                                 os.path.join(pdir, "contact_sheet.png"), cols=4,
+                                 labels=[f"{x:.1f}s scene {sc['scene_number']}" for x, sc in zip(shots, scenes)])
+    cap_times = [c["start"] + 0.3 for c in caps[:: max(1, len(caps) // 4)]][:4]
+    mobile = review.contact_sheet(review.frames(video, cap_times, os.path.join(pdir, "mobile"), width=390),
+                                  os.path.join(pdir, "captions_phone_390px.png"), cols=2,
+                                  labels=[f"{x:.1f}s at phone size (390 px wide)" for x in cap_times])
+    cap_cfg = s.get("captions", {})
+    report = {"dry_run": args.dry_run, "video": os.path.relpath(video, prod["_dir"]), "scenes": len(scenes),
+              "duration_seconds": round(total, 2), "qc": qc, "spent_usd": 0.0,
+              "loudness": _loudness_report(video, s), "mix": review.mix_check(full_audio, ambient) if ambient else None,
+              "captions": review.caption_check(cap_cfg.get("font_size", 44), size[0], cap_cfg.get("bg_alpha", 145)),
+              "listen_for": review.watch_words({"scenes": scenes}, nar, starts, prod.get("watch_names", ())),
+              "variety": review.variety({"scenes": scenes}),
+              "open_slots": sb["open_slots"],
+              "review_images": [os.path.relpath(sheet, prod["_dir"]), os.path.relpath(mobile, prod["_dir"])]}
+    _write(prod, "out/preview/preview_report.json", report)
+    print(json.dumps({k: report[k] for k in ("duration_seconds", "loudness", "mix", "captions")}, indent=2))
+    print(f"Preview: {video} ({total:.1f}s, {len(scenes)} scenes). Nothing was spent.")
     return 0 if qc["passed"] else 1
 
 
@@ -666,7 +755,8 @@ def cmd_approve(prod, args):
 
 COMMANDS = {"status": cmd_status, "check-research": cmd_check_research, "outline": cmd_outline,
             "write": cmd_write, "storyboard": cmd_storyboard, "estimate": cmd_estimate,
-            "produce": cmd_produce, "seed": cmd_seed, "package": cmd_package, "approve": cmd_approve}
+            "produce": cmd_produce, "preview": cmd_preview, "seed": cmd_seed, "package": cmd_package,
+            "approve": cmd_approve}
 
 
 def main(argv):
@@ -682,6 +772,7 @@ def main(argv):
                    help="Offline: fixtures, placeholder images, silent narration; never spends")
     p.add_argument("--from", dest="source", help="For 'seed': the production folder to reuse paid media from")
     p.add_argument("--estimate-only", action="store_true", help="Show the cost, make no paid calls")
+    p.add_argument("--seconds", type=float, default=60, help="For 'preview': length of the opening to render")
     p.add_argument("--max-run-cost", type=float, default=5.00)
     p.add_argument("--episode-budget", type=float, default=10.00)
     p.add_argument("--total-budget", type=float, default=250.00)

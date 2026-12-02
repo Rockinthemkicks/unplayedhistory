@@ -31,7 +31,8 @@
   "scope": "The six protagonists of the 3D Universe in story order (1984-2001). The 2D and HD universes appear only as separate continuities; GTA VI gets no story content.",
   "owner_decisions": {
     "2026-11-29": "Episode 2 is a roundup in the style of 'Every Hunger Games Victor: How They Won & What Happened After' (owner reference). Topic chosen: every 3D-era protagonist.",
-    "2026-12-01": "Draft only. Script, visuals and budget not approved; no paid calls."
+    "2026-12-01": "Draft only. Script, visuals and budget not approved; no paid calls.",
+    "2026-12-01 render review": "Game-specific looks per chapter, motion graphics, larger captions, original per-world score. Approved narration and paid images unchanged; look_prompts stays false so the 38 paid illustrations keep their inputs. A 60-second opening preview comes before any full rebuild."
   },
   "thesis": "Six criminals in one shared world: five undone by someone close, one who stayed loyal.",
   "description": "Six criminals, one shared world, seventeen years of story. Every protagonist of Grand Theft Auto's 3D era, from Vice City Stories (1984) to GTA III (2001): how they rose, how their stories ended, and what we know about what happened after.\n\nContinuity note: these games form the 3D Universe. The top-down originals and the HD games, including GTA VI, are separate continuities. No GTA VI story spoilers.",
@@ -42,5 +43,34 @@
     }
   ],
   "ambient_asset_id": "ambient_pad",
-  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/gaming-lore-pilot/episodes/gaming/every-3d-protagonist/SOURCES.md"
+  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/gaming-lore-pilot/episodes/gaming/every-3d-protagonist/SOURCES.md",
+  "chapter_looks": {
+    "ch03": "vice_city",
+    "ch04": "vice_city",
+    "ch05": "san_andreas",
+    "ch06": "liberty_city",
+    "ch07": "handheld",
+    "ch08": "liberty_city"
+  },
+  "look_prompts": false,
+  "score": true,
+  "voice_id": "g14YnDYCsy3k7XLlcKlO",
+  "watch_names": [
+    "Vercetti",
+    "Cipriani",
+    "Sindacco",
+    "Forelli",
+    "Torini",
+    "Staunton",
+    "San Fierro",
+    "Las Venturas",
+    "Corrupto Grande",
+    "Asuka Kasen",
+    "Kenji",
+    "Toreno",
+    "Tenpenny",
+    "Vermeij",
+    "8-Ball",
+    "Rosenberg"
+  ]
 }

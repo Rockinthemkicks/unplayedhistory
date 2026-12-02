@@ -337,6 +337,16 @@ def split_captions(caption_images, scene_starts, scene_ends):
     return per_scene
 
 
+def ambient_filter(gain, nar="1:a", bed="2:a", out="aout", mix=True):
+    """The music bed under the narration: its gain, then ducked (sidechain) while the narrator speaks.
+    mix=False outputs only the ducked bed (used by the review's mix check)."""
+    f = (f"[{bed}]volume={gain}dB,aresample=48000[bed];[{nar}]aresample=48000,asplit=2[nar][key];"
+         f"[bed][key]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck]")
+    if mix:
+        return f + f";[nar][duck]amix=inputs=2:duration=first:normalize=0[{out}]"
+    return f + ";[nar]anullsink" + ("" if out == "duck" else f";[duck]anull[{out}]")
+
+
 def render_episode(scenes, audio_path, caption_images, out_path, cache_dir, size=(1080, 1920),
                    fps=30, title_image=None, bottom_margin_frac=0.18, motion="none",
                    image_aspect=(16, 9), crf=20, preset="veryfast", ambient=None, loudness=None):
@@ -389,10 +399,7 @@ def render_episode(scenes, audio_path, caption_images, out_path, cache_dir, size
             gain = ambient.get("gain_db", -26)
             run_ffmpeg(["-f", "concat", "-safe", "0", "-i", list_path, "-i", audio_path,
                         "-stream_loop", "-1", "-i", ambient["path"],
-                        "-filter_complex",
-                        f"[2:a]volume={gain}dB,aresample=48000[bed];[1:a]aresample=48000,asplit=2[nar][key];"
-                        f"[bed][key]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck];"
-                        f"[nar][duck]amix=inputs=2:duration=first:normalize=0[aout]",
+                        "-filter_complex", ambient_filter(gain),
                         "-map", "0:v", "-map", "[aout]", "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", tmp],
                        description="join scene clips + narration + ambient bed")

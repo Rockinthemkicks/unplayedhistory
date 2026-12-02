@@ -53,3 +53,29 @@ About 3,150 words, 113 visual slots (105 generated after chapter cards), 18,900 
 That's over the default per-run ($5) and per-episode ($10) limits. Raise them yourself with
 `--max-run-cost` / `--episode-budget`; the pipeline never raises them. Using your own gameplay
 footage in place of some illustrations lowers the image cost.
+
+## Visual identity, motion graphics, score and previews (render review, 2026-12-01)
+
+All free and reusable by any production:
+
+- **Looks per game world** (`config/looks.json`): `"chapter_looks": {"ch03": "vice_city", ...}` in production.json
+  (a visual may set its own `"look"`). The grade is applied locally to existing pictures at render time and cached,
+  so paid images are never regenerated for a look. Chapter cards take on their chapter's look and picture.
+  `"look_prompts": true` also adds the look's colour note to NEW image prompts (a changed prompt is a new paid image,
+  so episodes with paid images already made keep it false).
+- **Motion graphics** (`modules/gaming/graphics.py`): text_card styles `frame`, `tiles`, `web`, `map`, `timeline`,
+  `worlds`, `compare`. Pictures are referenced by visual id (`"image"`); official art only via an owner-registered
+  slot (`"art"`). With `"reveal": true` and `"cues"` they build on screen in time with the narrator's words.
+- **Slots** (`{"kind": "slot", "slot": "<asset id>", "want": "..."}`): footage or art the owner supplies with its
+  rights in assets/provenance.json. Used once registered, skipped until then; no script change needed.
+- **Hidden definitions** (`"show": false`): keeps a paid illustration's place in the image list (images are cached
+  by prompt and order, and the first prompt seeds the style reference) without showing it there.
+- **Score** (`"score": true`): an original per-world music bed (`modules/gaming/score.py`), crossfaded at chapter
+  changes and ducked under the narration. The report's `mix` check requires it to sit 18+ LU below the voice.
+- **Captions**: 60 px (was 44) with a stronger backing; `review.caption_check` tests size and contrast at phone
+  playback widths.
+- **Variety report**: the storyboard counts new pictures, repeats, reframes, motion graphics and footage slots per
+  chapter, and flags pictures shown too often.
+- **Preview** (`preview --seconds 60`): renders the opening from cached paid media plus everything made locally.
+  It never generates or spends; it stops if something paid would be needed. The `Preview an episode opening`
+  workflow runs it with no API keys at all.

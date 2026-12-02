@@ -14,13 +14,32 @@ from PIL import Image, ImageDraw
 from ..caption_images import _load_font
 
 
-def chapter_card(number, title, out_path, size=(1920, 1080)):
-    img = Image.new("RGB", size, (14, 14, 18))
-    draw = ImageDraw.Draw(img)
+def chapter_card(number, title, out_path, size=(1920, 1080), look=None, bg_path=None):
+    """Chapter title card. With a look (config/looks.json) the card takes on that game world: the
+    chapter's own picture, graded, darkened and tinted, with a rule in the look's colour. Without one
+    it is the original plain card."""
     w, h = size
     from .brand import load_brand
     _accent = load_brand()["colors"]["accent"]
-    draw.rectangle([int(w * 0.08), int(h * 0.62), int(w * 0.92), int(h * 0.625)], fill=_accent)
+    if look and (look != "neutral" or bg_path):
+        from . import looks as looks_mod
+        L = looks_mod.get(look)
+        tint = tuple(L.get("card_tint", [14, 14, 18]))
+        img = _card_background(bg_path, size, tint) if bg_path else Image.new("RGB", size, tint)
+        glow = Image.new("RGB", size, looks_mod.hex_rgb(L.get("accent")))
+        mask = Image.linear_gradient("L").rotate(-90, expand=True).resize(size).point(lambda v: int(v * 0.22))
+        img = Image.composite(glow, img, mask)
+        draw = ImageDraw.Draw(img)
+        rule = looks_mod.hex_rgb(L.get("accent"))
+        draw.rectangle([int(w * 0.08), int(h * 0.62), int(w * 0.92), int(h * 0.625)], fill=_accent)
+        draw.rectangle([int(w * 0.08), int(h * 0.632), int(w * 0.30), int(h * 0.640)], fill=rule)
+        if look != "neutral":
+            draw.text((int(w * 0.08), int(h * 0.66)), L.get("label", "").upper(), font=_load_font(int(h * 0.032)),
+                      fill=rule)
+    else:
+        img = Image.new("RGB", size, (14, 14, 18))
+        draw = ImageDraw.Draw(img)
+        draw.rectangle([int(w * 0.08), int(h * 0.62), int(w * 0.92), int(h * 0.625)], fill=_accent)
     small, big = _load_font(int(h * 0.045)), _load_font(int(h * 0.085))
     draw.text((int(w * 0.08), int(h * 0.36)), f"CHAPTER {number}", font=small, fill=_accent)
     y = int(h * 0.43)
@@ -51,6 +70,9 @@ def _card_background(bg_path, size, plain=(12, 13, 18)):
 
 def reveal_steps(spec):
     """A progressive reveal: the card with 0..N rows (or lines) shown, in order."""
+    from . import graphics
+    if spec.get("style") in graphics.STYLES:
+        return graphics.steps(spec)
     key = "rows" if spec.get("rows") else "lines"
     items = spec.get(key, [])
     return [{**spec, key: items[:k]} for k in range(0, len(items) + 1)]
@@ -61,6 +83,9 @@ def text_card(spec, out_path, size=(1920, 1080)):
       {"style": "title"|"stamp"|"rows", "heading": str, "lines": [str], "rows": [[label, text], ...],
        "note": small grey footnote (e.g. an illustration disclosure)}"""
     w, h = size
+    from . import graphics
+    if spec.get("style") in graphics.STYLES:
+        return graphics.draw(spec, out_path, size=size)
     from .brand import load_brand, paste_logo
     brand = load_brand()
     img = _card_background(spec.get("_bg_path"), size, brand["colors"]["background"])
