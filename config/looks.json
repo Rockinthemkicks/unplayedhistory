@@ -111,9 +111,9 @@
     "liberty_city": {
       "label": "Liberty City",
       "grade": {
-        "saturation": 0.62,
-        "contrast": 1.18,
-        "brightness": 0.94,
+        "saturation": 0.72,
+        "contrast": 1.12,
+        "brightness": 1.04,
         "temperature": -0.05,
         "shadows": [
           20,
@@ -140,8 +140,9 @@
           ]
         ],
         "wash_amount": 0.08,
-        "vignette": 0.32,
-        "grain": 0.06
+        "vignette": 0.24,
+        "grain": 0.045,
+        "gamma": 0.82
       },
       "accent": "#7FA7C9",
       "accent_2": "#C9A227",
@@ -158,9 +159,9 @@
       "grade": {
         "pixel_width": 320,
         "colors": 40,
-        "saturation": 1.3,
+        "saturation": 1.45,
         "contrast": 1.12,
-        "brightness": 1.06,
+        "brightness": 1.14,
         "wash": [
           [
             150,
@@ -174,7 +175,8 @@
           ]
         ],
         "wash_amount": 0.06,
-        "scanlines": 0.16
+        "scanlines": 0.12,
+        "gamma": 0.72
       },
       "accent": "#9BE15D",
       "accent_2": "#4FC3F7",
