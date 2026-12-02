@@ -1,6 +1,6 @@
 # Every 3D-Era GTA Protagonist: How They Rose & What Happened After
 
-Final approved script (owner editorial approval, 2026-12-01). This is the wording in script.json and storyboard.json, which feed narration. Paid production is not yet authorized.
+Final approved script (owner editorial approval, 2026-12-01; opening condensed for pacing with the owner's permission: the opening keeps approved lines word for word and the 'One Universe' chapter is folded into it). This is the wording in script.json, which feeds narration and the storyboard.
 
 **Six Lives, One World**
 
@@ -8,13 +8,6 @@ Six criminals. One shared world. Seventeen years of story, from 1984 to 2001.
 One of them dies in another's opening scene.  
 One wins another's garage in a street race, and loses his girlfriend to him.  
 And one gives jobs to a silent newcomer who will end up killing his boss.  
-These are the six protagonists of Grand Theft Auto's 3D era: how they rose, how their stories ended, and what happened after.  
-Full spoilers ahead for all six games. Nothing here spoils GTA VI.  
-
-**One Universe**
-
-Rockstar calls this world the 3D Universe. It began with Grand Theft Auto III and ended with Vice City Stories.  
-It is its own continuity. Before it came the 2D Universe, the original top-down games. After it came the HD Universe, from GTA IV to GTA VI. Both reuse the city names, but their stories don't connect to these six.  
 So we'll go in story order, not release order: 1984 and 1986 in Vice City, 1992 in San Andreas, then 1998, 2000 and 2001 in Liberty City.  
 
 **Victor Vance: The Soldier**
