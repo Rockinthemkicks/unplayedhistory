@@ -78,12 +78,14 @@ LINKS = [{"from": "vic", "to": "tommy", "label": "dies in his opening scene"},
          {"from": "mike", "to": "claude", "label": "8-Ball: ally to both"}]
 
 
-def web(n, cues=(), heading="SIX LIVES, ONE WORLD", start=None):
+def web(n, cues=(), heading="SIX LIVES, ONE WORLD", bg=None, look=None):
     nodes = [{"id": p["id"], "label": p["label"], "sub": p["year"], "look": p["look"], "art": p["art"],
               "initials": p["initials"]} for p in PEOPLE]
     v = dict(card("web", heading, motion="none", reveal=bool(cues)), nodes=nodes, edges=LINKS[:n], banner=bool(cues))
     if cues:
         v.update(cues=list(cues), reveal_start=n - len(cues))
+    if bg:
+        v.update(bg_of=bg, look=look)
     return v
 
 
@@ -662,13 +664,13 @@ CHAPTERS = [
     frame("LIBERTY CITY", "2001", "img_construction", "liberty_city", "zoom_out")]),
   ("One of them dies in another's opening scene.", [E("C20")],
    [hide(ill("Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, "
-        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")), web(1, ["dies"])]),
+        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")), web(1, ["dies"], bg="img_mansion", look="vice_city")]),
   ("One wins another's garage in a street race, and loses his girlfriend to him.", ["C10"],
    [hide(ill("Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep "
-        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")), web(2, ["garage"])]),
+        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")), web(2, ["garage"], bg="img_race", look="san_andreas")]),
   ("And one gives jobs to a silent newcomer who will end up killing his boss.", ["C17", "C25"],
    [hide(ill("Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash "
-        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")), web(3, ["jobs"])]),
+        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")), web(3, ["jobs"], bg="img_envelope", look="liberty_city")]),
   ("These are the six protagonists of Grand Theft Auto's 3D era: how they rose, how their stories ended, and what "
    "happened after.", ["C01"],
    [tiles("THE SIX", reveal=True),

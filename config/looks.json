@@ -7,9 +7,9 @@
       "grade": {},
       "accent": "#D9B45A",
       "card_tint": [
-        14,
-        14,
-        18
+        22,
+        18,
+        34
       ],
       "score": "neutral",
       "prompt": ""
@@ -17,22 +17,22 @@
     "vice_city": {
       "label": "Vice City",
       "grade": {
-        "saturation": 1.42,
+        "saturation": 1.48,
         "contrast": 1.08,
         "brightness": 1.06,
-        "temperature": 0.04,
+        "temperature": 0.07,
         "shadows": [
           0,
           112,
           140
         ],
-        "shadows_amount": 0.28,
+        "shadows_amount": 0.24,
         "highlights": [
           255,
           92,
           172
         ],
-        "highlights_amount": 0.2,
+        "highlights_amount": 0.26,
         "wash": [
           [
             255,
@@ -45,7 +45,7 @@
             204
           ]
         ],
-        "wash_amount": 0.14,
+        "wash_amount": 0.2,
         "bloom": 0.42,
         "vignette": 0.16
       },

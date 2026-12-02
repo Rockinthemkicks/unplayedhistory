@@ -220,7 +220,9 @@
           "cues": [
             "dies"
           ],
-          "reveal_start": 0
+          "reveal_start": 0,
+          "bg_of": "img_mansion",
+          "look": "vice_city"
         }
       ]
     },
@@ -315,7 +317,9 @@
           "cues": [
             "garage"
           ],
-          "reveal_start": 1
+          "reveal_start": 1,
+          "bg_of": "img_race",
+          "look": "san_andreas"
         }
       ]
     },
@@ -416,7 +420,9 @@
           "cues": [
             "jobs"
           ],
-          "reveal_start": 2
+          "reveal_start": 2,
+          "bg_of": "img_envelope",
+          "look": "liberty_city"
         }
       ]
     },

@@ -78,6 +78,8 @@ def _card_bg(script, card, files, by_id):
         for v in sc.get("visuals", []):
             if v["id"] == card["id"]:
                 return _source_path(files, by_id, prev) if prev else None
+            if v.get("show") is False:
+                continue                       # a hidden definition is never a background
             if v["kind"] in GENERATED_KINDS or v["kind"] == "reuse":
                 prev = v["id"]
     return None

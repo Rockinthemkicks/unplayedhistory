@@ -61,11 +61,17 @@ def _backdrop(spec, size):
     tint = tuple(looks_mod.get(spec.get("_look") or "neutral").get("card_tint", [14, 14, 18]))
     if spec.get("_bg_path") and os.path.exists(spec["_bg_path"]):
         base = _cover(spec["_bg_path"], size, blur=w * 0.008, dim=0.5)
-    else:
-        base = Image.new("RGB", size, (8, 8, 11))
-    glow = Image.new("RGB", size, tint)
-    mask = Image.radial_gradient("L").resize(size).point(lambda v: int(255 - v * 0.9))
-    return Image.composite(glow, base, mask.point(lambda v: int(v * 0.55)))
+        glow = Image.new("RGB", size, tint)
+        mask = Image.radial_gradient("L").resize(size).point(lambda v: int(255 - v * 0.9))
+        return Image.composite(glow, base, mask.point(lambda v: int(v * 0.55)))
+    # no picture: a lit backdrop in the look's colours instead of flat black
+    acc = _accent(spec.get("_look"))
+    base = Image.new("RGB", size, tuple(int(c * 0.6) for c in tint))
+    top = Image.new("RGB", size, tuple(min(255, int(c * 1.9) + 10) for c in tint))
+    base = Image.composite(top, base, Image.linear_gradient("L").rotate(180).resize(size).point(lambda v: int(v * 0.8)))
+    glow = Image.new("RGB", size, acc)
+    mask = Image.radial_gradient("L").resize((w, h)).point(lambda v: int(max(0, 255 - v * 1.4) * 0.16))
+    return Image.composite(glow, base, mask)
 
 
 def _shadow_text(draw, xy, text, fnt, fill, anchor="la", stroke=3):
