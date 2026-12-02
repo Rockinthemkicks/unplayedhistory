@@ -39,7 +39,7 @@ def _load_font(font_size):
         return ImageFont.load_default()
 
 
-def render_cue_image(lines, out_path, font_size=58):
+def render_cue_image(lines, out_path, font_size=58, bg_alpha=None):
     """
     Renders `lines` (a list of 1-2 strings) as a single PNG with a dark
     background pill behind the text, sized to fit the text plus padding.
@@ -61,7 +61,8 @@ def render_cue_image(lines, out_path, font_size=58):
 
     img = Image.new("RGBA", (int(img_w), int(img_h)), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
-    draw.rounded_rectangle([0, 0, img_w, img_h], radius=10, fill=BG_COLOR)
+    bg = BG_COLOR if bg_alpha is None else BG_COLOR[:3] + (int(bg_alpha),)
+    draw.rounded_rectangle([0, 0, img_w, img_h], radius=10, fill=bg)
     draw.multiline_text(
         (img_w / 2 - bbox[0] - text_w / 2, img_h / 2 - bbox[1] - text_h / 2),
         text, font=font, fill=TEXT_COLOR, stroke_width=STROKE_WIDTH, stroke_fill=STROKE_COLOR,
@@ -72,7 +73,7 @@ def render_cue_image(lines, out_path, font_size=58):
     return out_path, img.width, img.height
 
 
-def render_all_captions(cues, out_dir, font_size=58):
+def render_all_captions(cues, out_dir, font_size=58, bg_alpha=None):
     """
     cues: list of {"start", "end", "lines"} dicts from modules.captions.build_caption_cues.
     Writes cueNNN.png for each into out_dir.
@@ -82,7 +83,7 @@ def render_all_captions(cues, out_dir, font_size=58):
     results = []
     for i, cue in enumerate(cues):
         out_path = os.path.join(out_dir, f"cue{i:03d}.png")
-        _, w, h = render_cue_image(cue["lines"], out_path, font_size=font_size)
+        _, w, h = render_cue_image(cue["lines"], out_path, font_size=font_size, bg_alpha=bg_alpha)
         results.append({"start": cue["start"], "end": cue["end"], "path": out_path,
                          "width": w, "height": h})
     return results

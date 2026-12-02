@@ -1,0 +1,15 @@
+{
+  "assets": [
+    {
+      "id": "ambient_pad",
+      "path": "assets/ambient_pad.mp3",
+      "kind": "licensed_music",
+      "source": "Ambient score: original, made for this video",
+      "permission_status": "owned",
+      "license_ref": "own work: synthesized tones and noise, no samples",
+      "intended_usage": "ambient bed under narration",
+      "notes": "",
+      "sha256": "72ca0095319c31ccbc4ab37a705c92f1c4f666551ffc1138935432a94137be3c"
+    }
+  ]
+}
