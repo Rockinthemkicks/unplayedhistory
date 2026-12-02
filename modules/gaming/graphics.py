@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 from ..utils import find_font
 from . import looks as looks_mod
 
-STYLES = ("frame", "tiles", "web", "map", "timeline", "worlds", "compare")
+STYLES = ("frame", "tiles", "web", "map", "timeline", "worlds", "compare", "atlas")
 SAFE_BOTTOM = 0.76          # nothing important below this fraction of the height (captions live there)
 REGULAR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
@@ -89,8 +89,9 @@ def steps(spec):
     st = spec.get("style")
     n = {"tiles": len(spec.get("tiles", [])), "web": len(spec.get("edges", [])),
          "map": len(spec.get("markers", [])), "timeline": len(spec.get("events", [])),
+         "atlas": len(spec.get("events", [])),
          "worlds": len(spec.get("panels", [])), "compare": 2}.get(st, 0)
-    first = 0 if spec.get("reveal_from_empty", st in ("map", "timeline")) else 1
+    first = 0 if spec.get("reveal_from_empty", st in ("map", "timeline", "atlas")) else 1
     if st == "web":
         first = 0
     first = spec.get("reveal_start", first)
@@ -157,7 +158,7 @@ def _tiles(spec, size, gold, white):
             fs *= 0.93
             name_f = font(fs)
         _shadow_text(d, (x + tw * 0.06, y + th - h * 0.115), it.get("name", ""), name_f, white)
-        _shadow_text(d, (x + tw * 0.06, y + th - h * 0.05), it.get("sub", ""), font(h * 0.028, bold=False), acc,
+        _shadow_text(d, (x + tw * 0.06, y + th - h * 0.05), it.get("sub", ""), font(h * 0.036, bold=False), acc,
                      stroke=2)
         if it.get("tag"):
             tf = font(h * 0.024)
@@ -189,12 +190,12 @@ def _web(spec, size, gold, white):
     for k, e in enumerate(edges[:shown]):
         (x1, y1), (x2, y2) = pos[e["from"]], pos[e["to"]]
         a_ = math.atan2(y2 - y1, x2 - x1)               # start the line at the circle's edge
-        x1, y1 = x1 + math.cos(a_) * w * 0.042, y1 + math.sin(a_) * w * 0.042
+        x1, y1 = x1 + math.cos(a_) * w * 0.05, y1 + math.sin(a_) * w * 0.05
         last = k == shown - 1
         col = gold if last else (150, 140, 110)
         d.line([x1, y1, x2, y2], fill=col + ((255,) if last else (150,)), width=6 if last else 3)
         ang = math.atan2(y2 - y1, x2 - x1)          # arrowhead just short of the target node
-        ax, ay = x2 - math.cos(ang) * w * 0.05, y2 - math.sin(ang) * w * 0.05
+        ax, ay = x2 - math.cos(ang) * w * 0.058, y2 - math.sin(ang) * w * 0.058
         hs = w * 0.012
         d.polygon([(ax, ay), (ax - hs * math.cos(ang - 0.45), ay - hs * math.sin(ang - 0.45)),
                    (ax - hs * math.cos(ang + 0.45), ay - hs * math.sin(ang + 0.45))], fill=col)
@@ -203,29 +204,31 @@ def _web(spec, size, gold, white):
             labels.append((f"{names[e['from']]} \u2192 {names[e['to']]}", e["label"]))
         if last:
             active |= {e["from"], e["to"]}
-    r = w * 0.042
+    r = w * 0.05
     for nd in nodes:
         x, y = pos[nd["id"]]
         acc = _accent(nd.get("look"))
         on = not active or nd["id"] in active
         fill = acc + ((255,) if on else (90,))
         d.ellipse([x - r, y - r, x + r, y + r], fill=(10, 10, 14, 235), outline=fill, width=6 if on else 3)
-        if nd.get("_art_path"):
-            art = _cover(nd["_art_path"], (int(r * 1.8), int(r * 1.8)))
+        pic = nd.get("_art_path") or nd.get("_image_path")
+        if pic:
+            art = _cover(pic, (int(r * 1.8), int(r * 1.8)), dim=1.0 if on else 0.45)
             m = Image.new("L", art.size, 0)
             ImageDraw.Draw(m).ellipse([0, 0, art.size[0], art.size[1]], fill=255 if on else 110)
             img.paste(art, (int(x - r * 0.9), int(y - r * 0.9)), m)
             d = ImageDraw.Draw(img, "RGBA")
+            d.ellipse([x - r, y - r, x + r, y + r], outline=fill, width=6 if on else 3)
         else:
             d.text((x, y), nd.get("initials", nd["label"][:2]), font=font(r * 0.8), anchor="mm",
                    fill=(white if on else (120, 120, 120)))
-        _shadow_text(d, (x, y + r + h * 0.012), nd["label"], font(h * 0.04), white if on else (130, 130, 130),
+        _shadow_text(d, (x, y + r + h * 0.012), nd["label"], font(h * 0.046), white if on else (130, 130, 130),
                      anchor="ma")
         if nd.get("sub"):
-            d.text((x, y + r + h * 0.06), nd["sub"], font=font(h * 0.028, bold=False), anchor="ma",
+            d.text((x, y + r + h * 0.065), nd["sub"], font=font(h * 0.034, bold=False), anchor="ma",
                    fill=acc if on else (110, 110, 110))
     for who, text in labels:                           # the newest connection, as a banner under the heading
-        f1, f2 = font(h * 0.034), font(h * 0.042)
+        f1, f2 = font(h * 0.04), font(h * 0.05)
         w1 = d.textlength(who + "   ", font=f1)
         tw = w1 + d.textlength(text, font=f2)
         x0 = (w - tw) / 2
@@ -288,13 +291,13 @@ def _map(spec, size, gold, white):
         tx = x + w * 0.025 if side == "right" else x - w * 0.025
         anchor = "ls" if side == "right" else "rs"
         lf = font(h * (0.048 if last else 0.04))
-        sf = font(h * 0.028, bold=False)
+        sf = font(h * 0.036, bold=False)
         bw = max(d.textlength(m["label"], font=lf), d.textlength(m.get("sub", ""), font=sf)) + 24
         bx = tx - 12 if side == "right" else tx - bw + 12
         d.rectangle([bx, y - h * 0.06, bx + bw, y + h * (0.06 if m.get("sub") else 0.01)], fill=(0, 0, 0, 150))
         _shadow_text(d, (tx, y - h * 0.004), m["label"], lf, white, anchor=anchor)
         if m.get("sub"):
-            _shadow_text(d, (tx, y + h * 0.04), m["sub"], font(h * 0.028, bold=False), acc, anchor=anchor, stroke=2)
+            _shadow_text(d, (tx, y + h * 0.045), m["sub"], font(h * 0.036, bold=False), acc, anchor=anchor, stroke=2)
     _heading(d, spec, size, gold)
     return img
 
@@ -322,9 +325,9 @@ def _timeline(spec, size, gold, white):
         ys = [y - h * 0.20, y - h * 0.115, y - h * 0.075] if up else [y + h * 0.045, y + h * 0.125, y + h * 0.165]
         _shadow_text(d, (x, ys[0]), str(e.get("year", "")), font(h * (0.06 if last else 0.046)),
                      gold if last else white, anchor="ma")
-        _shadow_text(d, (x, ys[1]), e.get("label", ""), font(h * 0.03), acc, anchor="ma", stroke=2)
+        _shadow_text(d, (x, ys[1]), e.get("label", ""), font(h * 0.038), acc, anchor="ma", stroke=2)
         if e.get("sub"):
-            _shadow_text(d, (x, ys[2]), e["sub"], font(h * 0.024, bold=False), (215, 215, 215), anchor="ma", stroke=2)
+            _shadow_text(d, (x, ys[2]), e["sub"], font(h * 0.032, bold=False), (215, 215, 215), anchor="ma", stroke=2)
     _heading(d, spec, size, gold)
     return img
 
@@ -355,7 +358,7 @@ def _worlds(spec, size, gold, white):
         d.rectangle([x, y, x + pw, y + ph], outline=acc + (255 if focus else 140,), width=6 if focus else 2)
         _shadow_text(d, (x + pw / 2, y + ph - h * 0.175), p.get("title", ""), font(h * 0.05), white if focus else
                      (200, 200, 200), anchor="ma")
-        _shadow_text(d, (x + pw / 2, y + ph - h * 0.1), p.get("sub", ""), font(h * 0.028, bold=False), acc,
+        _shadow_text(d, (x + pw / 2, y + ph - h * 0.1), p.get("sub", ""), font(h * 0.036, bold=False), acc,
                      anchor="ma", stroke=2)
         if p.get("badge"):
             bf = font(h * 0.026)
@@ -390,7 +393,7 @@ def _compare(spec, size, gold, white):
         d.rectangle([x0 + 18, y0 + 18, x0 + 26, y0 + 18 + h * 0.065], fill=acc)
         d.text((x0 + 36, y0 + 18 + h * 0.0325), lbl, font=lf, fill=white, anchor="lm")
         if side.get("sub"):
-            d.text((x0 + 36, y0 + 30 + h * 0.07), side["sub"], font=font(h * 0.026, bold=False), fill=(220, 220, 220),
+            d.text((x0 + 36, y0 + 30 + h * 0.07), side["sub"], font=font(h * 0.036, bold=False), fill=(220, 220, 220),
                    stroke_width=2, stroke_fill=(0, 0, 0))
     if shown > 1:
         d.rectangle([w * 0.5 - 5, top, w * 0.5 + 5, bottom], fill=gold)
@@ -398,7 +401,69 @@ def _compare(spec, size, gold, white):
     return img
 
 
-DRAW = {"frame": _frame, "tiles": _tiles, "web": _web, "map": _map, "timeline": _timeline, "worlds": _worlds,
+def _atlas(spec, size, gold, white):
+    """Map + timeline in one: the timeline draws itself event by event and each city lights up on the
+    map when the story reaches it. Optional corner tags (e.g. a spoiler or continuity note)."""
+    w, h = size
+    img = _backdrop(spec, size)
+    d = ImageDraw.Draw(img, "RGBA")
+    ev = spec.get("events", [])
+    shown = spec.get("_step", len(ev))
+    bounds = (-125.5, 24.0, -66.5, 49.8)
+    k = math.cos(math.radians(37))
+    mx0, my0, mx1, my1 = w * 0.22, h * 0.2, w * 0.78, h * 0.5
+    sc = min((mx1 - mx0) / ((bounds[2] - bounds[0]) * k), (my1 - my0) / (bounds[3] - bounds[1]))
+    ox = (mx0 + mx1) / 2 - (bounds[2] - bounds[0]) * k * sc / 2
+
+    def proj(lon, lat):
+        return ox + (lon - bounds[0]) * k * sc, my0 + (bounds[3] - lat) * sc
+    d.polygon([proj(*p) for p in USA], fill=(255, 255, 255, 22), outline=(255, 255, 255, 100))
+    for m in spec.get("markers", []):
+        x, y = proj(*m["lonlat"])
+        acc = _accent(m.get("look"))
+        lit = shown >= m.get("at", 1)
+        newest = lit and shown < len(ev) + 1 and any(e.get("city") == m["label"] for e in ev[shown - 1:shown])
+        if lit:
+            for rr, a in ((w * 0.026, 60 if newest else 35), (w * 0.015, 120 if newest else 70)):
+                d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=acc + (a,))
+        d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=acc if lit else (90, 90, 90), outline=white if lit else None, width=2)
+        side = m.get("side", "right")
+        tx = x + w * 0.02 if side == "right" else x - w * 0.02
+        lf = font(h * (0.044 if newest else 0.036))
+        _shadow_text(d, (tx, y), m["label"], lf, white if lit else (130, 130, 130), anchor="lm" if side == "right" else "rm")
+    y = h * 0.6                                                   # the timeline
+    x0, x1 = w * 0.06, w * 0.94
+    xs = [x0 + (x1 - x0) * (i + 0.5) / max(len(ev), 1) for i in range(len(ev))]
+    d.line([x0, y, x1, y], fill=(255, 255, 255, 70), width=4)
+    if shown:
+        d.line([x0, y, xs[min(shown, len(ev)) - 1], y], fill=gold, width=8)
+    for i, e in enumerate(ev):
+        x, acc = xs[i], _accent(e.get("look"))
+        if i >= shown:
+            d.ellipse([x - 8, y - 8, x + 8, y + 8], outline=(255, 255, 255, 90), width=2)
+            _shadow_text(d, (x, y - h * 0.03), str(e.get("year", "")), font(h * 0.04), (120, 120, 120), anchor="md")
+            continue
+        last = i == shown - 1
+        rr = 18 if last else 12
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=acc, outline=white, width=3)
+        _shadow_text(d, (x, y - h * 0.03), str(e.get("year", "")), font(h * (0.056 if last else 0.044)),
+                     gold if last else white, anchor="md")
+        _shadow_text(d, (x, y + h * 0.035), e.get("label", ""), font(h * (0.044 if last else 0.038)), acc, anchor="ma")
+        if e.get("sub"):
+            _shadow_text(d, (x, y + h * 0.085), e["sub"], font(h * 0.03, bold=False), (225, 225, 225), anchor="ma",
+                         stroke=2)
+    ty = h * 0.07
+    for tag in spec.get("tags", []):                                # corner notes, top right
+        tf = font(h * 0.03)
+        tw = d.textlength(tag, font=tf)
+        d.rectangle([w * 0.95 - tw - 24, ty - 6, w * 0.95, ty + h * 0.045], fill=(0, 0, 0, 170))
+        d.text((w * 0.95 - tw - 12, ty + h * 0.019), tag, font=tf, fill=(230, 230, 230), anchor="lm")
+        ty += h * 0.06
+    _heading(d, spec, size, gold)
+    return img
+
+
+DRAW = {"atlas": _atlas, "frame": _frame, "tiles": _tiles, "web": _web, "map": _map, "timeline": _timeline, "worlds": _worlds,
         "compare": _compare}
 
 
@@ -413,7 +478,8 @@ def draw(spec, out_path, size=(1920, 1080)):
 
 def blend_frames(a_path, b_path, out_dir, n=3):
     """Cross-dissolve frames between two reveal steps (the 'animation' between them)."""
-    a, b = Image.open(a_path).convert("RGB"), Image.open(b_path).convert("RGB")
+    b = Image.open(b_path).convert("RGB")
+    a = _cover(a_path, b.size)
     out = []
     base = os.path.splitext(os.path.basename(b_path))[0]
     for k in range(1, n + 1):

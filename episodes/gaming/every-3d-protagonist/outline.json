@@ -4,10 +4,11 @@
     {
       "id": "ch01",
       "title": "Six Lives, One World",
-      "purpose": "Hook: six protagonists whose stories cross.",
-      "target_words": 90,
+      "purpose": "Hook: six protagonists whose stories cross, in one shared world.",
+      "target_words": 80,
       "claim_ids": [
         "C01",
+        "C02",
         "C03",
         "C10",
         "C17",
@@ -18,19 +19,6 @@
     },
     {
       "id": "ch02",
-      "title": "One Universe",
-      "purpose": "Continuity and the story-order timeline.",
-      "target_words": 80,
-      "claim_ids": [
-        "C01",
-        "C02",
-        "C03",
-        "C103",
-        "C152"
-      ]
-    },
-    {
-      "id": "ch03",
       "title": "Victor Vance: The Soldier",
       "purpose": "1984. The man who wanted out.",
       "target_words": 270,
@@ -53,7 +41,7 @@
       ]
     },
     {
-      "id": "ch04",
+      "id": "ch03",
       "title": "Tommy Vercetti: The Inheritor",
       "purpose": "1986. The man who took the city.",
       "target_words": 230,
@@ -76,7 +64,7 @@
       ]
     },
     {
-      "id": "ch05",
+      "id": "ch04",
       "title": "Carl Johnson: The One Who Came Home",
       "purpose": "1992. The man who went back for his family.",
       "target_words": 290,
@@ -100,7 +88,7 @@
       ]
     },
     {
-      "id": "ch06",
+      "id": "ch05",
       "title": "Toni Cipriani: The Loyal Soldier",
       "purpose": "1998. The man who stayed loyal.",
       "target_words": 270,
@@ -119,7 +107,7 @@
       ]
     },
     {
-      "id": "ch07",
+      "id": "ch06",
       "title": "Mike: The Forgotten One",
       "purpose": "2000. The man who got out.",
       "target_words": 200,
@@ -134,7 +122,7 @@
       ]
     },
     {
-      "id": "ch08",
+      "id": "ch07",
       "title": "Claude: The Silent One",
       "purpose": "2001. The man who never spoke.",
       "target_words": 280,
@@ -155,7 +143,7 @@
       ]
     },
     {
-      "id": "ch09",
+      "id": "ch08",
       "title": "What They Share",
       "purpose": "The pattern across six lives.",
       "target_words": 140,

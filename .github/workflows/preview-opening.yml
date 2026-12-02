@@ -61,7 +61,7 @@ jobs:
           if [ -f "$R" ]; then
             python3 -c "import json;r=json.load(open('$R'));print(json.dumps({k:r[k] for k in ('duration_seconds','spent_usd','loudness','mix','captions','listen_for','variety','open_slots')},indent=1))" | tee -a "$GITHUB_STEP_SUMMARY"
             # small JPEG copies of the review sheets, printed as base64 so they can be checked from the log
-            python3 -m modules.gaming.review log-images $E/out/preview/contact_sheet.png $E/out/preview/captions_phone_390px.png
+            python3 -m modules.gaming.review log-images $E/out/preview/contact_sheet.png $E/out/preview/captions_phone_390px.png $E/out/preview/look_samples.png
           fi
 
       - name: Upload the preview
@@ -75,5 +75,6 @@ jobs:
             ${{ env.E }}/out/preview/preview_report.json
             ${{ env.E }}/out/preview/contact_sheet.png
             ${{ env.E }}/out/preview/captions_phone_390px.png
+            ${{ env.E }}/out/preview/look_samples.png
           if-no-files-found: warn
           retention-days: 30

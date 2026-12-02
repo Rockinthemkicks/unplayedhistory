@@ -704,14 +704,39 @@ def cmd_preview(prod, args):
     print(format_report(qc))
     # review aids
     starts = res["scene_starts"]
-    shots = [min(st + 0.6, total - 0.1) for st in starts]
-    sheet = review.contact_sheet(review.frames(video, shots, os.path.join(pdir, "frames"), width=480),
-                                 os.path.join(pdir, "contact_sheet.png"), cols=4,
-                                 labels=[f"{x:.1f}s scene {sc['scene_number']}" for x, sc in zip(shots, scenes)])
+    ends = res["scene_ends"]
+    shots, labels = [], []
+    for st, en, sc in zip(starts, ends, scenes):           # start and end of every scene (reveals show at the end)
+        for x in (min(st + 0.6, total - 0.1), max(en - 0.45, st + 0.1)):
+            shots.append(x)
+            labels.append(f"{x:.1f}s scene {sc['scene_number']}")
+    sheet = review.contact_sheet(review.frames(video, shots, os.path.join(pdir, "frames"), width=400),
+                                 os.path.join(pdir, "contact_sheet.png"), cols=4, labels=labels)
     cap_times = [c["start"] + 0.3 for c in caps[:: max(1, len(caps) // 4)]][:4]
     mobile = review.contact_sheet(review.frames(video, cap_times, os.path.join(pdir, "mobile"), width=390),
                                   os.path.join(pdir, "captions_phone_390px.png"), cols=2,
                                   labels=[f"{x:.1f}s at phone size (390 px wide)" for x in cap_times])
+    # look samples: each world's look on one of its own pictures, original beside graded
+    from . import looks as looks_mod
+    samples, seen = [], set()
+    for sc in scenes:
+        for v in sc.get("visuals", []):
+            lk = looks_mod.look_for(prod, sc.get("chapter"), v)
+            src = files.get(v.get("bg_of") or v.get("of") or v["id"], {})
+            src = src.get("path") if isinstance(src, dict) else None
+            if lk != "neutral" and lk not in seen and src and src.endswith(".png") and "/images/" in src:
+                seen.add(lk)
+                samples += [src, looks_mod.graded_path(src, lk, os.path.join(out, "graded"))]
+    look_sheet = None
+    if samples:
+        small = []
+        for i, p_ in enumerate(samples):
+            q = os.path.join(pdir, "frames", f"look_{i:02d}.png")
+            from PIL import Image as _I
+            _I.open(p_).convert("RGB").resize((480, 320)).save(q)
+            small.append(q)
+        look_sheet = review.contact_sheet(small, os.path.join(pdir, "look_samples.png"), cols=2,
+                                          labels=[("original" if i % 2 == 0 else "graded") for i in range(len(small))])
     cap_cfg = s.get("captions", {})
     report = {"dry_run": args.dry_run, "video": os.path.relpath(video, prod["_dir"]), "scenes": len(scenes),
               "duration_seconds": round(total, 2), "qc": qc, "spent_usd": 0.0,
@@ -720,7 +745,7 @@ def cmd_preview(prod, args):
               "listen_for": review.watch_words({"scenes": scenes}, nar, starts, prod.get("watch_names", ())),
               "variety": review.variety({"scenes": scenes}),
               "open_slots": sb["open_slots"],
-              "review_images": [os.path.relpath(sheet, prod["_dir"]), os.path.relpath(mobile, prod["_dir"])]}
+              "review_images": [os.path.relpath(x, prod["_dir"]) for x in (sheet, mobile, look_sheet) if x]}
     _write(prod, "out/preview/preview_report.json", report)
     print(json.dumps({k: report[k] for k in ("duration_seconds", "loudness", "mix", "captions")}, indent=2))
     print(f"Preview: {video} ({total:.1f}s, {len(scenes)} scenes). Nothing was spent.")

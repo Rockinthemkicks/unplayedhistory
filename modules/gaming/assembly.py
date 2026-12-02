@@ -124,7 +124,14 @@ def build_files(prod, script, out, files, manifest, size):
                 if v.get("reveal"):
                     paths = [text_card(st, os.path.join(out, "cards", f"{v['id']}_{k}.png"), size=size)
                              for k, st in enumerate(reveal_steps(spec))]
-                    resolved[v["id"]] = {"reveal": [{"path": p_, "motion": v.get("motion") or "none"} for p_ in paths]}
+                    steps_ = [{"path": p_, "motion": v.get("motion") or "none"} for p_ in paths]
+                    lead = v.get("lead_in")
+                    if lead and _source_path(files, by_id, lead["image"]):
+                        # cinematic first: the picture plays until the cue word, then the graphic dissolves in
+                        src = _source_path(files, by_id, lead["image"])
+                        steps_[0] = {"path": looks.graded_path(src, lead.get("look") or look, grade_dir),
+                                     "motion": lead.get("motion", "zoom_in")}
+                    resolved[v["id"]] = {"reveal": steps_}
                     path = paths[-1]
                 else:
                     path = text_card(spec, os.path.join(out, "cards", f"{v['id']}.png"), size=size)

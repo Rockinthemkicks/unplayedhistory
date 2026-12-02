@@ -17,37 +17,38 @@
     "vice_city": {
       "label": "Vice City",
       "grade": {
-        "saturation": 1.48,
-        "contrast": 1.08,
-        "brightness": 1.06,
-        "temperature": 0.07,
+        "gamma": 0.74,
+        "saturation": 1.5,
+        "contrast": 1.04,
+        "brightness": 1.1,
+        "temperature": 0.06,
         "shadows": [
-          0,
-          112,
-          140
+          40,
+          30,
+          120
         ],
-        "shadows_amount": 0.24,
+        "shadows_amount": 0.18,
         "highlights": [
           255,
-          92,
-          172
+          96,
+          176
         ],
-        "highlights_amount": 0.26,
+        "highlights_amount": 0.24,
         "wash": [
           [
             255,
-            64,
-            160
+            72,
+            168
           ],
           [
             0,
-            196,
-            204
+            210,
+            214
           ]
         ],
         "wash_amount": 0.2,
-        "bloom": 0.42,
-        "vignette": 0.16
+        "bloom": 0.5,
+        "vignette": 0.1
       },
       "accent": "#FF4FA3",
       "accent_2": "#2EE6D6",
@@ -94,7 +95,8 @@
         "lift": 0.06,
         "bloom": 0.18,
         "vignette": 0.12,
-        "grain": 0.025
+        "grain": 0.025,
+        "gamma": 0.88
       },
       "accent": "#FF9A3C",
       "accent_2": "#7CC35B",

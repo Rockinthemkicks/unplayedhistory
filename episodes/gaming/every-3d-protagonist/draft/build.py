@@ -78,14 +78,16 @@ LINKS = [{"from": "vic", "to": "tommy", "label": "dies in his opening scene"},
          {"from": "mike", "to": "claude", "label": "8-Ball: ally to both"}]
 
 
-def web(n, cues=(), heading="SIX LIVES, ONE WORLD", bg=None, look=None):
+def web(n, cues=(), heading="SIX LIVES, ONE WORLD", bg=None, look=None, lead=None):
     nodes = [{"id": p["id"], "label": p["label"], "sub": p["year"], "look": p["look"], "art": p["art"],
-              "initials": p["initials"]} for p in PEOPLE]
+              "image": p["image"], "initials": p["initials"]} for p in PEOPLE]
     v = dict(card("web", heading, motion="none", reveal=bool(cues)), nodes=nodes, edges=LINKS[:n], banner=bool(cues))
     if cues:
         v.update(cues=list(cues), reveal_start=n - len(cues))
     if bg:
         v.update(bg_of=bg, look=look)
+    if lead:
+        v["lead_in"] = {"image": lead[0], "look": lead[1], "motion": "zoom_in"}
     return v
 
 
@@ -105,18 +107,18 @@ PEOPLE_STORY = sorted(PEOPLE, key=lambda p: p["year"])   # tiles read in story o
 MAX_CLIP_SECONDS = 6
 FOOTAGE = {
     "gta3_intro_betrayal": {"want": "GTA III intro: the bank job, Catalina turning on Claude (official trailer or own capture)",
-                            "game": "gta3", "chapter": "ch08"},
-    "gta3_bridge": {"want": "GTA III intro: the convoy and the Callahan Bridge explosion", "game": "gta3", "chapter": "ch08"},
+                            "game": "gta3", "chapter": "ch07"},
+    "gta3_bridge": {"want": "GTA III intro: the convoy and the Callahan Bridge explosion", "game": "gta3", "chapter": "ch07"},
     "gta3_dam": {"want": "GTA III 'The Exchange': the dam and the helicopter (gameplay, no ending cutscene)",
-                 "game": "gta3", "chapter": "ch08"},
+                 "game": "gta3", "chapter": "ch07"},
     "toni_fort_staunton": {"want": "Liberty City Stories 'Bringing the House Down': driving the van through the tunnels",
-                           "game": "gtalcs", "chapter": "ch06"},
-    "gta3_fort_staunton": {"want": "GTA III free roam: the Fort Staunton construction site", "game": "gta3", "chapter": "ch06"},
-    "vcs_base": {"want": "Vice City Stories: Fort Baxter air base, free roam", "game": "gtavcs", "chapter": "ch03"},
-    "vc_mansion": {"want": "Vice City: the mansion on Starfish Island, free roam", "game": "gtavc", "chapter": "ch04"},
-    "sa_grove_street": {"want": "San Andreas: Grove Street cul-de-sac, free roam", "game": "gtasa", "chapter": "ch05"},
+                           "game": "gtalcs", "chapter": "ch05"},
+    "gta3_fort_staunton": {"want": "GTA III free roam: the Fort Staunton construction site", "game": "gta3", "chapter": "ch05"},
+    "vcs_base": {"want": "Vice City Stories: Fort Baxter air base, free roam", "game": "gtavcs", "chapter": "ch02"},
+    "vc_mansion": {"want": "Vice City: the mansion on Starfish Island, free roam", "game": "gtavc", "chapter": "ch03"},
+    "sa_grove_street": {"want": "San Andreas: Grove Street cul-de-sac, free roam", "game": "gtasa", "chapter": "ch04"},
     "sa_bridge_finale": {"want": "San Andreas 'End of the Line': the fire-truck chase (gameplay portion)", "game": "gtasa",
-                         "chapter": "ch05"},
+                         "chapter": "ch04"},
     "open_vice_city": {"want": "Opening montage: a Vice City establishing shot (official trailer, licensed or permitted)",
                        "game": "gtavc", "chapter": "ch01"},
     "open_san_andreas": {"want": "Opening montage: a San Andreas establishing shot (official trailer, licensed or permitted)",
@@ -644,10 +646,11 @@ CITY_VC = ("Fictional 1980s subtropical coastal city at dusk: pastel art-deco ho
 CITY_LC = "Fictional East Coast American city of the late 1990s: brick tenements, elevated rail, wet streets, sodium streetlights"
 
 CHAPTERS = [
- ("ch01", "Six Lives, One World", "Hook: six protagonists whose stories cross.", 90, [
-  # Opening (render review 2026-12-01): establish the games at once. A fast montage of the three worlds in their
-  # own looks, then the six as a relationship web, then their tiles. The four original illustrations are kept
-  # here, hidden, because paid images are cached by prompt and order; they first appear in their own chapters.
+ ("ch01", "Six Lives, One World", "Hook: six protagonists whose stories cross, in one shared world.", 80, [
+  # Opening, condensed for retention (owner review 2026-12-01: 30-40 s, Vic's story sooner). Every line is kept word
+  # for word from the approved script, so its narration is reused at no cost; the universe explanation, map and
+  # timeline are one graphic. The four original illustrations stay defined here (paid images are cached by prompt
+  # and order); three of them now open the connection beats as cinematic shots before each graphic lands.
   ("Six criminals. One shared world. Seventeen years of story, from 1984 to 2001.", ["C01", "C03"],
    [hide(ill("Atmospheric, non-graphic. Six empty chairs in a row in a dim interrogation-style room, a single hanging lamp, each chair "
         "with a different small object on its seat: a folded army cap, a gold wristwatch, a green bandana, a fedora, a set of car "
@@ -664,48 +667,31 @@ CHAPTERS = [
     frame("LIBERTY CITY", "2001", "img_construction", "liberty_city", "zoom_out")]),
   ("One of them dies in another's opening scene.", [E("C20")],
    [hide(ill("Somber, non-graphic. Night at a fictional 1980s harbour: a briefcase lying open and empty on wet wooden boards, "
-        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")), web(1, ["dies"], bg="img_mansion", look="vice_city")]),
+        "scattered cash blown by the wind, distant flashing police lights. No people, no bodies.", id="img_empty_case")), web(1, ["another's"], bg="img_mansion", look="vice_city", lead=("img_empty_case", "vice_city"))]),
   ("One wins another's garage in a street race, and loses his girlfriend to him.", ["C10"],
    [hide(ill("Dynamic, non-graphic. Two generic early-1990s sports cars side by side at a night street-race start line on a steep "
-        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")), web(2, ["garage"], bg="img_race", look="san_andreas")]),
+        "hilly city street, headlights glaring, a waving flag in silhouette. No logos, no readable plates.", id="img_race")), web(2, ["loses"], bg="img_race", look="san_andreas", lead=("img_race", "san_andreas"))]),
   ("And one gives jobs to a silent newcomer who will end up killing his boss.", ["C17", "C25"],
    [hide(ill("Moody, non-graphic. A red-checked tablecloth in an empty late-1990s Italian restaurant back room, an envelope of cash "
-        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")), web(3, ["jobs"], bg="img_envelope", look="liberty_city")]),
-  ("These are the six protagonists of Grand Theft Auto's 3D era: how they rose, how their stories ended, and what "
-   "happened after.", ["C01"],
-   [tiles("THE SIX", reveal=True),
-    dict(card("title", "EVERY 3D-ERA PROTAGONIST", ["How they rose & what happened after"], motion="zoom_in"),
-         bg_of="img_tower", look="vice_city")]),
-  ("Full spoilers ahead for all six games. Nothing here spoils GTA VI.", [E("C52")],
-   [dict(card("map", "ONE SHARED WORLD", motion="none", reveal=True), markers=[
-       {"label": "VICE CITY", "sub": "1984 · 1986", "lonlat": [-80.2, 25.8], "look": "vice_city"},
-       {"label": "SAN ANDREAS", "sub": "1992", "lonlat": [-118.2, 34.0], "look": "san_andreas"},
-       {"label": "LIBERTY CITY", "sub": "1998 · 2000 · 2001", "lonlat": [-74.0, 40.7], "look": "liberty_city",
-        "side": "left"}])], {"pause_after": 0.8}),
- ]),
- ("ch02", "One Universe", "Continuity and the story-order timeline.", 80, [
-  ("Rockstar calls this world the 3D Universe. It began with Grand Theft Auto III and ended with Vice City Stories.",
-   ["C01", "C02"], [CARD, frame("THE 3D UNIVERSE", "1984 – 2001", "img_mansion", "vice_city", "zoom_out")]),
-  ("It is its own continuity. Before it came the 2D Universe, the original top-down games. After it came the HD "
-   "Universe, from GTA IV to GTA VI. Both reuse the city names, but their stories don't connect to these six.",
-   ["C02", E("C03"), E("C52")],
-   [dict(card("worlds", "THREE SEPARATE WORLDS", reveal=True, cues=["2D", "HD"]), panels=[
-       {"title": "2D UNIVERSE", "sub": "the top-down originals", "look": "handheld", "image": "img_topdown", "at": 2},
-       {"title": "3D UNIVERSE", "sub": "1984 – 2001", "look": "vice_city", "image": "img_tower", "focus": True,
-        "badge": "THIS VIDEO", "at": 1},
-       {"title": "HD UNIVERSE", "sub": "GTA IV, V and VI", "look": "hd_universe", "at": 3}])]),
+        "and a single key pushed across the table, smoke from an ashtray. No people.", id="img_envelope")), web(3, ["newcomer"], bg="img_envelope", look="liberty_city", lead=("img_envelope", "liberty_city"))]),
   ("So we'll go in story order, not release order: 1984 and 1986 in Vice City, 1992 in San Andreas, then 1998, 2000 and "
-   "2001 in Liberty City.", ["C03"],
-   [dict(card("timeline", "STORY ORDER", reveal=True, cues=["1984", "1986", "1992", "1998", "2000", "2001"]),
-         id="v_timeline", events=[
-       {"year": 1984, "label": "VIC", "sub": "Vice City Stories", "look": "vice_city"},
-       {"year": 1986, "label": "TOMMY", "sub": "Vice City", "look": "vice_city"},
-       {"year": 1992, "label": "CJ", "sub": "San Andreas", "look": "san_andreas"},
-       {"year": 1998, "label": "TONI", "sub": "Liberty City Stories", "look": "liberty_city"},
-       {"year": 2000, "label": "MIKE", "sub": "GTA Advance", "look": "handheld"},
-       {"year": 2001, "label": "CLAUDE", "sub": "GTA III", "look": "liberty_city"}])]),
+   "2001 in Liberty City.", ["C03", "C02", E("C52")],
+   [dict(card("atlas", "THE 3D UNIVERSE", reveal=True,
+              cues=["1984", "1986", "1992", "1998", "2000", "2001"]), id="v_timeline",
+         tags=["FULL SPOILERS · NOTHING FROM GTA VI", "2D AND HD GAMES ARE SEPARATE WORLDS"],
+         markers=[{"label": "VICE CITY", "lonlat": [-80.2, 25.8], "look": "vice_city", "at": 1},
+                  {"label": "SAN ANDREAS", "lonlat": [-118.2, 34.0], "look": "san_andreas", "at": 3},
+                  {"label": "LIBERTY CITY", "lonlat": [-74.0, 40.7], "look": "liberty_city", "at": 4, "side": "left"}],
+         events=[
+       {"year": 1984, "label": "VIC", "sub": "Vice City Stories", "look": "vice_city", "city": "VICE CITY"},
+       {"year": 1986, "label": "TOMMY", "sub": "Vice City", "look": "vice_city", "city": "VICE CITY"},
+       {"year": 1992, "label": "CJ", "sub": "San Andreas", "look": "san_andreas", "city": "SAN ANDREAS"},
+       {"year": 1998, "label": "TONI", "sub": "Liberty City Stories", "look": "liberty_city", "city": "LIBERTY CITY"},
+       {"year": 2000, "label": "MIKE", "sub": "GTA Advance", "look": "handheld", "city": "LIBERTY CITY"},
+       {"year": 2001, "label": "CLAUDE", "sub": "GTA III", "look": "liberty_city", "city": "LIBERTY CITY"}])],
+   {"pause_after": 0.6}),
  ]),
- ("ch03", "Victor Vance: The Soldier", "1984. The man who wanted out.", 270, [
+ ("ch02", "Victor Vance: The Soldier", "1984. The man who wanted out.", 270, [
   ("Victor Vance is a corporal in the U.S. Army, stationed at Fort Baxter outside Vice City.", [E("C10")],
    [CARD, ill("Calm, non-graphic. A fictional 1980s army base by a subtropical coast at dawn: chain-link fence, a guard tower, "
               "olive barracks, palm trees beyond, a single folded uniform on a footlocker in the foreground. No people, no insignia.",
@@ -745,7 +731,7 @@ CHAPTERS = [
    "opens the next game. The games never show how he got back in.", [E("C32"), E("C20")],
    [reuse("img_empty_case", "zoom_in"), outcome("KILLED, 1986", "img_empty_case")], {"pause_after": 0.8}),
  ]),
- ("ch04", "Tommy Vercetti: The Inheritor", "1986. The man who took the city.", 230, [
+ ("ch03", "Tommy Vercetti: The Inheritor", "1986. The man who took the city.", 230, [
   ("Vice City is twenty-four carat gold these days. That's how Sonny Forelli sends Tommy Vercetti south in 1986.",
    [E("C63"), E("C19")],
    [CARD, card("stamp", "\u201cTWENTY-FOUR CARAT GOLD.\u201d", ["SONNY FORELLI, 1986"], bg_of="img_release")]),
@@ -781,7 +767,7 @@ CHAPTERS = [
   ("The games never return to him. As far as anyone knows, he's still out there.", ["C33"],
    [outcome("FATE: UNKNOWN", "img_payphone")], {"pause_after": 0.8}),
  ]),
- ("ch05", "Carl Johnson: The One Who Came Home", "1992. The man who went back for his family.", 290, [
+ ("ch04", "Carl Johnson: The One Who Came Home", "1992. The man who went back for his family.", 290, [
   ("In 1992, Carl Johnson gets a call from his brother Sweet: their mother has been killed in a drive-by.", ["C07"],
    [CARD, ill("Warm but somber, non-graphic. A modest early-1990s suburban cul-de-sac in a sunny West Coast city at golden hour, "
               "small houses with chain-link fences, a single bunch of flowers on a front porch step. No people.",
@@ -832,7 +818,7 @@ CHAPTERS = [
   ("After the credits, CJ is back on Grove Street. Rockstar has never shown him again.", ["C13"],
    [reuse("img_culdesac", "zoom_in"), outcome("HOME", "img_culdesac")], {"pause_after": 0.8}),
  ]),
- ("ch06", "Toni Cipriani: The Loyal Soldier", "1998. The man who stayed loyal.", 270, [
+ ("ch05", "Toni Cipriani: The Loyal Soldier", "1998. The man who stayed loyal.", 270, [
   ("Toni Cipriani's own mother puts a hit on him.", ["C47"],
    [CARD, ill("Darkly comic, non-graphic. A small Italian restaurant kitchen in the late 1990s, a pot simmering on the stove, "
               "a rolling pin and a framed family photo turned face-down on the counter. No people.", id="img_ma_kitchen")]),
@@ -884,7 +870,7 @@ CHAPTERS = [
   ("That's the last we see of him. By the end of GTA III, the Leone family's fate is unknown.", ["C17"],
    [outcome("LAST SEEN, 2001", "img_envelope")], {"pause_after": 0.8}),
  ]),
- ("ch07", "Mike: The Forgotten One", "2000. The man who got out.", 200, [
+ ("ch06", "Mike: The Forgotten One", "2000. The man who got out.", 200, [
   ("Mike arrives to meet his partner Vinnie, and watches Vinnie's car explode.", ["C56"],
    [CARD, ill("Somber, non-graphic. A burned-out late-1990s car in an empty city parking lot at dawn, smoke still rising, a "
               "single duffel bag left on the ground nearby. No people, no bodies.", id="img_burned_car")]),
@@ -911,7 +897,7 @@ CHAPTERS = [
         "on one, a roll of white bandage on the other, rain on the small barred window. No people.", id="img_van")]),
   ("Mike himself is never mentioned again.", ["C22"], [outcome("ESCAPED", "img_jet")], {"pause_after": 0.8}),
  ]),
- ("ch08", "Claude: The Silent One", "2001. The man who never spoke.", 280, [
+ ("ch07", "Claude: The Silent One", "2001. The man who never spoke.", 280, [
   ("The first thing that happens to Claude in GTA III: his girlfriend shoots him.", ["C23"],
    [CARD, ill("Tense, non-graphic. A dark alley behind a city bank at night, a dropped canvas money bag on wet pavement, a "
               "getaway car's taillights disappearing around the corner. No people.", id="img_alley"),
@@ -960,7 +946,7 @@ CHAPTERS = [
   ("Asked whether Claude survived, Rockstar was clearer: he certainly isn't dead. What else became of him, they don't know.",
    ["C28"], [outcome("ALIVE. WHEREABOUTS UNKNOWN.", "img_bridge")], {"pause_after": 0.8}),
  ]),
- ("ch09", "What They Share", "The pattern across six lives.", 140, [
+ ("ch08", "What They Share", "The pattern across six lives.", 140, [
   ("Six protagonists, and every one of them is betrayed by someone close.", ["C30"],
    [CARD, dict(web(4), motion="zoom_in")]),
   ("A sergeant framed Vic. Lance turned on Tommy. Big Smoke and Ryder turned on CJ. Toni's own mother put a hit on him. "

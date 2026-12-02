@@ -15,7 +15,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LOOKS_PATH = os.path.join(ROOT, "config", "looks.json")
-GRADE_VERSION = "1"  # bump when grade() changes, to invalidate graded copies
+GRADE_VERSION = "2"  # bump when grade() changes, to invalidate graded copies
 _cache = {}
 
 
@@ -75,6 +75,8 @@ def grade(img, g):
     if g.get("brightness", 1) != 1:
         img = ImageEnhance.Brightness(img).enhance(g["brightness"])
     a = np.asarray(img).astype(np.float32) / 255.0
+    if g.get("gamma"):
+        a = a ** g["gamma"]          # < 1 lifts the midtones: night scenes get brighter without clipping
     t = g.get("temperature", 0)
     if t:
         a[..., 0] *= 1 + t
