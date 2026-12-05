@@ -26,7 +26,7 @@ Full requirements: `docs/PROJECT_BRIEF.md`. Current state and risks: `docs/AUDIT
   narration (#15) is shelved, and modules/voice.py stays for clean-up if that changes. Never pick or
   create a voice that imitates a real, identifiable person.
 - The repo is public by the owner's choice; that makes the no-secrets rule even more important.
-- Publishing always needs the owner's explicit authorization.
+- Publishing always needs the owner's explicit authorization, except as the autonomous agent below allows.
 
 - Channel focus (owner decision, 2026-11-23): the long-form gaming-lore channel is the priority.
   Historical Oddities is on hold (the Kentucky Meat Shower demo, #5, is paused, not cancelled);
@@ -60,3 +60,12 @@ Full requirements: `docs/PROJECT_BRIEF.md`. Current state and risks: `docs/AUDIT
 - `main.py`: the entry point. `modules/`: stages. `modules/qc.py`: ffprobe checks.
 - `episodes/<slug>/`: saved scripts and batch prompts (images stay local, not committed).
 - `pipeline_prompt.md`, `docs/video_pipeline_workflow.md`: the ChatGPT creative workflow.
+
+- Autonomous agent (owner decision, 2026-12-05; see docs/AGENT.md): the owner gave standing authorization for
+  the agent to plan, write, produce and publish episodes on its own, as long as it keeps learning (weekly
+  `Channel insights` -> `channel/playbook.md`, which it reads before planning). This replaces per-episode
+  approval of scripts, paid runs and uploads, ONLY within these limits, which the agent never raises:
+  $30/calendar month (HO_MONTHLY_CAP), $10/episode, $8/run (config/agent.json); every claim sourced and the
+  claim check passing; rights checks passing (no downloaded footage, music or art); no protected names in
+  image prompts; AI disclosure set honestly on upload. Until the YouTube API project passes YouTube's audit,
+  uploads are private and the owner makes them public. Anything outside these limits still needs the owner.

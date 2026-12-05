@@ -1,0 +1,15 @@
+{
+  "notes": "Settings for the autonomous channel agent (owner decision 2026-12-05: the agent runs the channel on its own and keeps learning). Change limits here; the agent never raises them.",
+  "monthly_cap_usd": 30,
+  "episode_cap_usd": 10,
+  "run_cap_usd": 8,
+  "scout": {
+    "lookback_days": 30,
+    "queries": ["GTA lore", "GTA story explained", "GTA Vice City story", "GTA San Andreas story",
+                "GTA protagonists", "Rockstar Games history", "GTA 6 Vice City lore", "Red Dead Redemption lore",
+                "video game lore documentary"],
+    "min_views": 20000,
+    "top": 15
+  },
+  "channel_focus": "Long-form gaming-lore documentaries (Unplayed History). Rockstar worlds first; other franchises only when the scout shows strong demand and the continuity can be kept straight."
+}
