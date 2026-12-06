@@ -44,7 +44,7 @@
     }
   ],
   "ambient_asset_id": "ambient_pad",
-  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/gaming-lore-pilot/episodes/gaming/every-3d-protagonist/SOURCES.md",
+  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/861789be2e425ffadd5f1c6efd313c63cad5f586/episodes/gaming/every-3d-protagonist/SOURCES.md",
   "chapter_looks": {
     "ch02": "vice_city",
     "ch03": "vice_city",
@@ -73,5 +73,13 @@
     "Vermeij",
     "8-Ball",
     "Rosenberg"
-  ]
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": [
+      "EVERY GTA",
+      "PROTAGONIST"
+    ],
+    "tag": "UNPLAYED HISTORY · GTA 3D ERA 1984-2001"
+  }
 }
