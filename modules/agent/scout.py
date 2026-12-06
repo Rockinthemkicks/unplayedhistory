@@ -17,6 +17,14 @@ STOP = set("the a an of and to in on for is are was what how why who every all y
            "grand theft auto story explained lore video game games".split())
 
 
+def _seconds(iso):
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    if not m:
+        return 0
+    d, h, mi, se = (int(x or 0) for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + se
+
+
 def load_config():
     return json.load(open(os.path.join(ROOT, "config", "agent.json")))
 
@@ -48,6 +56,9 @@ def outliers(yt, cfg=None, now=None):
         days = max((now - pub).total_seconds() / 86400, 0.5)
         if views < cfg["min_views"]:
             continue
+        secs = _seconds(v.get("contentDetails", {}).get("duration"))
+        if secs and secs < cfg.get("min_seconds", 240) or "#short" in v["snippet"]["title"].lower():
+            continue                      # the channel makes long-form: Shorts are a different market
         rows.append({"title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
                      "subs": int(st.get("subscriberCount", 0) or 0), "views": views,
                      "outlier": round(views / avg, 1), "views_per_day": int(views / days),
