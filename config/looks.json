@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "notes": "Visual looks per game world (owner review, 2026-12-01). A production maps chapters to looks with 'chapter_looks' ({\"ch03\": \"vice_city\"}); a visual can override with its own 'look'. The grade is applied locally to already-made images at render time (free, cached), so paid images are never regenerated for a look. 'prompt' is appended to NEW image prompts in that chapter only when the production sets \"look_prompts\": true (changing a prompt means a new paid image). 'accent' colours the drawn graphics and chapter cards; the gold typography stays the brand colour. 'score' picks the original background-music bed for that chapter (modules/gaming/score.py).",
+  "looks": {
+    "neutral": {
+      "label": "Neutral",
+      "grade": {},
+      "accent": "#D9B45A",
+      "card_tint": [
+        22,
+        18,
+        34
+      ],
+      "score": "neutral",
+      "prompt": ""
+    },
+    "vice_city": {
+      "label": "Vice City",
+      "grade": {
+        "gamma": 0.74,
+        "saturation": 1.5,
+        "contrast": 1.04,
+        "brightness": 1.1,
+        "temperature": 0.06,
+        "shadows": [
+          40,
+          30,
+          120
+        ],
+        "shadows_amount": 0.18,
+        "highlights": [
+          255,
+          96,
+          176
+        ],
+        "highlights_amount": 0.24,
+        "wash": [
+          [
+            255,
+            72,
+            168
+          ],
+          [
+            0,
+            210,
+            214
+          ]
+        ],
+        "wash_amount": 0.2,
+        "bloom": 0.5,
+        "vignette": 0.1
+      },
+      "accent": "#FF4FA3",
+      "accent_2": "#2EE6D6",
+      "card_tint": [
+        42,
+        10,
+        48
+      ],
+      "score": "neon",
+      "prompt": "Colour: tropical 1980s neon, warm saturated pinks, teals and sunset oranges, glowing signs, humid golden light."
+    },
+    "san_andreas": {
+      "label": "San Andreas",
+      "grade": {
+        "saturation": 1.14,
+        "contrast": 1.02,
+        "brightness": 1.08,
+        "temperature": 0.15,
+        "shadows": [
+          96,
+          56,
+          22
+        ],
+        "shadows_amount": 0.16,
+        "highlights": [
+          255,
+          212,
+          140
+        ],
+        "highlights_amount": 0.24,
+        "wash": [
+          [
+            255,
+            196,
+            110
+          ],
+          [
+            255,
+            150,
+            70
+          ]
+        ],
+        "wash_amount": 0.1,
+        "lift": 0.06,
+        "bloom": 0.18,
+        "vignette": 0.12,
+        "grain": 0.025,
+        "gamma": 0.88
+      },
+      "accent": "#FF9A3C",
+      "accent_2": "#7CC35B",
+      "card_tint": [
+        46,
+        26,
+        10
+      ],
+      "score": "sunset",
+      "prompt": "Colour: warm early-1990s California sunlight, dusty gold and orange, hazy blue sky, sun-bleached neighbourhoods and desert."
+    },
+    "liberty_city": {
+      "label": "Liberty City",
+      "grade": {
+        "saturation": 0.72,
+        "contrast": 1.12,
+        "brightness": 1.04,
+        "temperature": -0.05,
+        "shadows": [
+          20,
+          46,
+          50
+        ],
+        "shadows_amount": 0.28,
+        "highlights": [
+          214,
+          204,
+          170
+        ],
+        "highlights_amount": 0.1,
+        "wash": [
+          [
+            60,
+            80,
+            90
+          ],
+          [
+            90,
+            80,
+            60
+          ]
+        ],
+        "wash_amount": 0.08,
+        "vignette": 0.24,
+        "grain": 0.045,
+        "gamma": 0.82
+      },
+      "accent": "#7FA7C9",
+      "accent_2": "#C9A227",
+      "card_tint": [
+        14,
+        22,
+        28
+      ],
+      "score": "industrial",
+      "prompt": "Colour: gritty, industrial and atmospheric; muted steel blues and greys, sodium-orange streetlights, wet concrete, fog."
+    },
+    "handheld": {
+      "label": "GTA Advance",
+      "grade": {
+        "pixel_width": 320,
+        "colors": 40,
+        "saturation": 1.45,
+        "contrast": 1.12,
+        "brightness": 1.14,
+        "wash": [
+          [
+            150,
+            230,
+            120
+          ],
+          [
+            150,
+            230,
+            120
+          ]
+        ],
+        "wash_amount": 0.06,
+        "scanlines": 0.12,
+        "gamma": 0.72
+      },
+      "accent": "#9BE15D",
+      "accent_2": "#4FC3F7",
+      "card_tint": [
+        16,
+        30,
+        18
+      ],
+      "score": "chip",
+      "prompt": "Style: retro handheld-console pixel art, chunky pixels, limited bright palette, top-down view."
+    },
+    "hd_universe": {
+      "label": "HD Universe",
+      "grade": {
+        "saturation": 0.92,
+        "contrast": 1.05
+      },
+      "accent": "#B8C2CC",
+      "card_tint": [
+        18,
+        20,
+        24
+      ],
+      "score": "neutral",
+      "prompt": ""
+    }
+  }
+}
