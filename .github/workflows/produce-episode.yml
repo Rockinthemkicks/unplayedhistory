@@ -1,0 +1,195 @@
+name: Produce an episode (paid; agent or owner)
+
+# Produces any episode folder under episodes/gaming/ from the gaming-lore-pilot branch, then packages it and
+# uploads it to the channel as PRIVATE. Used by the autonomous agent under the owner's standing authorization
+# (CLAUDE.md, docs/AGENT.md); the owner can also run it by hand.
+# Hard limits, none of which an input can raise:
+#   - per run $8, per episode $10, per calendar month $30 (config/agent.json; HO_MONTHLY_CAP), plus the
+#     pipeline's overall limit; the budget gate fails closed if the spend ledger wasn't restored;
+#   - research, outline and script must be approved in the repo (approvals.json) or `produce` refuses;
+#   - the storyboard's rights check and the package's publication rights check must pass;
+#   - uploads are private; the video is made public in YouTube Studio. Never uploads twice.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name under episodes/gaming/ (e.g. every-3d-protagonist)"
+        required: true
+      narration_speed:
+        description: "Narration speed"
+        required: true
+        type: choice
+        options: ["0.9", "0.8", "1.0"]
+        default: "0.9"
+      upload:
+        description: "Upload to YouTube as private when done"
+        required: true
+        type: choice
+        options: ["private", "none"]
+        default: "private"
+      confirm:
+        description: "Type RUN to allow paid production within the limits"
+        required: true
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paid-runs
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+      SLUG: ${{ github.event.inputs.episode }}
+      SPEED: ${{ github.event.inputs.narration_speed }}
+    steps:
+      - name: Check inputs and keys
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}
+        run: |
+          if [ "$CONFIRM" != "RUN" ]; then echo "::error::Not confirmed (type RUN). Nothing was spent."; exit 1; fi
+          if ! [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]{1,80}$ ]]; then echo "::error::Bad episode name. Nothing was spent."; exit 1; fi
+          for k in OPENAI_API_KEY ELEVENLABS_API_KEY ELEVENLABS_VOICE_ID; do
+            if [ -z "${!k}" ]; then echo "::error::Missing repository secret $k. Nothing was spent."; exit 1; fi
+          done
+          echo "E=episodes/gaming/$SLUG" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: gaming-lore-pilot
+
+      - name: Episode exists
+        run: test -f "$E/production.json" || { echo "::error::$E/production.json not found. Nothing was spent."; exit 1; }
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+
+      # Identical paths and key prefix to the other paid workflows: one shared overall ledger.
+      - name: Restore spend ledgers (overall + test)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.historical_oddities
+            episodes/gaming/vice-city-60s-test/costs.jsonl
+          key: spend-ledger-v2-${{ github.run_id }}
+          restore-keys: |
+            spend-ledger-v2-
+
+      - name: Restore this episode's paid media
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ${{ env.E }}/out/audio
+            ${{ env.E }}/out/images
+          key: epmedia-${{ env.SLUG }}-${{ github.run_id }}
+          # episode 2's media was cached by its own workflow under ep2-media-
+          restore-keys: |
+            epmedia-${{ env.SLUG }}-
+            ${{ env.SLUG == 'every-3d-protagonist' && 'ep2-media-' || 'epmedia-none-' }}
+
+      - name: Budget gate (fails closed; month, episode and run limits)
+        run: |
+          echo "HO_MONTHLY_CAP=$(python3 -c "import json;print(json.load(open('config/agent.json'))['monthly_cap_usd'])")" >> "$GITHUB_ENV"
+          python3 -m modules.agent.budget_gate "$E" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Prepare, check approvals and rights, estimate (free)
+        run: |
+          python3 -c "import json;p='$E/production.json';d=json.load(open(p));d.setdefault('overrides',{})['narration_speed']=float('$SPEED');json.dump(d,open(p,'w'),indent=2,ensure_ascii=False)"
+          if grep -q '"ambient_asset_id"' "$E/production.json"; then python3 episodes/gaming/vice-city-dark-history/draft/prepare_pilot.py "$E"; fi
+          P="python3 main.py --mode gaming-lore --production $E/production.json"
+          $P status
+          $P storyboard
+          RUN_CAP=$(python3 -c "import json;print(json.load(open('config/agent.json'))['run_cap_usd'])")
+          $P estimate --max-run-cost "$RUN_CAP"
+
+      - name: Approve storyboard and budget for this run
+        run: |
+          P="python3 main.py --mode gaming-lore --production $E/production.json"
+          for s in storyboard budget; do
+            $P approve "$s" --note "RUN by ${{ github.actor }} in Actions run ${{ github.run_id }} (standing owner authorization, docs/AGENT.md); speed $SPEED"
+          done
+
+      - name: Produce (paid, within limits)
+        run: |
+          read RUN EP < <(python3 -c "import json;c=json.load(open('config/agent.json'));print(c['run_cap_usd'], c['episode_cap_usd'])")
+          python3 main.py --mode gaming-lore --production $E/production.json produce --max-run-cost "$RUN" --episode-budget "$EP"
+
+      - name: Package and thumbnail (free; publication rights check)
+        if: success()
+        run: |
+          P="python3 main.py --mode gaming-lore --production $E/production.json"
+          $P approve assembly --note "QC passed in run ${{ github.run_id }}"
+          $P package
+          python3 -m modules.agent.thumbnail "$E" > thumb_path.txt || true
+
+      - name: Upload to YouTube as private
+        if: success() && github.event.inputs.upload == 'private'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 main.py --mode gaming-lore --production $E/production.json approve publishing --note "Private upload in run ${{ github.run_id }}"
+          T=$(cat thumb_path.txt 2>/dev/null | tail -n 1)
+          python3 -m modules.agent.upload "$E" ${T:+--thumbnail "$T"} | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Record the upload in the repo
+        if: success() && github.event.inputs.upload == 'private'
+        run: |
+          git config user.name "unplayed-history-agent"
+          git config user.email "agent@users.noreply.github.com"
+          git checkout -- "$E/production.json" 2>/dev/null || true
+          python3 -c "import json;u=json.load(open('$E/publish/upload.json'));p='$E/production.json';d=json.load(open(p));d['youtube_id']=u['youtube_id'];json.dump(d,open(p,'w'),indent=2,ensure_ascii=False)"
+          git add "$E/production.json" && git commit -m "Agent: $SLUG uploaded (private) as $(python3 -c "import json;print(json.load(open('$E/publish/upload.json'))['youtube_id'])")"
+          git pull --rebase -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot
+
+      - name: Save spend ledgers (overall + test)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.historical_oddities
+            episodes/gaming/vice-city-60s-test/costs.jsonl
+          key: spend-ledger-v2-${{ github.run_id }}
+
+      - name: Save this episode's paid media
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ${{ env.E }}/out/audio
+            ${{ env.E }}/out/images
+          key: epmedia-${{ env.SLUG }}-${{ github.run_id }}
+
+      - name: Summary
+        if: always()
+        run: |
+          python3 -m modules.agent.budget_gate "$E" | tee -a "$GITHUB_STEP_SUMMARY" || true
+          if [ -f "$E/out/qc_report.json" ]; then
+            python3 -c "import json;r=json.load(open('$E/out/qc_report.json'));print(f\"Spent this run: \${r['spent_this_run_usd']:.2f}; video {r['duration_seconds']/60:.2f} min; QC {'passed' if r['qc']['passed'] else 'FAILED'}\");print('loudness:', json.dumps(r.get('loudness')))" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload the episode files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.SLUG }}-episode
+          retention-days: 30
+          if-no-files-found: warn
+          path: |
+            ${{ env.E }}/out/documentary.mp4
+            ${{ env.E }}/out/captions.srt
+            ${{ env.E }}/out/thumbnails/
+            ${{ env.E }}/publish/
+            ${{ env.E }}/out/qc_report.json
