@@ -12,7 +12,7 @@ class FakeYT:
         self.calls = []
 
     def uploads(self):
-        return [{"id": "v1", "snippet": {"title": "The Dark History of Vice City Before GTA 6",
+        return [{"id": "KkXJxPORlJI", "snippet": {"title": "The Dark History of Vice City Before GTA 6",
                                          "publishedAt": "2026-11-30T00:00:00Z", "channelId": "me"},
                  "contentDetails": {"duration": "PT9M32S"}, "statistics": {"viewCount": "1200"},
                  "status": {"privacyStatus": "public"}}]
@@ -63,7 +63,7 @@ def test_collect_learn_and_playbook_find_the_drop_off():
     prods = insights.productions()
     res = insights.learn(data, prods)
     row = res["videos"][0]
-    assert row["production"] == "vice-city-dark-history"            # matched by title
+    assert row["production"] == "vice-city-dark-history"            # matched by its recorded YouTube ID
     assert row["drop_offs"] and row["drop_offs"][0]["at"].startswith("3:")   # the cliff at ~41% of 9.5 min
     assert row["top_traffic"] == "YT_SEARCH"
     assert not res["enough_data"] and res["next_experiment"]
