@@ -76,3 +76,73 @@ def test_scout_ranks_outliers_by_channel_average():
     assert rows[0]["channel"] == "Small" and rows[0]["outlier"] == 45.0      # 90k on a 2k-average channel
     assert rows[1]["outlier"] < 1 and len(rows) == 2          # the Short is left out
     assert "tommy" in scout.themes(rows) and "Small" in scout.scout_md(rows)
+
+
+def test_budget_gate_fails_closed_and_rebuilds_episode_ledger(tmp_path, monkeypatch):
+    import json
+    from modules.agent import budget_gate
+    monkeypatch.delenv("HO_ALLOW_EMPTY_LEDGER", raising=False)
+    ep = tmp_path / "my-episode"
+    ep.mkdir()
+    g = tmp_path / "global.jsonl"
+    ok, msg = budget_gate.check(str(ep), str(g))
+    assert not ok and "Nothing was spent" in msg                      # no ledger: refuse
+    now = datetime.now(timezone.utc).isoformat()
+    g.write_text("\n".join(json.dumps(e) for e in [
+        {"call_id": "a", "status": "pending", "time": now, "project": "my-episode", "estimate_usd": 4.0},
+        {"call_id": "a", "status": "done", "time": now, "actual_usd": 4.0},
+        {"call_id": "b", "status": "pending", "time": now, "project": "other", "estimate_usd": 1.0}]) + "\n")
+    ok, msg = budget_gate.check(str(ep), str(g))
+    assert ok and "This episode: $4.00" in msg and "This month: $5.00" in msg
+    assert (ep / "costs.jsonl").exists()                              # rebuilt from the overall ledger
+    monkeypatch.setattr(budget_gate, "limits", lambda: {"month": 5.0, "episode": 10.0, "run": 8.0})
+    ok, msg = budget_gate.check(str(ep), str(g))
+    assert not ok and "monthly limit" in msg
+
+
+def test_upload_is_private_disclosed_and_never_twice(tmp_path):
+    import json
+    from modules.agent import upload
+
+    class R:
+        def __init__(self, code, js=None, headers=None):
+            self.status_code, self._js, self.headers, self.text = code, js or {}, headers or {}, ""
+
+        def json(self):
+            return self._js
+
+    class Session:
+        def __init__(self):
+            self.sent = None
+
+        def post(self, url, params=None, headers=None, data=None, timeout=None):
+            if "thumbnails" in url:
+                return R(403)
+            self.sent = json.loads(data)
+            return R(200, headers={"Location": "https://upload/session"})
+
+        def put(self, url, headers=None, data=None, timeout=None):
+            return R(200, {"id": "VID123"})
+
+    class FakeYT:
+        http = Session()
+
+        def _auth(self):
+            return {"Authorization": "Bearer x"}
+
+    ep = tmp_path / "ep"
+    (ep / "publish").mkdir(parents=True)
+    (ep / "publish" / "description.txt").write_text("About this video ...")
+    (ep / "production.json").write_text(json.dumps({"title": "A title"}))
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"0" * 10)
+    thumb = tmp_path / "t.png"
+    thumb.write_bytes(b"png")
+    yt = FakeYT()
+    res = upload.upload(yt, str(ep), str(video), str(thumb))
+    assert res["youtube_id"] == "VID123" and res["privacy"] == "private" and res["thumbnail"].startswith("not set")
+    st = yt.http.sent["status"]
+    assert st["privacyStatus"] == "private" and st["containsSyntheticMedia"] is True
+    assert json.load(open(ep / "production.json"))["youtube_id"] == "VID123"
+    with pytest.raises(SystemExit):
+        upload.upload(yt, str(ep), str(video))

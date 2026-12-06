@@ -5,11 +5,19 @@
   "run_cap_usd": 8,
   "scout": {
     "lookback_days": 30,
-    "queries": ["GTA lore", "GTA story explained", "GTA Vice City story", "GTA San Andreas story",
-                "GTA protagonists", "Rockstar Games history", "GTA 6 Vice City lore", "Red Dead Redemption lore",
-                "video game lore documentary"],
+    "queries": [
+      "GTA lore",
+      "GTA story explained",
+      "GTA Vice City story",
+      "GTA San Andreas story",
+      "GTA protagonists",
+      "Rockstar Games history",
+      "GTA 6 Vice City lore",
+      "Red Dead Redemption lore",
+      "video game lore documentary"
+    ],
     "min_views": 20000,
     "top": 15
   },
-  "channel_focus": "Long-form gaming-lore documentaries (Unplayed History). Rockstar worlds first; other franchises only when the scout shows strong demand and the continuity can be kept straight."
+  "channel_focus": "Long-form documentaries for Unplayed History on any subject the scout and playbook point to (owner decision 2026-12-05): games first where the channel has traction, anything else within YouTube's rules. Recent-release story content gets a clear spoiler warning."
 }

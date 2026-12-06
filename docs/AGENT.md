@@ -15,8 +15,12 @@ limits it can't raise.
    release calendars and anniversaries.
 3. **Plan.** Picks the next topic from the scout and the playbook, and changes one thing per video (the
    playbook's "next experiment") so results can be attributed.
-4. **Make.** Research with sources, script, fact-check, storyboard, free preview, then paid production.
-5. **Publish.** See "Publishing" below. Then back to 1.
+4. **Make.** Research with sources, script, fact-check, storyboard, free preview. The agent records the
+   research, outline and script approvals itself (standing authorization) only when the checks pass.
+5. **Produce and upload.** The `Produce an episode` workflow (episode folder name, speed, `RUN`): budget gate
+   (fails closed), paid production within the limits, package, thumbnail, publication rights check, then a
+   private upload with the AI disclosure set. It never uploads the same episode twice.
+6. **Publish.** See "Publishing" below. Then back to 1.
 
 ## Hard limits (config/agent.json; only the owner changes them)
 
@@ -26,8 +30,10 @@ limits it can't raise.
   whose claim check fails isn't produced.
 - Rights: no downloaded footage, music or art. Owner-supplied assets only, with rights recorded; the
   storyboard's rights check blocks anything unverified.
-- Images never name protected characters, brands or logos. No GTA VI story spoilers beyond what's
-  officially released. Continuities stay separate.
+- Images never name protected characters, brands or logos. Continuities stay separate.
+- Topics: anything the scout and playbook point to, within YouTube's rules (owner decision, 2026-12-05).
+  Story content from recent releases (e.g. GTA VI) carries a clear spoiler warning up front. Each new
+  subject gets its own config/franchises/<id>.json.
 - AI disclosure: uploads set YouTube's altered/synthetic-content flag honestly.
 - The owner can stop it at any time: disable the scheduled task or the workflows.
 

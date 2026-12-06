@@ -69,3 +69,8 @@ Full requirements: `docs/PROJECT_BRIEF.md`. Current state and risks: `docs/AUDIT
   claim check passing; rights checks passing (no downloaded footage, music or art); no protected names in
   image prompts; AI disclosure set honestly on upload. Until the YouTube API project passes YouTube's audit,
   uploads are private and the owner makes them public. Anything outside these limits still needs the owner.
+- Topics (owner decision, 2026-12-05): the agent may write about anything the scout and playbook point to, not
+  only GTA or Rockstar: any game, franchise or subject, within YouTube's rules. Recent-release story content
+  (e.g. GTA VI) is allowed with a clear spoiler warning in the title or thumbnail and in the first seconds.
+  Each new subject gets its own config/franchises/<id>.json (continuities, protected terms, verified release
+  info). The fact, rights, image-prompt and spending limits apply to every topic.
