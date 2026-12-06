@@ -152,7 +152,7 @@ jobs:
           git checkout -- "$E/production.json" 2>/dev/null || true
           python3 -c "import json;u=json.load(open('$E/publish/upload.json'));p='$E/production.json';d=json.load(open(p));d['youtube_id']=u['youtube_id'];json.dump(d,open(p,'w'),indent=2,ensure_ascii=False)"
           git add "$E/production.json" && git commit -m "Agent: $SLUG uploaded (private) as $(python3 -c "import json;print(json.load(open('$E/publish/upload.json'))['youtube_id'])")"
-          git pull --rebase -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot
+          git pull --rebase --autostash -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot
 
       - name: Save spend ledgers (overall + test)
         if: always()
