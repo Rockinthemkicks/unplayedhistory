@@ -1,0 +1,58 @@
+{
+ "videos": [
+  {
+   "id": "KkXJxPORlJI",
+   "title": "The Dark History of Vice City Before GTA 6",
+   "published": "2026-11-29",
+   "age_days": 7,
+   "minutes": 9.53,
+   "production": "vice-city-dark-history",
+   "views": 206,
+   "avg_view_pct": 25.53,
+   "avg_view_min": 2.43,
+   "retention_30s": 56.5,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": 1,
+   "likes": 1,
+   "top_traffic": "SUBSCRIBER",
+   "features": {
+    "words": 1472,
+    "opening_words": 135,
+    "chapters": 11,
+    "graphics_share": 0.19,
+    "new_pictures": 37,
+    "looks": [
+     "neutral"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": [
+    {
+     "at": "0:45",
+     "fall_pct": 8.7,
+     "chapter": "ch01",
+     "line": "Behind the neon and the oceanfront mansions, a corrupt sergeant, rival drug lords and an undercover agent working both sides had been shaping the city since at least 1984."
+    },
+    {
+     "at": "1:08",
+     "fall_pct": 6.5,
+     "chapter": "ch02",
+     "line": "Grand Theft Auto VI's modern Vice City, in the fictional state of Leonida, belongs to a separate continuity."
+    },
+    {
+     "at": "1:14",
+     "fall_pct": 4.4,
+     "chapter": "ch02",
+     "line": "This is the story of the older city. It isn't GTA VI's backstory, and it won't spoil GTA VI."
+    }
+   ]
+  }
+ ],
+ "lessons": [],
+ "enough_data": false,
+ "next_experiment": {
+  "key": "opening_seconds",
+  "description": "Opening length: try a 20-25 s cold open (straight into the first story) vs the 35-40 s hook"
+ }
+}
