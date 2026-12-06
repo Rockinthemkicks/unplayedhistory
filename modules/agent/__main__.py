@@ -11,7 +11,9 @@ def weekly():
         yt.my_channel()
     except NotConnected as e:
         print(f"[agent] {e}")
-        return 2
+        insights.write({"videos": [], "lessons": [], "enough_data": False, "next_experiment": None},
+                       f"Not run: {e}")
+        return 0
     data = insights.collect(yt)
     result = insights.learn(data, insights.productions())
     try:
