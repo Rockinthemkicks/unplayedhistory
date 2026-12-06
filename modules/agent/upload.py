@@ -41,6 +41,11 @@ def upload(yt, ep_dir, video_path, thumbnail=None):
     if not os.path.exists(desc_path):
         raise SystemExit("No publishing package (publish/description.txt): run 'package' first.")
     body = metadata(prod, open(desc_path).read())
+    import difflib
+    for v in yt.uploads() if hasattr(yt, "uploads") else []:       # also catches videos uploaded by hand
+        if difflib.SequenceMatcher(None, v["snippet"]["title"].lower(), body["snippet"]["title"].lower()).ratio() >= 0.9:
+            raise SystemExit(f"The channel already has \"{v['snippet']['title']}\" ({v['id']}); not uploading twice. "
+                             f"Record it as youtube_id in production.json if it's this episode.")
     size = os.path.getsize(video_path)
     h = yt._auth()
     r = yt.http.post(UPLOAD, params={"uploadType": "resumable", "part": "snippet,status"},

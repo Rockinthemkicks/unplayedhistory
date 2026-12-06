@@ -146,3 +146,7 @@ def test_upload_is_private_disclosed_and_never_twice(tmp_path):
     assert json.load(open(ep / "production.json"))["youtube_id"] == "VID123"
     with pytest.raises(SystemExit):
         upload.upload(yt, str(ep), str(video))
+    (ep / "production.json").write_text(json.dumps({"title": "A Title"}))
+    yt.uploads = lambda: [{"id": "OLD", "snippet": {"title": "A title"}}]   # uploaded by hand earlier
+    with pytest.raises(SystemExit, match="already has"):
+        upload.upload(yt, str(ep), str(video))
