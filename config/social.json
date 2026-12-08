@@ -14,5 +14,23 @@
     "gamelore",
     "gaminghistory",
     "unplayedhistory"
-  ]
+  ],
+  "expect": {
+    "youtube": [
+      "unplayedhistory",
+      "unppayedhistory",
+      "unplayed history"
+    ],
+    "facebook": [
+      "unplayed history",
+      "unplayedhistory"
+    ],
+    "instagram": [
+      "unplayedhistory"
+    ],
+    "tiktok": [
+      "unplayedhistory",
+      "unplayed history"
+    ]
+  }
 }
