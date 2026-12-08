@@ -1,0 +1,68 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C36 (the reported portal Easter egg): three outlets on one day, all from one player's find; no Rockstar confirmation. Narrated as reported, not confirmed. A human check in the game would upgrade it."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "corroborated",
+    "C02": "corroborated",
+    "C03": "corroborated",
+    "C04": "matched",
+    "C05": "corroborated",
+    "C06": "corroborated",
+    "C07": "corroborated",
+    "C08": "corroborated",
+    "C09": "matched",
+    "C10": "matched",
+    "C11": "corroborated",
+    "C12": "corroborated",
+    "C13": "corroborated",
+    "C14": "corroborated",
+    "C15": "corroborated",
+    "C20": "matched",
+    "C21": "corroborated",
+    "C22": "corroborated",
+    "C23": "matched",
+    "C24": "corroborated",
+    "C25": "matched",
+    "C26": "matched",
+    "C27": "matched",
+    "C28": "corroborated",
+    "C29": "matched",
+    "C30": "matched",
+    "C31": "corroborated",
+    "C32": "matched",
+    "C33": "corroborated",
+    "C34": "matched",
+    "C35": "matched",
+    "C36": "matched",
+    "C120": "matched",
+    "C118": "matched",
+    "C119": "matched"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 18,
+    "matched": 17,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 55,
+    "claims": 35,
+    "confirmed_canon": 7,
+    "interpretation": 1,
+    "fan_theory": 1,
+    "speculation": 0,
+    "real_world_fact": 26
+  }
+}
