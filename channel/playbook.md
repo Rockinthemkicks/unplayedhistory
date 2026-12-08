@@ -1,12 +1,13 @@
 # Channel playbook (written by the agent)
 
-Updated 2026-12-06. The agent reads this before planning each episode.
+Updated 2026-12-08. The agent reads this before planning each episode.
 
 ## Scorecard
 
 | Video | Age (days) | Views | Avg % viewed | Still watching at 0:30 | CTR | Subs | Top traffic |
 |---|---|---|---|---|---|---|---|
-| The Dark History of Vice City Before GTA 6 | 7 | 206 | 25.53% | 56.5% | – | 1 | SUBSCRIBER |
+| Every 3D-Era GTA Protagonist: How They Rose & What Happened  | 1 | 0 | – | – | – | – | - |
+| The Dark History of Vice City Before GTA 6 | 9 | 205 | 25.53% | 56.5% | – | 1 | SUBSCRIBER |
 
 ## Where viewers leave
 
@@ -31,20 +32,20 @@ Recent niche videos beating their channel's usual views (outlier = views ÷ the 
 
 | Outlier | Views/day | Title | Channel (subs) |
 |---|---|---|---|
-| 256.6× | 402,731 | [How-to Date Mandy in GTA VI... #gta6 #gtavi  #gta](https://youtu.be/br5tA4P8Ia8) | Caramel Hydra (10,800) |
-| 248.2× | 657,542 | [GTA 6: Lucia's friend Andy - Rockstar knew players would try this with](https://youtu.be/oHq_br7c_p0) | Rohit997 (13,300) |
-| 141.4× | 131,588 | [GTA 6 Is TRASH… And Nobody Wants to Admit Why..](https://youtu.be/0toWcrxCV1U) | Auspiddit  (16,000) |
-| 134.5× | 2,943,760 | [This is Why GTA 6 Sold 50 Million Copies in Just 7 Days](https://youtu.be/LFN-GGt4CNw) | TIMMATE (32,800) |
-| 85.1× | 95,837 | [Why the Stakes for GTA VI Are So High](https://youtu.be/6K9fFLZ3e6Q) | Bloomberg Originals (5,240,000) |
-| 81.5× | 752,490 | [Growing Up With GTA (2002–2026) PURE NOSTALGIA 🥺 #gta #shorts](https://youtu.be/P9mTP9LYWgg) | Mr.GeniuZ (27,900) |
-| 80.0× | 236,949 | [Which🤔 GTA Has The Best😍 Song?🎵🔥 #trending#trendingshorts#gta#gta6#roc](https://youtu.be/KWTJVRQk0jA) | MY_Edits (6,170) |
-| 70.9× | 486,221 | [GTA 6 Review](https://youtu.be/agBEh5aZ_Go) | IGN (20,100,000) |
-| 70.5× | 327,505 | [ALL GTA 6 Ending Explained + Post Credit Scene](https://youtu.be/indyZGrLKNM) | Arcade Aditya (7,930) |
-| 66.7× | 94,028 | [WHERE IS EVERY GTA PROTAGONIST NOW? #shorts](https://youtu.be/hIXs8Y175Q8) | Chravix Gaming (6,180) |
-| 61.4× | 80,372 | [GTA 6 ki SAARI Endings 😱 6 nahi, 9 hain! (SPOILER) #gta6](https://youtu.be/zqvajw6Zhxw) | GAMING VERSE (679) |
-| 57.7× | 231,767 | [GTA 6: Full MAP GUIDE (Watch Before You Play)](https://youtu.be/XoCFl2wxuTs) | RoddyGames (21,100) |
-| 53.9× | 117,529 | [Every Real City GTA Secretly Copied 🗺️](https://youtu.be/jlzLCnEl_tg) | Odd Terrain (967) |
-| 50.7× | 279,410 | [Journey of Gta vice city to Gta 6](https://youtu.be/_oiXRL3I074) | Toxic Gaming (16,500) |
-| 43.9× | 228,694 | [De Vice City a GTA VI: Muita coisa aconteceu nestes 24 anos 💔​🥹​ #gta ](https://youtu.be/Muv_Os0Jmag) | Faug (10,500) |
+| 85.2× | 88,512 | [Why the Stakes for GTA VI Are So High](https://youtu.be/6K9fFLZ3e6Q) | Bloomberg Originals (5,240,000) |
+| 71.0× | 439,697 | [GTA 6 Review](https://youtu.be/agBEh5aZ_Go) | IGN (20,100,000) |
+| 44.3× | 458,459 | [GTA 6 - Best Ending (True Ending)](https://youtu.be/RtghspIPQeU) | Shirrako (2,640,000) |
+| 39.6× | 390,126 | [Do GTA 6 NPCs Actually Have Lives?](https://youtu.be/AIvSTjArIZo) | Sonny Evans (561,000) |
+| 38.6× | 156,620 | [GTA 6 - Niko Bellic Return (All Cutscenes) - Grand Theft Auto VI](https://youtu.be/JzkfgPxCSrU) | CONE 11 (521,000) |
+| 37.5× | 720,841 | [GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K PS5 PRO] - No Commenta](https://youtu.be/YDNs_sPEcJc) | MKIceAndFire (4,870,000) |
+| 29.0× | 128,164 | [GTA 6 vs Vice City: What's Left of Tommy's City?](https://youtu.be/OsZHHIfqDI0) | Max Settings (2,880) |
+| 25.9× | 87,631 | [Jumping from the Highest Point in 27 Rockstar Games](https://youtu.be/Z3rNK28QxgU) | GamePresents (6,130) |
+| 24.3× | 137,755 | [What’s the Point of Making Money in GTA 6?](https://youtu.be/XLnp1SYJcXk) | Hyxx Gaming (33,200) |
+| 18.3× | 64,332 | [Inside the Engine Behind GTA VI](https://youtu.be/GsbiNCwHmqk) | Speclizer (63,100) |
+| 17.0× | 239,404 | [GTA 6’s Ending Isn’t an Ending  (The Hard Drive Theory) [SPOILER]](https://youtu.be/Y69EcYCD7ps) | SECTION VI  (7,760) |
+| 16.1× | 101,386 | [Evolution of WASTED in GTA (1997–2026)](https://youtu.be/1pbMy7mWLlE) | Clickverse (1,980) |
+| 15.0× | 230,010 | [GTA 6 Good Ending (Jason & Lucia Survive) - Grand Theft Auto VI](https://youtu.be/DYDz_cIgoAw) | MELOO (394,000) |
+| 14.9× | 569,558 | [GTA 6 Walkthrough Gameplay Part 1 - INTRO (GRAND THEFT AUTO 6)](https://youtu.be/rQLEb0W7REo) | theRadBrad (14,100,000) |
+| 13.8× | 102,933 | [Why Is the World Crazy for GTA 6 ? 13 Year Wait, $1.5 Billion Preorder](https://youtu.be/XA3qYOliZN0) | NewsBook (2,440,000) |
 
-Recurring words in the outliers: gta6, city, gtavi, nostalgia, shorts, vice.
+Recurring words in the outliers: ending, walkthrough, part, gameplay, point.

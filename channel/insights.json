@@ -1,13 +1,45 @@
 {
  "videos": [
   {
+   "id": "xNiV7vzo2Cw",
+   "title": "Every 3D-Era GTA Protagonist: How They Rose & What Happened After",
+   "published": "2026-12-07",
+   "age_days": 1,
+   "minutes": 12.2,
+   "production": "every-3d-protagonist",
+   "views": 0,
+   "avg_view_pct": null,
+   "avg_view_min": 0.0,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": null,
+   "likes": null,
+   "top_traffic": "-",
+   "features": {
+    "words": 1818,
+    "opening_words": 77,
+    "chapters": 8,
+    "graphics_share": 0.27,
+    "new_pictures": 34,
+    "looks": [
+     "handheld",
+     "liberty_city",
+     "san_andreas",
+     "vice_city"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  },
+  {
    "id": "KkXJxPORlJI",
    "title": "The Dark History of Vice City Before GTA 6",
    "published": "2026-11-29",
-   "age_days": 7,
+   "age_days": 9,
    "minutes": 9.53,
    "production": "vice-city-dark-history",
-   "views": 206,
+   "views": 205,
    "avg_view_pct": 25.53,
    "avg_view_min": 2.43,
    "retention_30s": 56.5,
