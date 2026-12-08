@@ -172,6 +172,19 @@ jobs:
             ${{ env.E }}/out/images
           key: epmedia-${{ env.SLUG }}-${{ github.run_id }}
 
+      - name: I'm finished report (team log)
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 -m handbook.episode_report "$E" "${{ job.status }}" 03 || true
+          git config user.name "unplayedhistory-agent"
+          git config user.email "agent@users.noreply.github.com"
+          git add handbook/
+          git diff --cached --quiet || git commit -m "handbook: report for $SLUG run ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot && break; sleep 5; done || true
+
       - name: Summary
         if: always()
         run: |
