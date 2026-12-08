@@ -8,3 +8,4 @@
 | 04 | [Weekly manager review](workflows/04_Weekly_manager_review.md) | Sundays. | active |
 | 05 | [Post a clip to socials](05_Post_a_clip_to_socials.md) | By hand (owner) | active |
 | 06 | [Check connections](06_Check_connections.md) | Mondays + by hand | active |
+| 07 | [Weekly social insights](07_Weekly_social_insights.md) | Sundays | active |
