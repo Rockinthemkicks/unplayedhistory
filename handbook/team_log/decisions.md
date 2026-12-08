@@ -7,3 +7,4 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: Set up the Agent Handbook, workflow docs, team log and I'm finished reports for this project.
 - APPROVED: Footage rule changed: licensed or fair-use gameplay/trailer clips are allowed with a rights note per clip, and the owner approves each episode that uses them. Reason: the owner wants to rely less on AI images. Affects: Unplayed History only (Beyond the Lamppost keeps its no-footage rule).
 - APPROVED: One AI-agnostic knowledge base: each repo's `handbook/` for the project, the private `agent-hq` repo for portfolio-wide rules, goals and the approval queue.
+- APPROVED (2026-12-07): Build Instagram/Facebook/TikTok posting by reusing the reels agent's publisher. Every public post needs the owner (she runs it with action = post).
