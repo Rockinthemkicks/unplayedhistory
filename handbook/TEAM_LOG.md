@@ -13,6 +13,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-08 16:25 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] Finished — 2026-12-08 11:33 · Workflow 02
 • Did: Weekly run: learned from playbook (2 videos, outside benchmarks), scouted, made and produced episode 3 'Every Vice City' with a 20-25 s cold open; private upload B9y7yhg7Fhk, $4.13, QC passed
 • Next: Owner makes B9y7yhg7Fhk public; next playbook compares 0:30 retention vs episode 1
