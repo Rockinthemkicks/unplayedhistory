@@ -12,3 +12,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Reports (newest first)
 
+```
+[Publisher] Finished — 2026-12-08 10:38 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ➖ keys missing
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
