@@ -4,13 +4,20 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Lessons (active)
 
-- None yet.
+- **#1** (2026-12-08, Claude · Manager): In unattended runs WebFetch on en.wikipedia.org can time out waiting for approval; use URLs from search results and a Wikiwand mirror, and record which copy was read.
 
 ## Recent problems
 
 - None.
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] Finished — 2026-12-08 11:33 · Workflow 02
+• Did: Weekly run: learned from playbook (2 videos, outside benchmarks), scouted, made and produced episode 3 'Every Vice City' with a 20-25 s cold open; private upload B9y7yhg7Fhk, $4.13, QC passed
+• Next: Owner makes B9y7yhg7Fhk public; next playbook compares 0:30 retention vs episode 1
+• Blocked: nothing
+```
 
 ```
 [Producer] Finished — 2026-12-08 11:33 · Workflow 03

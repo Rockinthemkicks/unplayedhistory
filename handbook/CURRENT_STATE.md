@@ -1,9 +1,11 @@
 # Current state — Unplayed History
 
-Updated 2026-12-07. Agents update this after significant work.
+Updated 2026-12-08. Agents update this after significant work.
 
 - Brand: Unplayed History (renamed from Historical Oddities, which is on hold). Repo working branch: gaming-lore-pilot.
 - Episode 1, "The Dark History of Vice City": publishing approved by the owner (2026-11-29) at 0.9 narration speed.
 - Episode 2, "Every 3D-era GTA protagonist": uploaded as private (commit on gaming-lore-pilot, YouTube ID xNiV7vzo2Cw). Owner makes it public in Studio.
 - The agent has full autonomy to run the channel while it keeps learning (2026-12-05), with YouTube analytics access.
 - Agent Handbook and team log added 2026-12-07.
+- Episode 3, "Every Vice City" (episodes/gaming/every-vice-city): planned, written and produced by the agent on 2026-12-08; uploaded as private (YouTube ID B9y7yhg7Fhk, 7.8 min, QC passed, $4.13). Owner makes it public in Studio. Experiment: 20-25 s cold open.
+- Spend this month (Dec 2026): $9.56 of $30 after episode 3.

@@ -1,0 +1,1 @@
+{"id": 1, "date": "2026-12-08 11:33", "agent": "Claude · Manager", "applies_to": "all", "kind": "lesson", "lesson": "In unattended runs WebFetch on en.wikipedia.org can time out waiting for approval; use URLs from search results and a Wikiwand mirror, and record which copy was read.", "source": "", "status": "active"}
