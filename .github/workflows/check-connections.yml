@@ -1,0 +1,47 @@
+name: Check connections
+
+# Read-only: signs in to YouTube, Facebook, Instagram and TikTok with this repo's saved keys and shows which
+# account each one reaches (✅ right brand, ❌ wrong account or rejected, ➖ not connected yet). Never posts.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "23 15 * * 1"     # Mondays 8:23 AM Mountain (catches expired keys)
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gaming-lore-pilot
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Check each platform
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m handbook.kit run --agent "Publisher" --workflow 06 -- python -m social.check
+      - name: Save team log
+        if: always()
+        run: |
+          git config user.name "connection-check"
+          git config user.email "agent@users.noreply.github.com"
+          git add handbook/ 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "handbook: connection check"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot && break; sleep 5; done || true
