@@ -71,7 +71,7 @@ def check_instagram(v):
     uid, tok = _env("IG_USER_ID"), _env("FB_PAGE_TOKEN")
     if not (uid and tok):
         return None, "keys missing"
-    r = requests.get(f"{GRAPH.format(v=v)}/{uid}", params={"fields": "username,account_type", "access_token": tok},
+    r = requests.get(f"{GRAPH.format(v=v)}/{uid}", params={"fields": "username", "access_token": tok},
                      timeout=30)
     if not r.ok:
         return None, f"Instagram rejected the keys: {r.json().get('error', {}).get('message', r.status_code)}"
