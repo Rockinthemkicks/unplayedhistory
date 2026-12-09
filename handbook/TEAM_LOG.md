@@ -7,14 +7,28 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#1** (2026-12-08, Claude · Manager): In unattended runs WebFetch on en.wikipedia.org can time out waiting for approval; use URLs from search results and a Wikiwand mirror, and record which copy was read.
 - **#2** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ➖ instagram: keys missing ➖ tiktok: keys missing. Check this before repeating the step.
 - **#3** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) ➖ tiktok: keys missing. Check this before repeating the step.
+- **#4** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ✅ instagram: @unplayedhistory ➖ tiktok: keys missing. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-09 12:07 **Publisher** (workflow 06): youtube: ❌ signed in, but that Google account has no YouTube channel; Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed Histo
 - 2026-12-09 10:44 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 12:07 · Workflow 06
+• Key findings:
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ➖ keys missing
+• Blocked:
+   – youtube: ❌ signed in, but that Google account has no YouTube channel
+   – Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed History" | ✅ instagram: @unplayedhistory | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48382086091
+```
 
 ```
 [Publisher] NEEDS ATTENTION — 2026-12-09 10:44 · Workflow 06
