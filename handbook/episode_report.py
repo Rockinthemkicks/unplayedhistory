@@ -29,6 +29,17 @@ def main(argv=None):
                             f"QC {'passed' if (r.get('qc') or {}).get('passed') else 'FAILED'}")
         except Exception as e:
             findings.append(f"QC report unreadable ({e.__class__.__name__})")
+    # Footage / rights notes line (approved 2026-12-09): licensed or fair-use clips need a note each.
+    notes = sorted(list(ep.glob("rights*.json")) + list(ep.glob("assets/provenance.json")))
+    count = 0
+    for n in notes:
+        try:
+            data = json.loads(n.read_text())
+            count += len(data) if isinstance(data, (list, dict)) else 0
+        except Exception:
+            pass
+    findings.append(f"Footage / rights notes: {count} clip note(s)" if count else
+                    "Footage / rights notes: no licensed or fair-use clips used (original visuals only)")
     up = ep / "publish" / "upload.json"
     if up.exists():
         try:

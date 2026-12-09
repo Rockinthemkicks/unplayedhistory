@@ -21,3 +21,4 @@ QC passed, spend under limits, report has the cost and link. A failure is logged
 
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
+- 2026-12-09: Before uploading, the uploader checks the YouTube key reaches the channel in config/social.json `expect` and refuses otherwise. The Producer report has a 'Footage / rights notes' line. (Owner-approved.)

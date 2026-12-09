@@ -124,6 +124,11 @@ def test_upload_is_private_disclosed_and_never_twice(tmp_path):
         def put(self, url, headers=None, data=None, timeout=None):
             return R(200, {"id": "VID123"})
 
+        channel = {"title": "Unplayed History", "customUrl": "@unplayedhistorymedia"}
+
+        def get(self, url, params=None, headers=None, timeout=None):
+            return R(200, {"items": [{"snippet": self.channel}]})
+
     class FakeYT:
         http = Session()
 
@@ -149,4 +154,8 @@ def test_upload_is_private_disclosed_and_never_twice(tmp_path):
     (ep / "production.json").write_text(json.dumps({"title": "A Title"}))
     yt.uploads = lambda: [{"id": "OLD", "snippet": {"title": "A title"}}]   # uploaded by hand earlier
     with pytest.raises(SystemExit, match="already has"):
+        upload.upload(yt, str(ep), str(video))
+    yt.uploads = lambda: []
+    yt.http.channel = {"title": "The Attention Index", "customUrl": "@theattentionindex"}   # wrong channel
+    with pytest.raises(SystemExit, match="Not uploading"):
         upload.upload(yt, str(ep), str(video))

@@ -32,6 +32,25 @@ def metadata(prod, description, tags=None):
                        "containsSyntheticMedia": True, "embeddable": True}}
 
 
+def check_channel(yt):
+    """Refuse to upload if the signed-in channel isn't the one in config/social.json "expect" (approved 2026-12-09)."""
+    cfg_path = os.path.join(os.path.dirname(__file__), "..", "..", "config", "social.json")
+    try:
+        want = [w.strip().lstrip("@").lower() for w in json.load(open(cfg_path)).get("expect", {}).get("youtube", [])]
+    except (OSError, ValueError):
+        want = []
+    if not want:
+        return
+    r = yt.http.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                    headers=yt._auth(), timeout=30)
+    items = r.json().get("items", []) if r.status_code == 200 else []
+    sn = items[0]["snippet"] if items else {}
+    have = [str(sn.get(k, "")).strip().lstrip("@").lower() for k in ("customUrl", "title")]
+    if not any(h and h in want for h in have):
+        raise SystemExit(f"The YouTube key reaches \"{sn.get('title', 'no channel')}\" ({sn.get('customUrl', '?')}), "
+                         f"not @{want[0]}. Not uploading. Re-create YT_REFRESH_TOKEN for the right channel.")
+
+
 def upload(yt, ep_dir, video_path, thumbnail=None):
     prod_path = os.path.join(ep_dir, "production.json")
     prod = json.load(open(prod_path))
@@ -41,6 +60,7 @@ def upload(yt, ep_dir, video_path, thumbnail=None):
     if not os.path.exists(desc_path):
         raise SystemExit("No publishing package (publish/description.txt): run 'package' first.")
     body = metadata(prod, open(desc_path).read())
+    check_channel(yt)
     import difflib
     for v in yt.uploads() if hasattr(yt, "uploads") else []:       # also catches videos uploaded by hand
         if difflib.SequenceMatcher(None, v["snippet"]["title"].lower(), body["snippet"]["title"].lower()).ratio() >= 0.9:

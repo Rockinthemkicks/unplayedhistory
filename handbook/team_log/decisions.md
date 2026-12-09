@@ -11,7 +11,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED (2026-12-08): Instagram/Facebook stats are read weekly by the agent with the brand Page's own keys; Muse is not connected to the owner's personal Meta account.
 
 ### 2026-12-09 15:40 — proposed by the Manager (waiting for the owner)
-- PROPOSED: Code: make the manager review's Claude call retry once and parse JSON defensively, so a malformed reply doesn't leave a counts-only review. Also avoid running the review twice per day.
-- PROPOSED: Code: when a failed run is auto-logged as a mistake, record only the ❌/blocked lines instead of the full output, so lessons aren't polluted with ✅ and ➖ lines.
-- PROPOSED: Workflow 03: add a pre-upload check that the signed-in YouTube channel matches `expect` in config/social.json, and add a 'Footage / rights notes' line to the Producer report.
-- PROPOSED: Docs: fix the links for workflows 05-07 in 00_INDEX.md (they lack the `workflows/` prefix).
+- APPROVED (2026-12-09, owner): Code: make the manager review's Claude call retry once and parse JSON defensively, so a malformed reply doesn't leave a counts-only review. Also avoid running the review twice per day.
+- APPROVED (2026-12-09, owner): Code: when a failed run is auto-logged as a mistake, record only the ❌/blocked lines instead of the full output, so lessons aren't polluted with ✅ and ➖ lines.
+- APPROVED (2026-12-09, owner): Workflow 03: add a pre-upload check that the signed-in YouTube channel matches `expect` in config/social.json, and add a 'Footage / rights notes' line to the Producer report.
+- APPROVED (2026-12-09, owner): Docs: fix the links for workflows 05-07 in 00_INDEX.md (they lack the `workflows/` prefix).
+
+### 2026-12-09 — owner approved all 4 proposals above; Claude implemented them (see workflow docs' Improvement notes).
