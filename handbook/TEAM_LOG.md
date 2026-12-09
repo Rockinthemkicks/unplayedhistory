@@ -5,12 +5,25 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Lessons (active)
 
 - **#1** (2026-12-08, Claude · Manager): In unattended runs WebFetch on en.wikipedia.org can time out waiting for approval; use URLs from search results and a Wikiwand mirror, and record which copy was read.
+- **#2** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ➖ instagram: keys missing ➖ tiktok: keys missing. Check this before repeating the step.
 
 ## Recent problems
 
-- None.
+- 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:32 · Workflow 06
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked:
+   – facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+   – Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding: tiktok: ➖ keys missing | ✅ youtube: unplayedhistory (@unplayedhistorychannel) | ❌ facebook: Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. | ➖ instagram: keys missing | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48362725784
+```
 
 ```
 [Publisher] Finished — 2026-12-08 16:25 · Workflow 06
