@@ -19,3 +19,4 @@ A report every Sunday; the manager review cites it when proposing lessons.
 
 ## Improvement notes
 - 2026-12-08: Created (owner chose agent-read insights over giving Muse access to her Meta account).
+- 2026-12-09: Needs the System User token permissions `read_insights`, `instagram_manage_insights` and `pages_read_engagement`, and IG_USER_ID must belong to the Instagram linked to this Page (else error #10). Runs Sundays 5:11 PM MT; if no report appears, run it by hand from Actions.
