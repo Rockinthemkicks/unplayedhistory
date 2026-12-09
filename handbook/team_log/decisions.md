@@ -9,3 +9,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: One AI-agnostic knowledge base: each repo's `handbook/` for the project, the private `agent-hq` repo for portfolio-wide rules, goals and the approval queue.
 - APPROVED (2026-12-07): Build Instagram/Facebook/TikTok posting by reusing the reels agent's publisher. Every public post needs the owner (she runs it with action = post).
 - APPROVED (2026-12-08): Instagram/Facebook stats are read weekly by the agent with the brand Page's own keys; Muse is not connected to the owner's personal Meta account.
+
+### 2026-12-09 15:40 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Code: make the manager review's Claude call retry once and parse JSON defensively, so a malformed reply doesn't leave a counts-only review. Also avoid running the review twice per day.
+- PROPOSED: Code: when a failed run is auto-logged as a mistake, record only the ❌/blocked lines instead of the full output, so lessons aren't polluted with ✅ and ➖ lines.
+- PROPOSED: Workflow 03: add a pre-upload check that the signed-in YouTube channel matches `expect` in config/social.json, and add a 'Footage / rights notes' line to the Producer report.
+- PROPOSED: Docs: fix the links for workflows 05-07 in 00_INDEX.md (they lack the `workflows/` prefix).
