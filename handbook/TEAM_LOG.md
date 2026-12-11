@@ -9,15 +9,29 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#6** (2026-12-09, Manager → Publisher): If a connection check fails with the same error twice, don't re-run it unchanged. For Instagram '(#100) nonexisting field (account_type)', check which fields the check requests against what that login type supports, and request only basic fields like id and username.
 - **#7** (2026-12-09, Manager → Publisher): A Facebook 'session has been invalidated' error means the Page token died, usually after a password change or security reset. Generate a new Page token, save it as a secret and re-run Workflow 06.
 - **#8** (2026-12-09, Manager): A ✅ only proves the keys reach some channel. Compare the name and handle with `expect` in config/social.json. YouTube's handle changed this week (@unplayedhistorychannel to @unplayedhistorymedia), so confirm uploads land on the brand channel.
+- **#9** (2026-12-11, Publisher → Publisher): Workflow 06 failed with: tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-11 10:55 **Publisher** (workflow 06): tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory; Run failed (exit 1).
 - 2026-12-09 12:07 **Publisher** (workflow 06): youtube: ❌ signed in, but that Google account has no YouTube channel; Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed Histo
 - 2026-12-09 10:44 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-11 10:55 · Workflow 06
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+• Blocked:
+   – tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory
+   – Run failed (exit 1).
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48841515545
+```
 
 ```
 [Manager] Finished — 2026-12-09 15:40 · Workflow weekly review
