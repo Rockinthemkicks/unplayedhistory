@@ -17,9 +17,6 @@
   ],
   "expect": {
     "youtube": [
-      "unplayedhistory",
-      "unppayedhistory",
-      "unplayed history",
       "unplayedhistorymedia"
     ],
     "facebook": [
