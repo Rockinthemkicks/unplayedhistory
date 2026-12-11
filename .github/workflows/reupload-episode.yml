@@ -1,0 +1,102 @@
+name: Re-upload a finished episode (free)
+
+# Uploads an episode that was already produced, from that run's saved files (artifact), to the channel the
+# YouTube key reaches now, as PRIVATE. Nothing is regenerated, so nothing is spent. Used when the first upload
+# went to a channel the owner can no longer reach (2026-12-11: the old @unplayedhistorychannel).
+# upload.py still refuses if the key reaches any channel other than config/social.json "expect", or if the
+# channel already has a video with the same title.
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder under episodes/gaming/ (e.g. every-vice-city)"
+        required: true
+      run_id:
+        description: "ID of the run whose saved files to upload (Actions → that run → the number in its URL)"
+        required: true
+      confirm:
+        description: "Type UPLOAD to upload it as private"
+        required: true
+        default: ""
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: uploads
+  cancel-in-progress: false
+
+jobs:
+  reupload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SLUG: ${{ github.event.inputs.episode }}
+      RUN: ${{ github.event.inputs.run_id }}
+    steps:
+      - name: Check inputs
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}
+        run: |
+          [ "$CONFIRM" = "UPLOAD" ] || { echo "::error::Not confirmed (type UPLOAD)."; exit 1; }
+          [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]{1,80}$ ]] || { echo "::error::Bad episode name."; exit 1; }
+          [[ "$RUN" =~ ^[0-9]+$ ]] || { echo "::error::Bad run ID."; exit 1; }
+          echo "E=episodes/gaming/$SLUG" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+        with:
+          ref: gaming-lore-pilot
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Download that run's saved episode files
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: saved
+
+      - name: Put the files in place
+        run: |
+          test -f "$E/production.json" || { echo "::error::$E/production.json not found."; exit 1; }
+          V=$(find saved -name documentary.mp4 | head -n 1)
+          [ -n "$V" ] || { echo "::error::No documentary.mp4 in run $RUN's saved files."; exit 1; }
+          mkdir -p "$E/out" "$E/publish"
+          cp "$V" "$E/out/documentary.mp4"
+          D=$(find saved -path '*publish/description.txt' | head -n 1)
+          [ -n "$D" ] && cp -r "$(dirname "$D")/." "$E/publish/"
+          test -f "$E/publish/description.txt" || { echo "::error::No publish/description.txt in run $RUN's files."; exit 1; }
+          rm -f "$E/publish/upload.json"
+          T=$(find saved -path '*thumbnails*' -name '*.png' | sort | head -n 1); echo "${T}" > thumb_path.txt
+          echo "Video: $V ($(du -h "$V" | cut -f1)); thumbnail: ${T:-none}"
+          # keep the old channel's ID for the record, then clear it so the upload isn't refused as a duplicate
+          python3 - <<'PY'
+          import json, os
+          p = os.path.join(os.environ["E"], "production.json"); d = json.load(open(p))
+          if d.get("youtube_id"):
+              d.setdefault("previous_youtube_ids", []).append({"youtube_id": d.pop("youtube_id"),
+                                                               "note": "old channel @unplayedhistorychannel (no access)"})
+          json.dump(d, open(p, "w"), indent=2, ensure_ascii=False)
+          PY
+
+      - name: Upload to YouTube as private
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          T=$(cat thumb_path.txt)
+          python3 -m modules.agent.upload "$E" ${T:+--thumbnail "$T"} | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Record the new upload in the repo
+        run: |
+          git config user.name "unplayed-history-agent"
+          git config user.email "agent@users.noreply.github.com"
+          git add "$E/production.json"
+          git commit -m "Agent: $SLUG re-uploaded (private) to the current channel as $(python3 -c "import json;print(json.load(open('$E/publish/upload.json'))['youtube_id'])")"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin gaming-lore-pilot && git push origin HEAD:gaming-lore-pilot && break; sleep 5; done
