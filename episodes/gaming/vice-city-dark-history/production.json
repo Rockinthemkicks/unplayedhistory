@@ -46,5 +46,11 @@
   ],
   "ambient_asset_id": "ambient_pad",
   "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/44464f807f533de400bbdf9720849f5ee2a99eba/episodes/gaming/vice-city-dark-history/SOURCES.md",
-  "youtube_id": "KkXJxPORlJI"
+  "previous_youtube_ids": [
+    {
+      "youtube_id": "KkXJxPORlJI",
+      "note": "old channel @unplayedhistorychannel (no access)"
+    }
+  ],
+  "youtube_id": "-5EbtNiczbI"
 }
