@@ -3,7 +3,14 @@ from datetime import date, datetime, timezone
 
 import pytest
 
+import json
+from pathlib import Path
+
 from modules.agent import insights, scout
+
+# the pilot's current YouTube ID (it changed when the episode was re-uploaded to @unplayedhistorymedia)
+PILOT_ID = json.loads((Path(__file__).resolve().parents[1] / "episodes/gaming/vice-city-dark-history/production.json")
+                      .read_text())["youtube_id"]
 from modules.agent.youtube import NotConnected, YouTube
 
 
@@ -12,7 +19,7 @@ class FakeYT:
         self.calls = []
 
     def uploads(self):
-        return [{"id": "KkXJxPORlJI", "snippet": {"title": "The Dark History of Vice City Before GTA 6",
+        return [{"id": PILOT_ID, "snippet": {"title": "The Dark History of Vice City Before GTA 6",
                                          "publishedAt": "2026-11-30T00:00:00Z", "channelId": "me"},
                  "contentDetails": {"duration": "PT9M32S"}, "statistics": {"viewCount": "1200"},
                  "status": {"privacyStatus": "public"}}]
