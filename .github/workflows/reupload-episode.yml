@@ -69,7 +69,9 @@ jobs:
           mkdir -p "$E/out" "$E/publish"
           cp "$V" "$E/out/documentary.mp4"
           D=$(find saved -path '*publish/description.txt' | head -n 1)
-          [ -n "$D" ] && cp -r "$(dirname "$D")/." "$E/publish/"
+          # episode 1 (the hand-built pilot) saved its description under out/publish_draft/
+          [ -n "$D" ] || D=$(find saved -path '*publish_draft/description.txt' | head -n 1)
+          [ -n "$D" ] && cp "$D" "$E/publish/description.txt"
           test -f "$E/publish/description.txt" || { echo "::error::No publish/description.txt in run $RUN's files."; exit 1; }
           rm -f "$E/publish/upload.json"
           T=$(find saved -path '*thumbnails*' -name '*.png' | sort | head -n 1); echo "${T}" > thumb_path.txt
