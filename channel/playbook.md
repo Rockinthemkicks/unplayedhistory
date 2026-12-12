@@ -49,3 +49,16 @@ Recent niche videos beating their channel's usual views (outlier = views ÷ the 
 | 13.8× | 102,933 | [Why Is the World Crazy for GTA 6 ? 13 Year Wait, $1.5 Billion Preorder](https://youtu.be/XA3qYOliZN0) | NewsBook (2,440,000) |
 
 Recurring words in the outliers: ending, walkthrough, part, gameplay, point.
+
+## Topic leads from Grok, 2026-12-11 (owner-shared research; verify before use)
+
+Grok's 90-day sample: long Spanish/English full-saga and studio-history videos dominate (IGN "GTA Recap - The Complete
+Timeline" 2.5M; "GTA 6's development explained in 8 minutes" 2.0M); theory videos on GTA VI's ending do well (3.3M).
+Questions people ask on X with little or no dedicated coverage (small engagement, early signals):
+- HD vs 3D universe rules now that GTA VI is out (best explainers ~7-15k views)
+- Is Tommy Vercetti canon after GTA VI's "1980s Vice City" easter egg?
+- What Niko Bellic did between GTA IV and VI
+- Phil Cassidy appearing in both universes (no dedicated video found)
+- The swamp creature / "mutant crocodiles" easter egg (no dedicated video found)
+- The Gliding Man mystery is unsolved, but already has videos at 165-327k views
+Timing: GTA VI won Game of the Year at The Game Awards 2026 (reported), so interest is high now.
