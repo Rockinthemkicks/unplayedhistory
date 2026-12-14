@@ -22,6 +22,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Insights] Finished — 2026-12-14 06:56 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-07)
+• Key findings: Instagram @unplayedhistory: 0 posts this week, 0 followers
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: Facebook insights failed: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pa
+```
+
+```
 [Publisher] Finished — 2026-12-11 10:58 · Workflow 06
 • Did: Run finished
 • Key findings:
