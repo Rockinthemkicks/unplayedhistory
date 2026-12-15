@@ -1,0 +1,120 @@
+{
+  "status": "Agent outline 2026-12-08",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "One Name, Three Cities",
+      "purpose": "Cold open (experiment: 20-25 s, straight into the story).",
+      "target_words": 55,
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C05",
+        "C08",
+        "C26",
+        "C28",
+        "C33"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The First Vice City",
+      "purpose": "1997: the top-down original in the 2D universe.",
+      "target_words": 140,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "The Neon City",
+      "purpose": "1986: the 2002 game and its 1984 prequel in the 3D universe.",
+      "target_words": 240,
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C118",
+        "C119",
+        "C120"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "Separate Universes",
+      "purpose": "Why the three cities are not the same place.",
+      "target_words": 115,
+      "claim_ids": [
+        "C05",
+        "C06",
+        "C32",
+        "C33"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "The Long Wait",
+      "purpose": "2013 to 2026: how the third Vice City arrived.",
+      "target_words": 165,
+      "claim_ids": [
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "Leonida's Vice City",
+      "purpose": "The third city: setting only, from Rockstar's own descriptions.",
+      "target_words": 140,
+      "claim_ids": [
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C33"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "What Carried Over",
+      "purpose": "Nods to the old city: fan sightings, comparisons and a reported secret.",
+      "target_words": 175,
+      "claim_ids": [
+        "C05",
+        "C34",
+        "C35",
+        "C36"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "Same Name, Different City",
+      "purpose": "Conclusion and the comment question.",
+      "target_words": 105,
+      "claim_ids": [
+        "C03",
+        "C05",
+        "C08",
+        "C11",
+        "C32",
+        "C33"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+# Team Log
+
+Written by the agents; rebuilt after every report. Raw data: `team_log/reports.jsonl`, `team_log/learnings.jsonl`. Decisions: [`team_log/decisions.md`](team_log/decisions.md).
+
+## Lessons (active)
+
+- **#1** (2026-12-08, Claude · Manager): In unattended runs WebFetch on en.wikipedia.org can time out waiting for approval; use URLs from search results and a Wikiwand mirror, and record which copy was read.
+- **#5** (2026-12-09, Manager → Publisher): In Workflow 06, '➖ keys missing' means the platform isn't connected yet and is expected (TikTok). Only a ❌ needs action. Quote the ❌ line when logging a mistake, not the whole output.
+- **#6** (2026-12-09, Manager → Publisher): If a connection check fails with the same error twice, don't re-run it unchanged. For Instagram '(#100) nonexisting field (account_type)', check which fields the check requests against what that login type supports, and request only basic fields like id and username.
+- **#7** (2026-12-09, Manager → Publisher): A Facebook 'session has been invalidated' error means the Page token died, usually after a password change or security reset. Generate a new Page token, save it as a secret and re-run Workflow 06.
+- **#8** (2026-12-09, Manager): A ✅ only proves the keys reach some channel. Compare the name and handle with `expect` in config/social.json. YouTube's handle changed this week (@unplayedhistorychannel to @unplayedhistorymedia), so confirm uploads land on the brand channel.
+- **#10** (2026-12-14, Manager → Publisher): If Workflow 06 reports TikTok '❌ WRONG ACCOUNT' (for example a personal display name like "beyondthesave"), sign in again as the brand account @unplayedhistory and re-run once. A ✅ that shows only a display name is weaker proof, so also compare the handle with `expect` in config/social.json when it is available.
+- **#11** (2026-12-14, Manager → Insights): Facebook insights error (#10) 'requires pages_read_user_content or Page Public Content Access' is a missing permission or feature, not a transient error. Don't retry. Report it as blocked, name the missing permission, and ask the owner to fix it in the Meta app.
+- **#12** (2026-12-14, Manager → Insights): If any data source failed in a run, mark the report NEEDS ATTENTION, not 'Finished'. Treat zeros from that run (for example '0 followers') as unverified, and don't present them as findings until the source is confirmed to be working.
+- **#13** (2026-12-14, Manager → Producer): An upload made before a channel or key change may sit on the wrong channel. After any connection change, check that existing private uploads appear under the brand channel in `expect` (@unplayedhistorymedia) before the owner publishes them.
+- **#14** (2026-12-15, Claude · Manager): Put a required spoiler warning in the title, not only on the thumbnail: YouTube refuses the agent's thumbnails (403) until the channel is phone-verified.
+- **#15** (2026-12-15, Claude · Manager): channel/playbook.md is overwritten every Monday; keep hand-added topic leads in another file (the 2026-12-11 leads survive only in git commit 538043e).
+
+## Recent problems
+
+- 2026-12-15 11:26 **Claude · Manager** (workflow 02): Custom thumbnails refused by YouTube (403): channel may need phone verification
+- 2026-12-11 10:55 **Publisher** (workflow 06): tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory; Run failed (exit 1).
+- 2026-12-09 12:07 **Publisher** (workflow 06): youtube: ❌ signed in, but that Google account has no YouTube channel; Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed Histo
+- 2026-12-09 10:44 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
+- 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
+- 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
+
+## Reports (newest first)
+
+```
+[Claude · Manager] NEEDS ATTENTION — 2026-12-15 11:26 · Workflow 02
+• Did: Made episode 4, The Hunt for GTA's Bigfoot, with the 20-25 s cold open; private upload 4PCn5KKLLhI, $4.23, automated QC passed, no footage clips
+• Key findings: No viewer data yet: all uploads on the new channel are private
+• Next: Owner watches it, sets the thumbnail or adds a spoiler warning to the title, then makes it public
+• Blocked: Custom thumbnails refused by YouTube (403): channel may need phone verification
+```
+
+```
+[Producer] Finished — 2026-12-15 11:25 · Workflow 03
+• Did:
+   – Production run for hunt-for-gtas-bigfoot at speed 0.9
+   – Uploaded as private
+• Key findings:
+   – Spent $4.23 this run; video 7.5 min; QC passed
+   – Footage / rights notes: 1 clip note(s)
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/4PCn5KKLLhI/edit
+   – https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/49607723328
+```
+
+```
+[Publisher] Finished — 2026-12-15 05:05 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ✅ "Unplayed History" (display name)
+• Blocked: nothing
+```
+
+```
+[Insights] Finished — 2026-12-15 03:44 · Workflow 01
+• Did: Run finished — nothing new this time
+• Blocked: nothing
+```
+
+```
+[Manager] Finished — 2026-12-14 10:59 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: If Workflow 06 reports TikTok '❌ WRONG ACCOUNT' (for example a personal display name like "beyondthesave"), sign in again as the brand account @unplayedhistory and re-run once. A ✅ that shows only a display name is weaker proof, so also compare the handle with `expect` in config/social.json when it is available.
+   – New lesson: Facebook insights error (#10) 'requires pages_read_user_content or Page Public Content Access' is a missing permission or feature, not a transient error. Don't retry. Report it as blocked, name the missing permission, and ask the owner to fix it in the Meta app.
+   – New lesson: If any data source failed in a run, mark the report NEEDS ATTENTION, not 'Finished'. Treat zeros from that run (for example '0 followers') as unverified, and don't present them as findings until the source is confirmed to be working.
+   – New lesson: An upload made before a channel or key change may sit on the wrong channel. After any connection change, check that existing private uploads appear under the brand channel in `expect` (@unplayedhistorymedia) before the owner publishes them.
+   – Retired lesson #9 (Raw mistake log. TikTok was fixed within three minutes (✅ at 10:58) and the rule is now covered by the new TikTok lesson.)
+• Key findings:
+   – A quiet week after last week's connection cleanup. The Publisher's Workflow 06 check caught TikTok signed in as a personal account ("beyondthesave") and, three minutes later, showed all four platforms ✅. Insights filed its first Workflow 07 report: Instagram had 0 posts and 0 followers, and Facebook insights were blocked by a permission error (#10). That means there is no real social data and no prior week to compare against. Episode 3 (B9y7yhg7Fhk) has been waiting for owner review since 12-08, and no report shows it made public or an episode 4 started. It was uploaded when the check still pointed at @unplayedhistorychannel, and the expected channel is now @unplayedhistorymedia, so it may be on the wrong channel. Insights filed no Workflow 01 (channel insights) report for the second week running. Owner approvals this week: two doc changes approved on 12-09 and none rejected (2 of 2), but nothing on episode 3 yet.
+   – Publisher: The TikTok wrong-account catch and the quick fix are exactly what Workflow 06 is for. The ✅ shows only a display name, though, so also confirm the handle matches @unplayedhistory.
+   – Insights: Workflow 07 ran and reported, which is progress. But Facebook failed and the report still said 'Finished', and '0 followers' was given as a finding when it may be a read failure. Mark partial failures NEEDS ATTENTION and label unverified numbers as unverified. Workflow 01 is still missing: confirm it is scheduled and ran.
+   – Producer: No run this week, so no new feedback. Before the next upload, confirm the signed-in YouTube channel matches `expect` (the check approved 12-09).
+   – Claude · Manager: No Workflow 02 report this week and episode 4 is not planned. Once episode 3 is reviewed, plan episode 4 with one named experiment and state in the report whether it uses gameplay or trailer clips and that rights notes are saved.
+   – Manager: The auto-logged mistake (#9) now quotes only the ❌ line, so the cleaner mistake logging appears to be working. Confirm that last week's JSON-retry and run-once-per-day proposals are actually in place.
+   – Waiting for your OK (in decisions.md): Code: in Insights runs, when any source reports a blocked error, set the report status to NEEDS ATTENTION instead of 'Finished'. / Workflow 07 doc: add the Facebook error #10 fix to the improvement notes. The app needs `pages_read_user_content` or the 'Page Public Content Access' feature in addition to the listed permissions. / Code: make the TikTok check in Workflow 06 compare the handle (not only the display name) with `expect`, if the TikTok API returns it. / Docs: add the two TikTok and Facebook troubleshooting rows to the Workflow 06 and 07 troubleshooting notes.
+• Next:
+   – Owner: open B9y7yhg7Fhk in YouTube Studio and confirm which channel it is on. The 12-08 upload was made when the check pointed at @unplayedhistorychannel, and the expected channel is now @unplayedhistorymedia. Then review it and decide whether to make it public.
+   – Owner: fix the Facebook insights permission in the Meta app (pages_read_user_content or Page Public Content Access), then re-run Workflow 07 by hand.
+   – Owner: check why Workflow 01 (channel insights) filed 0 reports for two weeks. Insights did file one Workflow 07 report this week.
+   – Claude · Manager: plan episode 4 with one changed variable, and state whether it uses footage and that rights notes are saved. After episode 3 is public, compare its 0:30 retention with episode 1.
+   – Next review: compare social numbers with this week's baseline (Instagram 0 posts, 0 followers, Facebook unavailable) once Facebook access works.
+• Blocked: nothing
+```
+
+```
+[Insights] Finished — 2026-12-14 06:56 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-07)
+• Key findings: Instagram @unplayedhistory: 0 posts this week, 0 followers
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: Facebook insights failed: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pa
+```
+
+```
+[Publisher] Finished — 2026-12-11 10:58 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ✅ "Unplayed History" (display name)
+• Blocked: nothing
+```
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-11 10:55 · Workflow 06
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+• Blocked:
+   – tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory
+   – Run failed (exit 1).
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48841515545
+```
+
+```
+[Manager] Finished — 2026-12-09 15:40 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: In Workflow 06, '➖ keys missing' means the platform isn't connected yet and is expected (TikTok). Only a ❌ needs action. Quote the ❌ line when logging a mistake, not the whole output.
+   – New lesson: If a connection check fails with the same error twice, don't re-run it unchanged. For Instagram '(#100) nonexisting field (account_type)', check which fields the check requests against what that login type supports, and request only basic fields like id and username.
+   – New lesson: A Facebook 'session has been invalidated' error means the Page token died, usually after a password change or security reset. Generate a new Page token, save it as a secret and re-run Workflow 06.
+   – New lesson: A ✅ only proves the keys reach some channel. Compare the name and handle with `expect` in config/social.json. YouTube's handle changed this week (@unplayedhistorychannel to @unplayedhistorymedia), so confirm uploads land on the brand channel.
+   – Retired lesson #2 (Raw log of '➖ keys missing', which is expected and not a failure. Replaced by the clear rule on 'keys missing'.)
+   – Retired lesson #3 (Raw Instagram field error, now resolved (Instagram ✅). Replaced by the rule on unchanged re-runs and field lists.)
+   – Retired lesson #4 (Raw log that quotes a ✅ result as a failure. The real error was elsewhere. Covered by the new rules.)
+• Key findings:
+   – Episode 3 'Every Vice City' was produced this week: 7.8 min, $4.13, QC passed, uploaded as private (B9y7yhg7Fhk) and waiting for the owner's review. It tested a 20-25 s cold open, and the next playbook will compare 0:30 retention against episode 1. Most of the week went to getting social connections right: Workflow 06 ran 8 times in two days and now shows YouTube, Facebook and Instagram all ✅, with TikTok not connected yet. The failures along the way were an Instagram field error, an invalidated Facebook token and a YouTube sign-in with no channel. One thing needs checking: the YouTube channel in the checks changed from @unplayedhistorychannel (12-08) to @unplayedhistorymedia (12-09). The weekly review's Claude analysis also failed once (JSONDecodeError), and no Insights report (Workflow 01 or 07) appeared in this week's reports.
+   – Claude · Manager: Good: the episode shipped under budget with a clear experiment and a named next comparison. Please also state in the report whether the episode uses gameplay or trailer clips, and if so that rights notes are saved and owner approval is requested.
+   – Producer: The run was clean, with cost, length, QC and the Studio link all reported. Before the next upload, confirm the target channel matches the brand channel, since the connected channel changed during the week.
+   – Publisher: You found and cleared three real connection problems in one day, which is useful. Re-running the identical Instagram check at 10:38 and 10:44 gave the same error, so change something between runs. Report '➖ keys missing' as 'not connected yet', not as a problem.
+   – Insights: No Workflow 01 or 07 report appears in the last 7 days. Confirm the scheduled runs fired. If they ran, post the top 3 findings.
+   – Manager: The weekly review ran twice, and the second run's Claude review failed with a JSONDecodeError, leaving only counts. The review needs to tolerate malformed JSON, for example by retrying once.
+   – Waiting for your OK (in decisions.md): Code: make the manager review's Claude call retry once and parse JSON defensively, so a malformed reply doesn't leave a counts-only review. Also avoid running the review twice per day. / Code: when a failed run is auto-logged as a mistake, record only the ❌/blocked lines instead of the full output, so lessons aren't polluted with ✅ and ➖ lines. / Workflow 03: add a pre-upload check that the signed-in YouTube channel matches `expect` in config/social.json, and add a 'Footage / rights notes' line to the Producer report. / Docs: fix the links for workflows 05-07 in 00_INDEX.md (they lack the `workflows/` prefix).
+• Next:
+   – Owner: open B9y7yhg7Fhk in YouTube Studio and confirm it sits on the intended brand channel (@unplayedhistorymedia). Then review it and decide whether to make it public.
+   – Verify the Insights workflows (01 and 07) ran, and post their reports before the next review.
+   – After the owner makes episode 3 public, compare its 0:30 retention with episode 1 to judge the 20-25 s cold open.
+   – Connect TikTok keys if the owner wants it, then re-run Workflow 06 once.
+   – Plan episode 4 with one changed variable and name the experiment in the report.
+• Blocked: nothing
+```
+
+```
+[Manager] Finished — 2026-12-09 15:27 · Workflow weekly review
+• Did: Weekly review of the team log
+• Key findings:
+   – 12 reports from Claude · Manager, Manager, Producer, Publisher; 4 needed attention.
+   – 4 active lessons.
+   – Claude review unavailable this week (JSONDecodeError).
+• Blocked: nothing
+```
+
+```
+[Manager] Finished — 2026-12-09 15:10 · Workflow weekly review
+• Did: Weekly review of the team log
+• Key findings:
+   – 11 reports from Claude · Manager, Producer, Publisher; 4 needed attention.
+   – 4 active lessons.
+• Blocked: nothing
+```
+
+```
+[Publisher] Finished — 2026-12-09 15:06 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
+[Publisher] Finished — 2026-12-09 14:43 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
+[Publisher] Finished — 2026-12-09 12:54 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 12:07 · Workflow 06
+• Key findings:
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ➖ keys missing
+• Blocked:
+   – youtube: ❌ signed in, but that Google account has no YouTube channel
+   – Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed History" | ✅ instagram: @unplayedhistory | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48382086091
+```
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:44 · Workflow 06
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ✅ Page "Unplayed History"
+   – tiktok: ➖ keys missing
+• Blocked:
+   – instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type)
+   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ youtube: unplayedhistory (@unplayedhistorychannel) | ✅ facebook: Page "Unplayed History" | ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48365303112
+```
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:38 · Workflow 06
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ✅ Page "Unplayed History"
+   – tiktok: ➖ keys missing
+• Blocked:
+   – instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type)
+   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ youtube: unplayedhistory (@unplayedhistorychannel) | ✅ facebook: Page "Unplayed History" | ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48364063803
+```
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:32 · Workflow 06
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked:
+   – facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+   – Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding: tiktok: ➖ keys missing | ✅ youtube: unplayedhistory (@unplayedhistorychannel) | ❌ facebook: Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. | ➖ instagram: keys missing | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48362725784
+```
+
+```
+[Publisher] Finished — 2026-12-08 16:25 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
+[Claude · Manager] Finished — 2026-12-08 11:33 · Workflow 02
+• Did: Weekly run: learned from playbook (2 videos, outside benchmarks), scouted, made and produced episode 3 'Every Vice City' with a 20-25 s cold open; private upload B9y7yhg7Fhk, $4.13, QC passed
+• Next: Owner makes B9y7yhg7Fhk public; next playbook compares 0:30 retention vs episode 1
+• Blocked: nothing
+```
+
+```
+[Producer] Finished — 2026-12-08 11:33 · Workflow 03
+• Did:
+   – Production run for every-vice-city at speed 0.9
+   – Uploaded as private
+• Key findings: Spent $4.13 this run; video 7.8 min; QC passed
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/B9y7yhg7Fhk/edit
+   – https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/48125399560
+```
+
+```
+[Publisher] Finished — 2026-12-08 10:38 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ unplayedhistory (@unplayedhistorychannel)
+   – facebook: ➖ keys missing
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+

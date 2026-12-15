@@ -1,0 +1,676 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_postcards",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. Three postcards of the same fictional subtropical coastal city pinned side by side on a sun-faded corkboard: one a flat overhead map in blocky bright colours, one a pink and teal neon skyline at night, one a modern glass skyline in hard daylight. No people, no readable text."
+    },
+    {
+      "visual_id": "img_grid",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a small coastal city grid with beaches, a bay, a few bridges and tiny cars. No people, no text."
+    },
+    {
+      "visual_id": "img_neon_strip",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, a beach boulevard at dusk, a vintage convertible parked under a glowing hotel sign with no letters. No people."
+    },
+    {
+      "visual_id": "img_causeway",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight, aerial view of a long causeway into a skyline, boats in turquoise water, midday glare. No people, no logos."
+    },
+    {
+      "visual_id": "v005",
+      "scene": 3,
+      "chapter": "ch01",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v006",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_studio",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. A cluttered mid-1990s game studio desk at night: a chunky beige computer monitor showing a tiny overhead city, floppy disks, graph paper covered in hand-drawn street plans, a cold mug. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_topdown_cars",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a crossroads with tiny cars and a small police car with flashing lights, palm trees as green dots. No people, no text."
+    },
+    {
+      "visual_id": "v009",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v010",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_ny_overhead",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a dense grid of grey city blocks on an island between two rivers, an elevated railway line, tiny yellow cars. No people, no text."
+    },
+    {
+      "visual_id": "img_sf_overhead",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: steep hilly streets running down to a bay, a long suspension bridge, tiny cable cars. No people, no text."
+    },
+    {
+      "visual_id": "img_vice_beach_old",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a beachfront strip of tiny hotels and a long sandy beach, a marina with little boats, turquoise water. No people, no text."
+    },
+    {
+      "visual_id": "v014",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v015",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v016",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v017",
+      "scene": 9,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v018",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v019",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_crunch",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Tense, non-graphic. An early-2000s open-plan game studio late at night: rows of bulky monitors glowing with a pastel city under construction, a wall calendar with every day crossed off, takeaway boxes. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v021",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_ocean_drive",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Warm, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters: an ocean-side boulevard at golden hour, a row of pastel hotels with curved balconies, roller-skate tracks in the sand. No people, no readable signs."
+    },
+    {
+      "visual_id": "img_research_trip",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. A research-trip table in a hotel room: instant photos of pastel hotels and palm trees, a fold-out city map with circled streets, a disposable camera. No people, no readable text."
+    },
+    {
+      "visual_id": "img_powerboat",
+      "scene": 13,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Cinematic, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters: a fast white powerboat cutting across a bay at night toward a lit skyline, spray glowing pink. No people visible, no logos."
+    },
+    {
+      "visual_id": "img_release",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. A 1980s prison release room: a cardboard box of personal belongings on a counter, a folded suit, an old wristwatch, a release form with no readable text. No people."
+    },
+    {
+      "visual_id": "img_empty_case",
+      "scene": 15,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Tense, non-graphic. Night at a fictional 1980s harbour dock: an open, empty briefcase on wet boards, banknotes blowing away in the wind, distant flashing lights across the water. No people."
+    },
+    {
+      "visual_id": "v027",
+      "scene": 15,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v028",
+      "scene": 16,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v029",
+      "scene": 16,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_radio",
+      "scene": 17,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. A 1980s car dashboard at night with a glowing radio dial, a stack of cassette tapes on the passenger seat, neon reflections on the windscreen. No logos, no readable text."
+    },
+    {
+      "visual_id": "img_records",
+      "scene": 17,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Colourful, non-graphic. Seven vinyl record sleeves fanned out on a pastel bedspread, each a different neon colour with abstract palm and sunset shapes, no text or logos."
+    },
+    {
+      "visual_id": "img_shop_window",
+      "scene": 18,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Celebratory, non-graphic. A 2002 game shop window at night lined with identical anonymous game boxes in pink and teal, a hand-drawn 'sold out' style sign shape with no readable text, a queue line marked on the floor. No people, no logos."
+    },
+    {
+      "visual_id": "v033",
+      "scene": 18,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_1984_dawn",
+      "scene": 19,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Calm, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, an earlier, quieter version of the same skyline at dawn with fewer towers and construction cranes on the waterfront. No people."
+    },
+    {
+      "visual_id": "v_vc_years",
+      "scene": 20,
+      "chapter": "ch03",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v036",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_domes",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. Three glass snow-globe-like domes on a dark table, each holding a tiny different city: a flat blocky one, a neon one, a modern glass one, lit from above. No people, no text."
+    },
+    {
+      "visual_id": "v038",
+      "scene": 22,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_glass_wall",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. A single empty chair under a spotlight on one side of a closed glass wall, a different modern city skyline visible through the glass beyond. No people, no text."
+    },
+    {
+      "visual_id": "v040",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v041",
+      "scene": 24,
+      "chapter": "ch04",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v042",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v043",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v044",
+      "scene": 26,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_calendar",
+      "scene": 26,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Quiet, non-graphic. A wall calendar from 2013 with one September date circled in marker, pinned in a sunlit room, dust in the light. No people, no readable text other than shapes."
+    },
+    {
+      "visual_id": "img_phone",
+      "scene": 27,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Hopeful, non-graphic. A phone lying on a bedside table at night, its screen lit with an unreadable notification, a stack of old game cases beside it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_server",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Tense, non-graphic. A dark server room with one rack's lights flashing red, a cracked open laptop on the floor glowing with blurry video thumbnails. No people, no readable text."
+    },
+    {
+      "visual_id": "img_tv_trailer",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Exciting, non-graphic. A dark living room lit only by a big TV showing a blurred fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight at sunset, a game controller on the sofa. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v049",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v050",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v051",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v052",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v_wait",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_midnight",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Celebratory, non-graphic. A midnight launch outside a shop on a warm night, a long empty queue barrier, confetti on the pavement, the shop window glowing pink and teal. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v055",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v056",
+      "scene": 33,
+      "chapter": "ch05",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v057",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v058",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v_leonida",
+      "scene": 35,
+      "chapter": "ch06",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_keys",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Relaxed, non-graphic. A small tropical island chain at sunset seen from a low bridge, mangroves, a lone fishing boat, warm orange light. No people, no logos."
+    },
+    {
+      "visual_id": "img_forgotten_coast",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Melancholy, non-graphic. A faded small coastal town on an overcast day: shuttered motels, an empty pier, rusting beach rides. No people, no readable signs."
+    },
+    {
+      "visual_id": "img_kalaga",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Peaceful, non-graphic. A forested hill country at dawn with mist in the valleys, an off-road trail and a wooden ranger lookout. No people."
+    },
+    {
+      "visual_id": "v063",
+      "scene": 37,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_murals",
+      "scene": 38,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Vibrant, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a street of warehouses covered in huge abstract colourful murals with no letters or faces, palm trees, afternoon light. No people, no logos."
+    },
+    {
+      "visual_id": "img_beach_hotel",
+      "scene": 38,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a curved white beachfront hotel tower above a busy beach, a small plane towing a blank banner across the sky. No people visible up close, no readable text."
+    },
+    {
+      "visual_id": "img_arena",
+      "scene": 39,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a large modern arena on the waterfront at dusk with a curved roof, cruise ship in the bay behind. No logos, no readable text, no people."
+    },
+    {
+      "visual_id": "v067",
+      "scene": 40,
+      "chapter": "ch06",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v068",
+      "scene": 41,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_side_by_side",
+      "scene": 41,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Curious, non-graphic. Two printed photos held side by side over a desk, one of a pastel 1980s beach hotel at night, one of a modern beach hotel in daylight, a magnifying glass between them. No people's faces, no readable text."
+    },
+    {
+      "visual_id": "v070",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_far_mansion",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Mysterious, non-graphic. A grand white waterfront mansion on a private island at dusk, seen from far across the water through a telephoto haze. No people."
+    },
+    {
+      "visual_id": "img_trailer_park",
+      "scene": 43,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. A rundown Florida trailer park under a heavy afternoon sky, plastic flamingos, a satellite dish, an old pickup. No people, no readable signs."
+    },
+    {
+      "visual_id": "img_club",
+      "scene": 43,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Energetic, non-graphic. An empty modern nightclub dance floor lit by pink and teal lasers, haze, a DJ booth with no one in it. No people, no logos."
+    },
+    {
+      "visual_id": "img_power_station",
+      "scene": 44,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. Fictional present-day subtropical coastal city at night: a fenced electrical power station humming with light, cables overhead, a faint pink glow between two transformers. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v075",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_portal",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A glowing pink circular portal hanging in the air inside a fenced power station yard at night, sparks of light drifting, chain-link fence in the foreground. No people."
+    },
+    {
+      "visual_id": "v077",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_lowpoly",
+      "scene": 46,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, rendered in chunky low-polygon early-2000s style with blurry textures, a patterned short-sleeved shirt folded on the seat of a parked motorcycle. No people."
+    },
+    {
+      "visual_id": "v079",
+      "scene": 46,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v080",
+      "scene": 47,
+      "chapter": "ch07",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v081",
+      "scene": 48,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v082",
+      "scene": 48,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v083",
+      "scene": 49,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v084",
+      "scene": 49,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v085",
+      "scene": 50,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v086",
+      "scene": 51,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v087",
+      "scene": 52,
+      "chapter": "ch08",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 4
+      },
+      "ch02": {
+        "new_pictures": 3,
+        "repeats": 2,
+        "reframes": 2,
+        "graphics": 1,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch03": {
+        "new_pictures": 10,
+        "repeats": 1,
+        "reframes": 5,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 8
+      },
+      "ch04": {
+        "new_pictures": 2,
+        "repeats": 1,
+        "reframes": 3,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch05": {
+        "new_pictures": 5,
+        "repeats": 1,
+        "reframes": 3,
+        "graphics": 1,
+        "cards": 2,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 5
+      },
+      "ch06": {
+        "new_pictures": 6,
+        "repeats": 2,
+        "reframes": 0,
+        "graphics": 2,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 6
+      },
+      "ch07": {
+        "new_pictures": 7,
+        "repeats": 1,
+        "reframes": 2,
+        "graphics": 1,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 7
+      },
+      "ch08": {
+        "new_pictures": 0,
+        "repeats": 5,
+        "reframes": 0,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      }
+    },
+    "totals": {
+      "new_pictures": 37,
+      "repeats": 13,
+      "reframes": 15,
+      "graphics": 9,
+      "cards": 4,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 35
+    },
+    "most_shown": {
+      "img_causeway": 4,
+      "img_ocean_drive": 4,
+      "img_neon_strip": 3,
+      "img_postcards": 2,
+      "img_grid": 2,
+      "img_domes": 2,
+      "img_calendar": 2,
+      "img_keys": 2
+    },
+    "warnings": [
+      "scene 30: img_tv_trailer held for three shots in a row"
+    ]
+  }
+}

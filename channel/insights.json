@@ -1,0 +1,9 @@
+{
+ "videos": [],
+ "lessons": [],
+ "enough_data": false,
+ "next_experiment": {
+  "key": "opening_seconds",
+  "description": "Opening length: try a 20-25 s cold open (straight into the first story) vs the 35-40 s hook"
+ }
+}

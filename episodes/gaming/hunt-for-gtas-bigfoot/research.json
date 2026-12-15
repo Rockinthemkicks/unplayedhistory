@@ -1,0 +1,1492 @@
+{
+  "topic": "The hunt for GTA's Bigfoot: player-made myths, 2004-2026",
+  "scope": "Real-world history of player-made myths in GTA San Andreas, IV, V and VI (plus Undead Nightmare's Sasquatch). GTA VI: side secrets only (Skunk Ape quest, Gliding Man logbooks); no main-story content.",
+  "research_status": "Research pass by Claude (agent) on 2026-12-15 from WebFetch page summaries and search results in that session. Nothing checked in-game or by a human.",
+  "thesis": "Players invented GTA's monsters; the makers denied them, joked about them, and finally built them in.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - article on San Andreas's Bigfoot myth-hunting era (Zack Zwiezen)",
+      "url": "https://kotaku.com/remember-when-everyone-was-convinced-gta-san-andreas-w-1847965080",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2021-10-29. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S02",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Revenant Journal - Virtual Cities, Bigfoot and Eggs: Myth-Hunting as Hypermodern Folklore (Andrea Andiloro)",
+      "url": "https://www.revenantjournal.com/contents/virtual-cities-bigfoot-and-eggs-myth-hunting-as-hypermodern-folklore-in-the-grand-theft-auto-series/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published pp. 231-246, year not on the page. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S03",
+      "type": "secondary",
+      "family": "press",
+      "title": "Power Action - Bigfoot Sightings ... in Video Games? (Andy Smith)",
+      "url": "https://poweraction.substack.com/p/bigfoot-sightings-in-video-games",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S04",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Myths Wiki - Bigfoot (GTA San Andreas)",
+      "url": "https://gta-myths.fandom.com/wiki/Bigfoot_(GTA_San_Andreas)",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S05",
+      "type": "secondary",
+      "family": "press",
+      "title": "GTA BOOM - Former Lead Developer Explains Truth Behind GTA San Andreas Bigfoot Myth",
+      "url": "https://www.gtaboom.com/former-lead-developer-explains-truth-behind-gta-san-andreas-bigfoot-myth-2d3a",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2024-10-13. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S06",
+      "type": "secondary",
+      "family": "press",
+      "title": "eGamers.io - Bigfoot, Ratman and a mural on Mount Chiliad: the long history of GTA's oddest myths",
+      "url": "https://egamers.io/?p=129100",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-11-13. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S07",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA San Andreas crash planes and ghost cars explained",
+      "url": "https://kotaku.com/gta-san-andreas-crash-planes-ghost-cars-myths-explained-1851385673",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2024-04-03. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S08",
+      "type": "secondary",
+      "family": "press",
+      "title": "NME - Grand Theft Auto: San Andreas dev debunks in-game mysteries",
+      "url": "https://www.nme.com/news/grand-theft-auto-san-andreas-dev-debunks-in-game-mysteries-3613783",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published April 2024. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S09",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Bigfoot",
+      "url": "https://gta.wiki/w/Bigfoot",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "press",
+      "title": "Engadget - Video: Liberty City has a heart",
+      "url": "https://www.engadget.com/2008-04-30-video-liberty-city-has-a-heart.html",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2008-04-30. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Statue of Happiness",
+      "url": "https://gta.wiki/w/Statue_of_Happiness",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "press",
+      "title": "GTA BOOM - GTA 6 is hiding a 36-card Batman parody called The Legends of Ratface",
+      "url": "https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-12-10. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - GTA 5 sleuth finally has an explanation for this 12-year-old Easter egg",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-5-sleuth-finally-has-an-explanation-for-this-12-year-old-easter-egg-and-it-turns-out-it-has-roots-in-a-gta-4-urban-myth",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2025-08-18. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "press",
+      "title": "CBR - Red Dead Redemption's Bigfoot mission",
+      "url": "https://www.cbr.com/red-dead-bigfoot-mission-tragic-side-quest/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2020-04-16. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Informer - Holy Crap, Is That A Yeti In Red Dead Redemption?",
+      "url": "https://gameinformer.com/b/news/archive/2010/10/22/holy-crap-is-that-a-yeti-in-red-dead-redemption.aspx",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Search-result title and URL only, read by Claude on 2026-12-15. Published 2010-10-22. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S16",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - The Last One",
+      "url": "https://gtabase.com/grand-theft-auto-v/strangers/the-last-one",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S17",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - Bigfoot finally discovered as playable in GTA 5 Easter Egg",
+      "url": "https://www.gamesradar.com/bigfoot-discovered-playable-gta-5-easter-egg",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2015-09-24. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S18",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA V Players Find Cool New Bigfoot Secret",
+      "url": "https://kotaku.com/gta-v-players-find-cool-new-bigfoot-secret-1732650366",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2015-09-23. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S19",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - The Incredible Saga of GTA V's Bigfoot Mystery (Patricia Hernandez)",
+      "url": "https://kotaku.com/the-incredible-saga-of-gta-vs-bigfoot-peyote-mystery-1782671057",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2016-06-27. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S20",
+      "type": "secondary",
+      "family": "press",
+      "title": "BGR - The Best Grand Theft Auto Easter Egg Of All-Time Was Just Discovered",
+      "url": "https://www.bgr.com/tech/grand-theft-auto-v-easter-egg-teen-wolf-bigfoot/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2016-06-29. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "press",
+      "title": "TechSpot - Rockstar is revealing the secrets of Mt. Chiliad in new GTA Online DLC",
+      "url": "https://www.techspot.com/news/72212-rockstar-revealing-secrets-mt-cilliad-new-gta-online.html",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2017-12-07. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Mount Chiliad Mystery",
+      "url": "https://gta.wiki/w/Mount_Chiliad_Mystery",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S23",
+      "type": "secondary",
+      "family": "press",
+      "title": "PC Gamer - GTA 5's UFO hunters: a community in turmoil",
+      "url": "https://pcgamer.com/gta-5s-ufo-hunters-a-community-in-turmoil",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2016-02-02. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S24",
+      "type": "secondary",
+      "family": "press",
+      "title": "Xbox Wire - Grand Theft Auto Online: The Doomsday Heist",
+      "url": "https://news.xbox.com/en-us/2017/12/13/grand-theft-auto-online-doomsday-heist-xbox-one/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2017-12-13. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S25",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA Online's Doomsday Heists let players enter Mount Chiliad",
+      "url": "https://kotaku.com/gta-onlines-doomsday-heists-let-players-enter-mount-chi-1821083451",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2017-12-07. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S26",
+      "type": "secondary",
+      "family": "press",
+      "title": "Screen Rant - GTA 5 Mount Chiliad mystery solved",
+      "url": "https://screenrant.com/gta-5-mount-chiliad-mystery-solved/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2025-08-14. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S27",
+      "type": "secondary",
+      "family": "press",
+      "title": "GAMINGbible - GTA 5 Mount Chiliad mystery solved after 12 years",
+      "url": "https://www.gamingbible.com/news/gta-5-mount-chiliad-mystery-solved-12-years-947981-20250814",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2025-08-17. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S28",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - Why Rockstar Games Includes Bigfoot And UFOs To Find In Its Big Open-World Games (Zack Zwiezen)",
+      "url": "https://kotaku.com/why-rockstar-games-includes-bigfoot-and-ufos-to-find-in-its-big-open-world-games-we-love-that-stuff-2000758423",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-11-19. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S29",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - I Just Spent Hours Lost In The Swamp Pursuing GTA 6's Wacky Conspiracy Theories (Rebekah Valentine)",
+      "url": "https://kotaku.com/forget-crime-i-just-spent-hours-lost-in-the-swamp-pursuing-gta-6s-wacky-conspiracy-theories-2001001895",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-11-30. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S30",
+      "type": "secondary",
+      "family": "press",
+      "title": "Gamer Guides - Search for the Skunk Ape walkthrough",
+      "url": "https://www.gamerguides.com/grand-theft-auto-vi/guide/side-activities/skunk-ape/search-for-the-skunk-ape-walkthrough",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S31",
+      "type": "secondary",
+      "family": "press",
+      "title": "GTA-Zone - GTA 6 Easter Eggs",
+      "url": "https://gta-zone.com/news/gta-6-easter-eggs/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-11-19. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S32",
+      "type": "secondary",
+      "family": "press",
+      "title": "GameSpot - The Gliding Man Is One Of GTA 6's Biggest Mysteries, And No One's Solved It Yet (Jason Rodriguez)",
+      "url": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-12-09. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S33",
+      "type": "secondary",
+      "family": "press",
+      "title": "GAMINGbible - I spent two days in GTA 6 hunting The Gliding Man (Sam Cawley)",
+      "url": "https://www.gamingbible.com/news/gta-6-the-gliding-man-392636-20261208",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-12-08. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S34",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta6.house - GTA 6 Gliding Man mystery: shed code and every clue",
+      "url": "https://gta6.house/guides/gta-6-gliding-man-mystery-shed-code",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-12-13. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S35",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gtascoop - GTA 6 Gliding Man Mystery: Fire Tower Logbooks Explained",
+      "url": "https://gtascoop.com/guides/gta-6-gliding-man/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-11-29. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S36",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "grandtheftautowiki.com - GTA 6 Secrets and Mysteries: 19 Cases, Solved and Still Open",
+      "url": "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published checked 2026-12-10, re-searched 2026-12-13. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S37",
+      "type": "secondary",
+      "family": "press",
+      "title": "geekradar - GTA VI's Gliding Man mystery starts with three logbooks and a burned tower",
+      "url": "https://geekradar.co/article/gta-vi-gliding-man-mount-kalaga-tower-logbooks",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-15. Published 2026-12-09. Title may be abbreviated. Not checked by a human."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "GTA: San Andreas came out in 2004, and soon after release players were saying a Sasquatch lived in its wilderness, around Mount Chiliad and Back O' Beyond.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S03",
+        "S04",
+        "S09"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Supposedly, you could find a Sasquatch roaming the hills of somewhere like Mount Chiliad. The rumor started, really, right after the game's release.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "The myth was discussed since the game was released in 2004; the page names the Mount Chiliad Natural Arch, the Shady Cabin area and Back O' Beyond.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "Bigfoot rumors in Back o Beyond began within four days of release.",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "notes": "The journal article ties the rumour's spread to the later Hot Coffee scandal; narrated only as 'soon after'."
+    },
+    {
+      "id": "C02",
+      "text": "Doctored screenshots and footage, and Bigfoot mods, were passed off as sightings.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S03",
+        "S04",
+        "S02"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Then, the doctored footage and screenshots, like the above, started to show up.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "Modders took notice and began to cash in on the hype, offering up Bigfoot mods for gamers to use to fool their friends.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Most of these clips were in fact hoaxes produced by modders inspired by the rumours",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "In 2005 Rockstar co-founder Terry Donovan told the magazine Electronic Gaming Monthly: 'There is no Bigfoot, just like in real life.'",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "there is no Bigfoot, just like in real life (Terry Donovan, citing EGM 2005: 105)",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Rockstar statement (2005): co-founder Terry Donovan said, There is no Bigfoot, just like in real life.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "The page quotes Terry Donovan from a 2005 interview: There is no Bigfoot, just like in real life.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "A longer version of the quote, ending 'but there is something in the woods', circulated among myth hunters as evidence. Kotaku found the ending had been added by someone else.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "The article says that isn't what he said. Someone added the ending, and it spread among myth hunters as evidence that something was out there.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "but there is something in the woods (an unverified version of Donovan's quote, per Zwiezen 2021)",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The quote was later doctored to add a line suggesting otherwise.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "Around 2010, YouTube 'myth hunt' videos looked for Bigfoot, ghosts and aliens in San Andreas; many used the X-Files theme, green text on black and screenshots rather than gameplay.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "Around 2010, YouTube myth hunt videos claimed to find Bigfoot, ghosts, aliens... Many videos used the X-Files theme, green text on a black background... many used screenshots instead.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "In April 2024 Obbe Vermeij, a former Rockstar North technical director, explained two real oddities: empty 'ghost cars' spawned on steep slopes and rolled; small planes' obstacle checks missed thin things like trees.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S07",
+        "S08",
+        "S05"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Vermeij confirmed that ghost cars result from cars spawning on steep hills and rolling down. Tall, thin objects like trees and power poles were sometimes missed, so planes flew into them.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "The car generator sometimes placed vehicles on steep slopes, where gravity overpowered their brakes. Thin objects like trees can be missed. Posted on X on April 2, 2024.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "Obbe Vermeij, Rockstar North's technical director",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "No genuine Bigfoot model or texture has been found in San Andreas's files.",
+      "status": "real_world_fact",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S06",
+        "S03"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "No genuine Bigfoot model or texture has been found in the PC files.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "thorough examinations of the game's backend have turned up nothing Bigfooty.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "San Andreas's Bigfoot was created by the players looking for him.",
+      "status": "interpretation",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S02",
+        "S06",
+        "S04"
+      ],
+      "spoiler": "none",
+      "continuity": "3D",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Most of these clips were in fact hoaxes produced by modders inspired by the rumours",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "No genuine Bigfoot model or texture has been found in the PC files.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "Widely credited as kick starting the discussion of myths in the GTA series.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "GTA IV launched in April 2008. Inside its Statue of Happiness is a giant beating heart held by chains; Engadget posted a video of it on April 30, 2008.",
+      "status": "real_world_fact",
+      "games": [
+        "gta4"
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "A giant, bloody pumping heart that's held in place by a few chains. Dated April 30, 2008.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "a giant realistic human heart chained to the interior walls of the statue",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "GTA IV's April 2008 launch",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "A door at the statue is marked 'No hidden content this way'.",
+      "status": "real_world_fact",
+      "games": [
+        "gta4"
+      ],
+      "source_ids": [
+        "S11"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "a door marked with two plaques reading NO HIDDEN CONTENT THIS WAY",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "Within weeks of GTA IV's release, forum threads described the Ratman, a half-man, half-rat creature in the subway; the cited evidence was orange puddles and squeaks in the tunnels.",
+      "status": "real_world_fact",
+      "games": [
+        "gta4"
+      ],
+      "source_ids": [
+        "S06",
+        "S12",
+        "S02"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Forum threads appeared within weeks of release. Orange puddles near the subway and squeaks in the tunnels were reported.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Ratman began as a rumor within weeks of GTA IV's April 2008 launch, about a half-man, half-rat creature in Liberty City's subway tunnels.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Ratman, a rat-human hybrid, allegedly found in the subway system of Liberty City",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "Nobody has found a Ratman model or script in GTA IV's files.",
+      "status": "real_world_fact",
+      "games": [
+        "gta4"
+      ],
+      "source_ids": [
+        "S12",
+        "S06"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Nobody has ever found a Ratman model or script in the game's files.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Ratman was never conclusively found in the game or its data.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In August 2025 GamesRadar+ reported that YouTuber Gator Keys had tracked down a faint laugh in GTA V's sewers, with an audio file named as a hobo laugh, and read it as a nod to the Ratman.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S13"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "A creepy, barely audible laugh in the GTA 5 sewers under downtown Los Santos. YouTuber Gator Keys tracked it down. The audio file is titled H=hobo laugh. It nods to the Ratman.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In Red Dead Redemption: Undead Nightmare (October 2010), an old frontiersman sends the player after Sasquatch, claiming they ate a little girl. They run rather than fight back.",
+      "status": "real_world_fact",
+      "games": [],
+      "source_ids": [
+        "S14",
+        "S15",
+        "S06"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "An old frontiersman warns John that Sasquatch are dangerous: down in Manzanita Post, they ate a little girl. John hunts them, and they run instead of fighting back.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "Headline dated 2010/10/22: Holy crap, is that a yeti in Red Dead Redemption?",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Rockstar later played along in Red Dead Redemption's Undead Nightmare and GTA 5.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "The last Sasquatch is found mourning under a tree and explains its kind only ate berries and mushrooms and that its family has been killed.",
+      "status": "real_world_fact",
+      "games": [],
+      "source_ids": [
+        "S14"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "One more Sasquatch appears under a tree, mourning, explaining that its kind only ate berries and mushrooms and that its family and species have been killed.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "In GTA V (2013), a mission unlocked at 100% completion has a hunter send Franklin after a Sasquatch, which turns out to be a man in a costume.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S16",
+        "S02",
+        "S06"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "Unlocked after achieving 100% completion. Franklin pulls off its head and finds a man in a costume.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "in the latter case it turns out to be nothing more than a human in a costume (GTAV)",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "GTA 5, 2013",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "In September 2015 a new GTA V achievement read 'You unlocked all animals for use in Director Mode... or did you?'. A Reddit user found leftover coordinates in the files and a hidden gold peyote that turns the player into Bigfoot.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "You unlocked all animals for use in Director Mode... or did you? rkRusty reported a hidden gold peyote plant in GTA 5 that turns the player into Bigfoot when eaten, using leftover coordinates.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "Published September 23, 2015. rkRusty found unaccounted peyote coordinates in the game files.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The golden peyotes grew at seven locations, only in foggy or snowy weather, early in the morning, each on its own day of the week.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S19",
+        "S09"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "Each later peyote had to be eaten in foggy or snowy weather between 5:30 and 8:00 AM on its assigned day. Players worked out the seven locations and their order.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "golden plants appear in snowy or foggy weather; eating them in order... leads to a fight with a Beast",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The trail led to a second hunt: as Bigfoot, the player roars, listens for an answering roar and follows a beast. In June 2016 Louis C. LeBlond was the first to kill it; he said over 30 people worked on the mystery and that the beast references Teen Wolf.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S19",
+        "S20",
+        "S09"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "Players used Bigfoot's roar to make the beast respond. LeBlond was the first to kill it. LeBlond said more than 30 people worked on it. The beast directly references Teen Wolf. Published June 27, 2016.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "LeBlond was the first to successfully hunt down and kill the beast. June 29, 2016.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "leads to a fight with a Beast, which unlocks Sasquatch and Beast in Director Mode",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "A mural in the cable car station atop GTA V's Mount Chiliad shows the mountain with an eye-like shape and lightning above, and a UFO, a cracked egg and a man with a jetpack.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S21",
+        "S22",
+        "S06"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "A mysterious mural is in the cable car station on Mount Chiliad. A UFO, a cracked egg, a man with a jetpack, and either another glowing UFO or an all-seeing eye at the peak.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "The mural is on a wall of the tramway terminal atop Mount Chiliad. It shows the mountain, five X marks, an eye-shaped spaceship, and lightning.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "A mural on the summit shows an eye, lightning, and symbols including a UFO, an egg, and a figure with a jetpack.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "The subreddit r/ChiliadMystery existed within about a week of GTA V's 2013 launch.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S06"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The myths wiki covered it three days after launch, and r/ChiliadMystery followed four days later.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "After 100% completion, a UFO can be seen over Mount Chiliad at 3 a.m. in stormy weather.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S22",
+        "S06",
+        "S23"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "Mount Chiliad: visible only at 03:00 in stormy weather. All three require 100% completion.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "a UFO appearing at 3:00 AM",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "hidden UFOs, one of which appears only at 100% completion",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "In February 2016 PC Gamer reported the community's mood was souring and quoted a member: 'we've made absolutely no progress since the fourth UFO was discovered.'",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S23"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "But the mood in the community is beginning to sour. We've made absolutely no progress since the fourth UFO was discovered. Published 2 February 2016.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "In December 2017 GTA Online's Doomsday Heist took players inside Mount Chiliad, to a hidden missile facility, and added a working jetpack.",
+      "status": "real_world_fact",
+      "games": [
+        "gtao"
+      ],
+      "source_ids": [
+        "S06",
+        "S24",
+        "S25",
+        "S22"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The 2017 Doomsday update added a facility inside the mountain and a working jetpack, the Thruster.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "the long-awaited madness of the Mammoth Thruster personal jetpack. December 13, 2017.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S25",
+          "status": "matched",
+          "passage": "to the inner depths of Mount Chiliad in an epic new online adventure",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "That update revealed a missile launch facility inside Mount Chiliad",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "In August 2025 YouTuber Gator Keys argued the mural simply points players to the game's UFOs. The reports read for this episode cite no confirmation from Rockstar.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S26",
+        "S27",
+        "S22"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S26",
+          "status": "matched",
+          "passage": "The mural is an instruction; its pictographs point players toward the hidden UFOs. The page doesn't say whether Rockstar has confirmed this.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S27",
+          "status": "matched",
+          "passage": "the mural itself is seemingly just a cheeky reference to the event that will occur at 100% completion",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "The page describes the mystery as solved, with the three UFOs as the answer.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "text": "Ben Hinchliffe, a former Rockstar Leeds programmer, said Easter eggs were sometimes added 'to mess with people'.",
+      "status": "real_world_fact",
+      "games": [],
+      "source_ids": [
+        "S22"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "Former Rockstar Leeds programmer Ben Hinchliffe said Easter eggs were sometimes added to mess with people.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C40",
+      "text": "GTA VI (released November 2026) has a side quest about the Skunk Ape, Florida's swamp cryptid: a man named Kirk posts fliers and sends the player to find effigies in the swamp.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S30",
+        "S29",
+        "S31",
+        "S36"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "find fliers posted by a man named Kirk about the Skunk Ape; chase it through the swamp until you find an effigy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "I'm hunting Skunk Ape... out here on behalf of Kirk. Kirk wanted three effigies found. Nov 30, 2026.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "Leonida's Bigfoot is the Skunk Ape, Florida's own swamp cryptid",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S36",
+          "status": "matched",
+          "passage": "Bigfoot (Skunk Ape): filmed a figure in the swamp near Hamlet on launch day. It was a full quest.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C41",
+      "text": "Rob Nelson of Rockstar North told Kotaku in November 2026 why the team includes such things: 'We love it', and 'You never know whether it's real paranormal stuff or it's phony paranormal stuff.'",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S28",
+        "S31"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "Rob Nelson, Rockstar North's head of production: We love it. You never know whether it's real paranormal stuff or it's phony paranormal stuff. Is it really Bigfoot? Published November 19, 2026.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "The Kotaku source is quoted on why Rockstar adds Bigfoot: Is it really Bigfoot?",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C42",
+      "text": "Nelson also said he hopes there will be things in GTA VI 'for people to be finding for a long time to come'.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S28"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "hopefully in GTA 6 there will be stuff for people to be finding for a long time to come",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C43",
+      "text": "The Gliding Man mystery centres on four fire lookout towers in GTA VI's Mount Kalaga National Park, one of them burned.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S32",
+        "S37",
+        "S34"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S32",
+          "status": "matched",
+          "passage": "takes place in Lummox County, specifically in Mount Kalaga National Park; a fire destroyed Moreau Tower",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "Four sites are listed: Kalaga, Switchback, Stone Hills, and Moreau. Moreau has a charred site.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "Moreau Tower was set on fire",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C44",
+      "text": "The towers' logbooks begin with routine notes, then describe strange lights and a figure, with sketches, and ask who the Gliding Man is.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S35",
+        "S34",
+        "S33"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S35",
+          "status": "matched",
+          "passage": "the logs begin with routine weather and visibility notes; later entries ask who is the Gliding Man? The Stone Hills book has a sketch of a tall figure.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "Later pages repeat who is the gliding man and smoke; strange lights at Moreau Tower",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S33",
+          "status": "matched",
+          "passage": "At each location, you'll find a logbook; multiple references and even drawings of The Gliding Man.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C45",
+      "text": "The logs end on June 16 with the fire and an evacuation; the log never says who ordered it.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S34",
+        "S32",
+        "S37"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "By 3:05 AM, they are ordering an evacuation. The log never says who they are.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S32",
+          "status": "matched",
+          "passage": "a fire destroyed Moreau Tower on June 16",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "June 16 is the date the Stone Hills entries give for the fire at Moreau",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "text": "Some players' theory is that the Gliding Man is tied to the game's UFO: static on the burned tower's radio is said to match the static in an abandoned car from the alien quest.",
+      "status": "fan_theory",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S34"
+      ],
+      "spoiler": "minor",
+      "continuity": "HD",
+      "evidence": [
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "The page says it matches the static from the alien quest's abandoned car. The page calls its theory speculation.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C47",
+      "text": "By mid-December 2026 no confirmed sighting of the Gliding Man had been shown, and the mystery was reported as unsolved.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S36",
+        "S32",
+        "S37"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S36",
+          "status": "matched",
+          "passage": "Nobody has made the Gliding Man appear. Re-search on December 13 found no new solutions.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S32",
+          "status": "matched",
+          "passage": "there's one particular mystery that's yet to be solved. December 9, 2026.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "The trail has yet to produce a confirmed sighting.",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "text": "Across the series, player-made myths were denied, then joked about, then built into the games.",
+      "status": "interpretation",
+      "games": [],
+      "source_ids": [
+        "S06",
+        "S02",
+        "S09"
+      ],
+      "spoiler": "none",
+      "continuity": "HD",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Rockstar later played along in Red Dead Redemption's Undead Nightmare and GTA 5.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "The developer initially tried to dispel these reports.",
+          "accessed": "2026-12-15"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "GTA V: The Last One; Golden Peyote; GTA Online: the player turns into Sasquatch",
+          "accessed": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "C43-C47 (Gliding Man): recent press and fan guides; the mystery may be solved after recording. The narration dates its status to mid-December 2026; pin a comment if it is solved.",
+    "C05, C11, C14, C21, C31, C33, C36, C42 and C46 each rest on one outlet or source family; narrated as reported."
+  ]
+}

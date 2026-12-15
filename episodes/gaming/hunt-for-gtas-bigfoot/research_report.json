@@ -1,0 +1,74 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C43-C47 (Gliding Man): recent press and fan guides; the mystery may be solved after recording. The narration dates its status to mid-December 2026; pin a comment if it is solved."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C05, C11, C14, C21, C31, C33, C36, C42 and C46 each rest on one outlet or source family; narrated as reported."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "corroborated",
+    "C02": "corroborated",
+    "C03": "corroborated",
+    "C04": "corroborated",
+    "C05": "matched",
+    "C06": "matched",
+    "C07": "matched",
+    "C08": "corroborated",
+    "C10": "corroborated",
+    "C11": "matched",
+    "C12": "corroborated",
+    "C13": "matched",
+    "C14": "matched",
+    "C20": "matched",
+    "C21": "matched",
+    "C22": "corroborated",
+    "C23": "matched",
+    "C24": "corroborated",
+    "C25": "corroborated",
+    "C30": "corroborated",
+    "C31": "matched",
+    "C32": "corroborated",
+    "C33": "matched",
+    "C34": "corroborated",
+    "C35": "corroborated",
+    "C36": "matched",
+    "C40": "corroborated",
+    "C41": "matched",
+    "C42": "matched",
+    "C43": "corroborated",
+    "C44": "corroborated",
+    "C45": "corroborated",
+    "C46": "matched",
+    "C47": "corroborated",
+    "C50": "corroborated"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 20,
+    "matched": 15,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 37,
+    "claims": 35,
+    "confirmed_canon": 0,
+    "interpretation": 2,
+    "fan_theory": 1,
+    "speculation": 0,
+    "real_world_fact": 32
+  }
+}

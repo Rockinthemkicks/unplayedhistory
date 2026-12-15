@@ -1,0 +1,93 @@
+{
+  "mode": "gaming-lore",
+  "title": "Every Vice City: How One Fake Miami Became Three Different Cities (1997-2026)",
+  "franchise": "gta",
+  "games": [
+    "gta1",
+    "gtavc",
+    "gtavcs",
+    "gta4",
+    "gta5",
+    "gta6"
+  ],
+  "continuity": [
+    "2D",
+    "3D",
+    "HD"
+  ],
+  "documentary_format": "explainer: one name across three separate universes, in the order the cities were built",
+  "target_minutes": [
+    6,
+    9
+  ],
+  "spoiler_level": "light",
+  "overrides": {
+    "target_minutes_range": [
+      5,
+      60
+    ]
+  },
+  "scope": "The three cities named Vice City (2D 1997, 3D 1984-1986, HD GTA VI). GTA VI: setting, real-world history and reported Easter eggs only; no story content.",
+  "owner_decisions": {
+    "2026-12-05": "Standing authorization for the agent to plan, write, produce and upload privately within the limits in CLAUDE.md and docs/AGENT.md.",
+    "2026-12-08 agent plan": "Episode 3 chosen by the agent from the scout (small-channel outlier 'GTA 6 vs Vice City', 29x) and web research (GTA VI launched 2026-11-19). Experiment: 20-25 s cold open straight into the story."
+  },
+  "thesis": "One name, three cities in three separate universes: what carries over is the idea of Vice City, not the place.",
+  "description": "Vice City has been built three times: as a top-down city in 1997, as the neon 1986 of the 2002 game, and as the modern heart of GTA VI's Leonida. Same name, three separate universes. How one fake Miami became three different cities, and what the newest one kept.\n\nNo GTA VI story spoilers: setting and real-world history only. One reported Easter egg is discussed in the 'What Carried Over' chapter.\n\nContinuity note: the 2D, 3D and HD games are separate continuities; these are three different cities that share a name.",
+  "extra_visuals": [
+    {
+      "id": "thumbnail_bg",
+      "prompt": "Dramatic, non-graphic. One fictional subtropical coastal skyline split into three vertical strips: on the left a flat overhead map in blocky bright colours, in the middle the same skyline in pink and teal 1980s neon at night, on the right the same skyline as modern glass towers in hard sunlight. Large empty sky area at the top left for title text. No people, no text, no logos."
+    }
+  ],
+  "ambient_asset_id": "ambient_pad",
+  "chapter_looks": {
+    "ch01": "vice_city",
+    "ch02": "handheld",
+    "ch03": "vice_city",
+    "ch04": "neutral",
+    "ch05": "hd_universe",
+    "ch06": "hd_universe",
+    "ch07": "vice_city",
+    "ch08": "vice_city"
+  },
+  "look_prompts": false,
+  "score": true,
+  "voice_id": "g14YnDYCsy3k7XLlcKlO",
+  "watch_names": [
+    "Leonida",
+    "Gellhorn",
+    "Kalaga",
+    "Grassrivers",
+    "Ambrosia",
+    "Vermeij",
+    "Liotta",
+    "Dominica",
+    "Bogota",
+    "Felicity",
+    "Wynwood",
+    "Kaseya",
+    "Loews",
+    "Memeio",
+    "Kent Paul",
+    "Danny Dyer",
+    "Race'n'Chase",
+    "LPL"
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": [
+      "EVERY",
+      "VICE CITY"
+    ],
+    "tag": "UNPLAYED HISTORY · 1997 · 1986 · GTA VI · NO STORY SPOILERS"
+  },
+  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/0aa38bcdba29a80264556f650573f320b003a851/episodes/gaming/every-vice-city/SOURCES.md",
+  "previous_youtube_ids": [
+    {
+      "youtube_id": "B9y7yhg7Fhk",
+      "note": "old channel @unplayedhistorychannel (no access)"
+    }
+  ],
+  "youtube_id": "E-KsiZzUVy0"
+}
