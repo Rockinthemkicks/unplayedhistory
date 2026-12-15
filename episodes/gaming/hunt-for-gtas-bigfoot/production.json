@@ -2,12 +2,29 @@
   "mode": "gaming-lore",
   "title": "The Hunt for GTA's Bigfoot: 22 Years of Myths, Hoaxes and One Unsolved Mystery",
   "franchise": "gta",
-  "games": ["gtasa", "gta4", "gta5", "gtao", "gta6"],
-  "continuity": ["3D", "HD"],
+  "games": [
+    "gtasa",
+    "gta4",
+    "gta5",
+    "gtao",
+    "gta6"
+  ],
+  "continuity": [
+    "3D",
+    "HD"
+  ],
   "documentary_format": "investigative history: the myths players made and how the makers answered, in the order they happened",
-  "target_minutes": [6, 9],
+  "target_minutes": [
+    6,
+    9
+  ],
   "spoiler_level": "light",
-  "overrides": {"target_minutes_range": [5, 60]},
+  "overrides": {
+    "target_minutes_range": [
+      5,
+      60
+    ]
+  },
   "scope": "Real-world history of player-made myths in GTA San Andreas, IV, V and VI (plus Undead Nightmare's Sasquatch). GTA VI: side secrets only (Skunk Ape quest, Gliding Man logbooks); no main-story content.",
   "owner_decisions": {
     "2026-12-05": "Standing authorization for the agent to plan, write, produce and upload privately within the limits in CLAUDE.md and docs/AGENT.md.",
@@ -16,13 +33,46 @@
   "thesis": "Players invented GTA's monsters; the makers denied them, joked about them, and finally built them in.",
   "description": "In 2004, players went into the woods of GTA San Andreas looking for Bigfoot. He wasn't there. Twenty-two years later, GTA VI has a cryptid quest of its own and a figure nobody has managed to find. The history of GTA's player-made myths: fake photos, a doctored quote, the Ratman, the golden peyotes, the Mount Chiliad mural and the Gliding Man.\n\nSPOILER WARNING: light spoilers for GTA VI's side secrets (the Skunk Ape quest and the Gliding Man logbooks), and for side missions in GTA V and Undead Nightmare. No GTA VI main-story spoilers.\n\nThe Gliding Man was unsolved when this was written, on 15 December 2026.",
   "extra_visuals": [
-    {"id": "thumbnail_bg", "prompt": "Dramatic, non-graphic. A huge indistinct shaggy shadow standing between tall pine trees in thick fog at night, caught at the edge of a single flashlight beam, no visible face, a wooden fire lookout tower far behind. Deep teal and amber. Large empty dark area on the left for title text. No people, no text, no logos."}
+    {
+      "id": "thumbnail_bg",
+      "prompt": "Dramatic, non-graphic. A huge indistinct shaggy shadow standing between tall pine trees in thick fog at night, caught at the edge of a single flashlight beam, no visible face, a wooden fire lookout tower far behind. Deep teal and amber. Large empty dark area on the left for title text. No people, no text, no logos."
+    }
   ],
   "ambient_asset_id": "ambient_pad",
-  "chapter_looks": {"ch01": "san_andreas", "ch02": "san_andreas", "ch03": "liberty_city", "ch04": "neutral", "ch05": "hd_universe", "ch06": "hd_universe", "ch07": "hd_universe", "ch08": "neutral"},
+  "chapter_looks": {
+    "ch01": "san_andreas",
+    "ch02": "san_andreas",
+    "ch03": "liberty_city",
+    "ch04": "neutral",
+    "ch05": "hd_universe",
+    "ch06": "hd_universe",
+    "ch07": "hd_universe",
+    "ch08": "neutral"
+  },
   "look_prompts": false,
   "score": true,
   "voice_id": "g14YnDYCsy3k7XLlcKlO",
-  "watch_names": ["Sasquatch", "Chiliad", "Donovan", "Vermeij", "Ratman", "Gator Keys", "LeBlond", "peyote", "Hinchliffe", "Kalaga", "Leonida", "Kotaku"],
-  "thumbnail": {"bg": "thumbnail_bg", "lines": ["THE HUNT FOR", "GTA'S BIGFOOT"], "tag": "UNPLAYED HISTORY · 2004-2026 · GTA VI SIDE-SECRET SPOILERS"}
+  "watch_names": [
+    "Sasquatch",
+    "Chiliad",
+    "Donovan",
+    "Vermeij",
+    "Ratman",
+    "Gator Keys",
+    "LeBlond",
+    "peyote",
+    "Hinchliffe",
+    "Kalaga",
+    "Leonida",
+    "Kotaku"
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": [
+      "THE HUNT FOR",
+      "GTA'S BIGFOOT"
+    ],
+    "tag": "UNPLAYED HISTORY · 2004-2026 · GTA VI SIDE-SECRET SPOILERS"
+  },
+  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/ec5ca462b10440ee5d3b26c0885731566948f7ee/episodes/gaming/hunt-for-gtas-bigfoot/SOURCES.md"
 }
