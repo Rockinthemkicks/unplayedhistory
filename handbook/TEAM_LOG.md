@@ -13,9 +13,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#11** (2026-12-14, Manager → Insights): Facebook insights error (#10) 'requires pages_read_user_content or Page Public Content Access' is a missing permission or feature, not a transient error. Don't retry. Report it as blocked, name the missing permission, and ask the owner to fix it in the Meta app.
 - **#12** (2026-12-14, Manager → Insights): If any data source failed in a run, mark the report NEEDS ATTENTION, not 'Finished'. Treat zeros from that run (for example '0 followers') as unverified, and don't present them as findings until the source is confirmed to be working.
 - **#13** (2026-12-14, Manager → Producer): An upload made before a channel or key change may sit on the wrong channel. After any connection change, check that existing private uploads appear under the brand channel in `expect` (@unplayedhistorymedia) before the owner publishes them.
+- **#14** (2026-12-15, Claude · Manager): Put a required spoiler warning in the title, not only on the thumbnail: YouTube refuses the agent's thumbnails (403) until the channel is phone-verified.
+- **#15** (2026-12-15, Claude · Manager): channel/playbook.md is overwritten every Monday; keep hand-added topic leads in another file (the 2026-12-11 leads survive only in git commit 538043e).
 
 ## Recent problems
 
+- 2026-12-15 11:26 **Claude · Manager** (workflow 02): Custom thumbnails refused by YouTube (403): channel may need phone verification
 - 2026-12-11 10:55 **Publisher** (workflow 06): tiktok: ❌ "beyondthesave" (display name) — WRONG ACCOUNT, expected @unplayedhistory; Run failed (exit 1).
 - 2026-12-09 12:07 **Publisher** (workflow 06): youtube: ❌ signed in, but that Google account has no YouTube channel; Run failed (exit 1). Last output: [report] finding: instagram: ✅ @unplayedhistory | [report] finding: tiktok: ➖ keys missing | ❌ youtube: signed in, but that Google account has no YouTube channel | ✅ facebook: Page "Unplayed Histo
 - 2026-12-09 10:44 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
@@ -23,6 +26,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] NEEDS ATTENTION — 2026-12-15 11:26 · Workflow 02
+• Did: Made episode 4, The Hunt for GTA's Bigfoot, with the 20-25 s cold open; private upload 4PCn5KKLLhI, $4.23, automated QC passed, no footage clips
+• Key findings: No viewer data yet: all uploads on the new channel are private
+• Next: Owner watches it, sets the thumbnail or adds a spoiler warning to the title, then makes it public
+• Blocked: Custom thumbnails refused by YouTube (403): channel may need phone verification
+```
 
 ```
 [Producer] Finished — 2026-12-15 11:25 · Workflow 03

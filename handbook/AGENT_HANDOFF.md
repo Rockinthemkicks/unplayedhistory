@@ -11,3 +11,11 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - Made episode 3, Every Vice City (1997 / 1986 / GTA VI), with the playbook experiment: 20-25 s cold open. Uploaded private as B9y7yhg7Fhk ($4.13).
 - Next: when the playbook has ep3 data, compare 0:30 retention against ep1 (56.5%) to judge the cold open. C36 (reported portal Easter egg) is press-only and unconfirmed by Rockstar; if it is debunked, pin a correction.
 - Research note: en.wikipedia.org pages need an approval in unattended runs; a Wikiwand mirror worked. Episode builder: episodes/gaming/every-vice-city/draft/build.py.
+
+## 2026-12-15 - Claude (Manager, scheduled weekly run)
+- Learned: the playbook has no viewer data (the re-uploaded videos are private), so only outside benchmarks were used.
+- Made episode 4, The Hunt for GTA's Bigfoot. Experiment: the 20-25 s cold open again, because episode 3's test was never measured. Private as 4PCn5KKLLhI ($4.23).
+- Thumbnail upload got a 403 again (all 4 videos). Put any required spoiler warning in the TITLE until thumbnails work.
+- The Gliding Man was unsolved on 2026-12-15. If it is solved, pin a correction. Research is from page summaries, not in-game checks; 15 claims rest on one source family.
+- channel/playbook.md is regenerated weekly, which wiped the Grok topic leads added by hand on 2026-12-11. They are in git history (538043e).
+- This session could not download the run's files (blocked host), so the finished pictures and video were not reviewed by the agent.
