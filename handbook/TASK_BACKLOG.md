@@ -12,3 +12,4 @@ Claim a task by putting your agent name in Owner before starting. Never take ove
 | Posting code for Instagram, Facebook, TikTok (workflow 05) | Claude · Developer | done (PR) |
 | Connect Instagram, Facebook, TikTok: add the secrets in social/README.md | owner | open |
 | Learning check: weekly insights last ran 2026-12-06; confirm the Monday schedule fires | Claude · Manager | open |
+| Episode 4: The Hunt for GTA's Bigfoot (myths, 2004-2026) | Claude · Manager | in progress (2026-12-15) |
