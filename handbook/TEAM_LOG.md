@@ -25,6 +25,21 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Producer] Finished — 2026-12-15 11:25 · Workflow 03
+• Did:
+   – Production run for hunt-for-gtas-bigfoot at speed 0.9
+   – Uploaded as private
+• Key findings:
+   – Spent $4.23 this run; video 7.5 min; QC passed
+   – Footage / rights notes: 1 clip note(s)
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/4PCn5KKLLhI/edit
+   – https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/49607723328
+```
+
+```
 [Publisher] Finished — 2026-12-15 05:05 · Workflow 06
 • Did: Run finished
 • Key findings:
