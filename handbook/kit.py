@@ -315,6 +315,11 @@ def run_command(cmd, agent, workflow="", quiet_if_idle=False, tail_lines=15, not
         return code
     if not collected["did"]:
         collected["did"].append("Run finished" + ("" if not idle else " — nothing new this time"))
+    # Insights runs that hit a blocked source are not 'Finished' (owner-approved 2026-12-18): flag them so the
+    # owner sees NEEDS ATTENTION, and send it even when notify is "failures".
+    if agent == "Insights" and collected["blocked"]:
+        report(agent, workflow, status="needs_attention", notify=(notify != "none"), **collected)
+        return code
     report(agent, workflow, status="ok", notify=(notify == "all" and not idle), **collected)
     return code
 

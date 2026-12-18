@@ -95,7 +95,9 @@ def check_tiktok():
         r = requests.get("https://open.tiktokapis.com/v2/user/info/", params={"fields": "display_name"},
                          headers={"Authorization": f"Bearer {d['access_token']}"}, timeout=30)
     user = (r.json().get("data") or {}).get("user") or {}
-    names = [_norm(user.get("username")), _norm(user.get("display_name"))]
+    # Compare the handle when TikTok returns it; a display name is only the fallback (owner-approved 2026-12-18),
+    # since a personal account can share the brand's display name.
+    names = [_norm(user["username"])] if user.get("username") else [_norm(user.get("display_name"))]
     label = f"@{user['username']}" if user.get("username") else f"\"{user.get('display_name', '?')}\" (display name)"
     return names, label
 
