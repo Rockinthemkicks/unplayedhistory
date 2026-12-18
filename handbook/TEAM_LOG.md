@@ -28,6 +28,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Claude] Finished — 2026-12-18 12:20 · Workflow 04
+• Did: Implemented the 4 Manager proposals from 2026-12-14 that the owner approved on 2026-12-18 (Insights NEEDS ATTENTION status, TikTok handle check, Workflow 06/07 troubleshooting notes)
+• Next: Owner: fix the Facebook pages_read_user_content permission in the Meta app, then re-run Workflow 07 by hand
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] NEEDS ATTENTION — 2026-12-15 11:26 · Workflow 02
 • Did: Made episode 4, The Hunt for GTA's Bigfoot, with the 20-25 s cold open; private upload 4PCn5KKLLhI, $4.23, automated QC passed, no footage clips
 • Key findings: No viewer data yet: all uploads on the new channel are private

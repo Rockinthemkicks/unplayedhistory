@@ -19,7 +19,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 ### 2026-12-09 — owner approved all 4 proposals above; Claude implemented them (see workflow docs' Improvement notes).
 
 ### 2026-12-14 10:59 — proposed by the Manager (waiting for the owner)
-- PROPOSED: Code: in Insights runs, when any source reports a blocked error, set the report status to NEEDS ATTENTION instead of 'Finished'.
-- PROPOSED: Workflow 07 doc: add the Facebook error #10 fix to the improvement notes. The app needs `pages_read_user_content` or the 'Page Public Content Access' feature in addition to the listed permissions.
-- PROPOSED: Code: make the TikTok check in Workflow 06 compare the handle (not only the display name) with `expect`, if the TikTok API returns it.
-- PROPOSED: Docs: add the two TikTok and Facebook troubleshooting rows to the Workflow 06 and 07 troubleshooting notes.
+- APPROVED (2026-12-18, owner): Code: in Insights runs, when any source reports a blocked error, set the report status to NEEDS ATTENTION instead of 'Finished'.
+- APPROVED (2026-12-18, owner): Workflow 07 doc: add the Facebook error #10 fix to the improvement notes. The app needs `pages_read_user_content` or the 'Page Public Content Access' feature in addition to the listed permissions.
+- APPROVED (2026-12-18, owner): Code: make the TikTok check in Workflow 06 compare the handle (not only the display name) with `expect`, if the TikTok API returns it.
+- APPROVED (2026-12-18, owner): Docs: add the two TikTok and Facebook troubleshooting rows to the Workflow 06 and 07 troubleshooting notes.
+
+### 2026-12-18 — owner approved all 4 proposals above (2026-12-14); Claude implemented them (see workflow docs' Improvement notes).

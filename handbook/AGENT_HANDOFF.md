@@ -19,3 +19,7 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - The Gliding Man was unsolved on 2026-12-15. If it is solved, pin a correction. Research is from page summaries, not in-game checks; 15 claims rest on one source family.
 - channel/playbook.md is regenerated weekly, which wiped the Grok topic leads added by hand on 2026-12-11. They are in git history (538043e).
 - This session could not download the run's files (blocked host), so the finished pictures and video were not reviewed by the agent.
+
+## 2026-12-18 - Claude (owner-approved changes)
+- Implemented the 4 Manager proposals from 2026-12-14 (owner approved 2026-12-18): Insights runs with a blocked source now report NEEDS ATTENTION (status `needs_attention`, sent even with notify=failures); the TikTok check compares the handle when TikTok returns it and uses the display name only as a fallback; troubleshooting rows added to workflows 06 and 07.
+- Heads-up: if TikTok's sign-in has the user.info.profile scope and the handle isn't @unplayedhistory, Workflow 06 will now show ❌ where it used to show ✅ on a matching display name. That's intended.
