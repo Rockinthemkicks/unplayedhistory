@@ -1,11 +1,14 @@
 # Channel playbook (written by the agent)
 
-Updated 2026-12-15. The agent reads this before planning each episode.
+Updated 2026-12-21. The agent reads this before planning each episode.
 
 ## Scorecard
 
 | Video | Age (days) | Views | Avg % viewed | Still watching at 0:30 | CTR | Subs | Top traffic |
 |---|---|---|---|---|---|---|---|
+| Every 3D-Era GTA Protagonist: How They Rose & What Happened  | 1 | 0 | – | – | – | – | - |
+| Every Vice City: How One Fake Miami Became Three Different C | 3 | 0 | 0% | – | – | 0 | NO_LINK_OTHER |
+| The Dark History of Vice City Before GTA 6 | 6 | 0 | 0% | – | – | 0 | NO_LINK_OTHER |
 
 ## Where viewers leave
 
@@ -25,20 +28,20 @@ Recent niche videos beating their channel's usual views (outlier = views ÷ the 
 
 | Outlier | Views/day | Title | Channel (subs) |
 |---|---|---|---|
-| 70.9× | 321,682 | [GTA 6 Review](https://youtu.be/agBEh5aZ_Go) | IGN (20,100,000) |
-| 48.7× | 353,719 | [GTA 6 - Best Ending (True Ending)](https://youtu.be/RtghspIPQeU) | Shirrako (2,640,000) |
-| 43.1× | 121,031 | [GTA 6 - Niko Bellic Return (All Cutscenes) - Grand Theft Auto VI](https://youtu.be/JzkfgPxCSrU) | CONE 11 (522,000) |
-| 38.0× | 530,921 | [GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K PS5 PRO] - No Commenta](https://youtu.be/YDNs_sPEcJc) | MKIceAndFire (4,870,000) |
-| 30.8× | 77,924 | [GTA 6 vs Vice City: What's Left of Tommy's City?](https://youtu.be/OsZHHIfqDI0) | Max Settings (3,130) |
-| 26.4× | 67,770 | [Jumping from the Highest Point in 27 Rockstar Games](https://youtu.be/Z3rNK28QxgU) | GamePresents (6,320) |
-| 25.6× | 394,907 | ["In This Town" Videos Are Hiding Something](https://youtu.be/n1wU-PsRygY) | Phenix (7,790) |
-| 24.2× | 91,110 | [What’s the Point of Making Money in GTA 6?](https://youtu.be/XLnp1SYJcXk) | Hyxx Gaming (33,300) |
-| 21.9× | 169,774 | [GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner](https://youtu.be/4WutklK2SS4) | IceManIsaac (659,000) |
-| 17.2× | 180,029 | [GTA 6’s Ending Isn’t an Ending  (The Hard Drive Theory) [SPOILER]](https://youtu.be/Y69EcYCD7ps) | SECTION VI  (11,000) |
-| 16.2× | 174,232 | [GTA 6 Good Ending (Jason & Lucia Survive) - Grand Theft Auto VI](https://youtu.be/DYDz_cIgoAw) | MELOO (394,000) |
-| 15.3× | 422,974 | [GTA 6 Walkthrough Gameplay Part 1 - INTRO (GRAND THEFT AUTO 6)](https://youtu.be/rQLEb0W7REo) | theRadBrad (14,100,000) |
-| 14.4× | 35,955 | [Unboxing every GTA + Gameplay for PlayStation (GTA - GTA 6)](https://youtu.be/NpL4aoYENcc) | old8ox (21,700) |
-| 14.2× | 77,881 | [Evolution of WASTED in GTA (1997–2026)](https://youtu.be/1pbMy7mWLlE) | Clickverse (2,350) |
-| 13.7× | 73,951 | [Why Is the World Crazy for GTA 6 ? 13 Year Wait, $1.5 Billion Preorder](https://youtu.be/XA3qYOliZN0) | NewsBook (2,450,000) |
+| 56.6× | 68,242 | [GTA 6: Is SO MUCH Better When You Play Like This](https://youtu.be/Gl7L6nG-MWQ) | NomadFiles (11,900) |
+| 51.1× | 30,137 | [GTA 6 - What Happens After Beating The Story? (Post Game Content & Bef](https://youtu.be/pxWdpS6mc0k) | Luh Haiti (5,880) |
+| 40.4× | 32,203 | [GTA 6 MASS Refunds... Rockstar is Panicking](https://youtu.be/_IJzAw9ZgUE) | NOT Eight Thoughts (98,100) |
+| 32.1× | 58,224 | [GTA 6 vs Vice City: What's Left of Tommy's City?](https://youtu.be/OsZHHIfqDI0) | Max Settings (3,230) |
+| 30.4× | 35,025 | [The ENTIRE Story of GTA 6 in 46 Minutes](https://youtu.be/mNy5y2xd__8) | Hafu Go Gaming (1,850) |
+| 23.7× | 69,819 | [What’s the Point of Making Money in GTA 6?](https://youtu.be/XLnp1SYJcXk) | Hyxx Gaming (33,400) |
+| 21.3× | 32,661 | [I Completed the LAST Mission of Every GTA Game](https://youtu.be/-NFFTKL6I-c) | BossGamerAB (7,750) |
+| 18.8× | 60,354 | [GTA 6 - Pre Alpha Vs Release](https://youtu.be/mcBe1_Eba04) | Trojan (30,900) |
+| 18.0× | 146,934 | [GTA 6’s Ending Isn’t an Ending  (The Hard Drive Theory) [SPOILER]](https://youtu.be/Y69EcYCD7ps) | SECTION VI  (12,400) |
+| 13.5× | 253,108 | [Half-Life 3.](https://youtu.be/TSSpXbtG1IU) | Archenlander (45,100) |
+| 13.4× | 333,895 | [50 INSANE Details in GTA 6 that NOBODY NOTICED](https://youtu.be/9clzdCImdIU) | MrRoflWaffles (2,460,000) |
+| 11.8× | 8,535 | [GTA 6: Jason CONFIRMS Arthur Morgan's Bloodline Survived.. Is He a Mor](https://youtu.be/RkNFebBgywY) | Puzzle Knows (44,800) |
+| 11.3× | 71,816 | [Chasing Impossible: The Full Story of Los Ratones](https://youtu.be/qvDDAnJczXg) | Red Bull Esports (585,000) |
+| 10.7× | 175,612 | [GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary](https://youtu.be/0XRBBLuuFB4) | MKIceAndFire (4,880,000) |
+| 10.4× | 219,707 | [Grand Theft Auto VI is Full of Things You’d Never Notice](https://youtu.be/Yb9r-EMxrbw) | Any Austin (1,710,000) |
 
-Recurring words in the outliers: ending, gameplay, part, walkthrough, point.
+Recurring words in the outliers: full, mission.
