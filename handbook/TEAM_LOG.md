@@ -28,6 +28,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Insights] Finished — 2026-12-20 22:26 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-14)
+• Key findings:
+   – Instagram @unplayedhistory: 0 posts this week, 0 followers (+0 vs last week)
+   – Facebook Unplayed History: 0 posts this week, 0 followers
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] NEEDS ATTENTION — 2026-12-15 11:26 · Workflow 02
 • Did: Made episode 4, The Hunt for GTA's Bigfoot, with the 20-25 s cold open; private upload 4PCn5KKLLhI, $4.23, automated QC passed, no footage clips
 • Key findings: No viewer data yet: all uploads on the new channel are private
