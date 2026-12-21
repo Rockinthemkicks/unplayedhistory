@@ -23,3 +23,10 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 07 doc: add the Facebook error #10 fix to the improvement notes. The app needs `pages_read_user_content` or the 'Page Public Content Access' feature in addition to the listed permissions.
 - PROPOSED: Code: make the TikTok check in Workflow 06 compare the handle (not only the display name) with `expect`, if the TikTok API returns it.
 - PROPOSED: Docs: add the two TikTok and Facebook troubleshooting rows to the Workflow 06 and 07 troubleshooting notes.
+
+### 2026-12-21 02:38 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Handbook: add Publisher to 'The team' section, with its role (Workflows 05 and 06: connection checks and social posting), since it files reports and runs workflows but isn't listed.
+- PROPOSED: Workflow 03 doc and Producer code: add an 'Uploaded to: <channel handle>' line to the Producer report, checked against `expect`.
+- PROPOSED: Workflow 02 doc: add 'footage: yes/no, rights notes saved' to the Manager's episode report line so it can be compared with the Producer's rights-notes line.
+- PROPOSED: Workflow 01 doc: when there are no public videos, the Insights report must say 'no public videos to analyse' instead of a generic 'nothing new'.
+- PROPOSED: Still waiting from last week's review (no change here): NEEDS ATTENTION status on blocked Insights sources, the Facebook #10 note in Workflow 07, the TikTok handle comparison, and the two troubleshooting rows.
