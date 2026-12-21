@@ -31,6 +31,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-21 15:40 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Unplayed History (@unplayedhistorymedia)
+   – facebook: ✅ Page "Unplayed History"
+   – instagram: ✅ @unplayedhistory
+   – tiktok: ✅ "Unplayed History" (display name)
+• Blocked: nothing
+```
+
+```
 [Insights] Finished — 2026-12-21 14:37 · Workflow 01
 • Did: Run finished — nothing new this time
 • Blocked: nothing
