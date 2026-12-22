@@ -1,0 +1,1308 @@
+{
+  "title": "The Hunt for GTA's Bigfoot: 22 Years of Myths, Hoaxes and One Unsolved Mystery",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "In 2004, players went into the woods of a video game, looking for Bigfoot.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Nobody Was There",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_woods",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; a dirt trail disappears between huge trunks and a vague, tall, shaggy shape may or may not stand in the mist far away. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "Quick warning: light spoilers ahead for GTA VI's side secrets, none for its story.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Nobody Was There",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v002",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "SPOILER WARNING",
+          "lines": [],
+          "rows": [
+            [
+              "GTA VI",
+              "side secrets only"
+            ],
+            [
+              "MAIN STORY",
+              "no spoilers"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_woods",
+          "look": "san_andreas"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "He wasn't there. The game's makers said so. People kept looking anyway.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Nobody Was There",
+      "claim_ids": [
+        "C03",
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_clearing",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze: an empty clearing lit by a single flashlight lying on the ground, fog rolling past. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "Twenty-two years on, the newest game has a Bigfoot hunt of its own, and a figure nobody can find.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Nobody Was There",
+      "claim_ids": [
+        "C40",
+        "C47"
+      ],
+      "visuals": [
+        {
+          "id": "img_tower",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A tall wooden fire lookout tower above a misty pine forest at night, a faint strange light behind the clouds. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ],
+      "pause_after": 0.6
+    },
+    {
+      "scene_number": 5,
+      "narration": "San Andreas had a whole countryside to get lost in. Soon after release, players were swapping stories of a Sasquatch around Mount Chiliad, and in a stretch of forest called Back O' Beyond.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v005",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_mountain",
+          "kind": "illustration",
+          "prompt": "Wide, atmospheric, non-graphic. A lone flat-topped mountain over dusty farmland and dark forest at sunset, an empty two-lane road leading to it. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_bedroom",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A mid-2000s teenager's bedroom desk at night: a small boxy television showing a blurry green forest, a game controller, a hand-drawn map with circles. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "Then came the proof: doctored screenshots, doctored footage, and mods that dropped a Bigfoot into the game so you could fool your friends.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_corkboard",
+          "kind": "illustration",
+          "prompt": "Playful, mysterious, non-graphic. A corkboard covered in blurry instant photos of dark trees with smudgy shapes, red string, push pins. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_hoax_pc",
+          "kind": "illustration",
+          "prompt": "Quirky, non-graphic. An old beige computer showing an abstract wireframe of a shaggy ape-like costume being pasted into a forest picture. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "In 2005, Rockstar co-founder Terry Donovan gave a magazine a straight answer. There is no Bigfoot, just like in real life.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_magazine",
+          "kind": "illustration",
+          "prompt": "Quiet, non-graphic. An open mid-2000s magazine on a coffee table under a lamp, its print only grey lines, a tape recorder beside it. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v011",
+          "kind": "reuse",
+          "of": "img_magazine",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "That should have ended it. Instead, somebody gave his quote a new ending: but there is something in the woods.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "v012",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE QUOTE",
+          "lines": [],
+          "rows": [
+            [
+              "WHAT HE SAID",
+              "There is no Bigfoot, just like in real life."
+            ],
+            [
+              "ADDED LATER",
+              "...but there is something in the woods."
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_magazine",
+          "look": "san_andreas"
+        },
+        {
+          "id": "v013",
+          "kind": "reuse",
+          "of": "img_magazine",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "Kotaku looked into it in 2021. He never said that part. But it had already spread among the hunters as evidence.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "v014",
+          "kind": "reuse",
+          "of": "img_corkboard",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v015",
+          "kind": "reuse",
+          "of": "img_corkboard",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "Around 2010, the hunt filled YouTube: spooky TV theme music, green text on a black screen, and screenshots where the gameplay should be.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_myth_video",
+          "kind": "illustration",
+          "prompt": "Retro, eerie, non-graphic. A dark room where an old monitor glows with a grainy night-vision style forest, green light spilling over a webcam and cheap headset. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v017",
+          "kind": "reuse",
+          "of": "img_myth_video",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "Some of the strangeness was real, though. Cars rolled through the forest with nobody inside. Small planes fell out of the sky.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "img_ghost_car",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; a battered empty old car rolls down a steep forest slope with its headlights on, nobody in it. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "img_plane",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A small propeller plane flying far too low over pine trees in hazy golden light, seen from below. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "In 2024, Obbe Vermeij, once technical director at Rockstar North, explained both. The cars had spawned on slopes too steep for their brakes. The planes did check for obstacles, but could miss thin things, like trees.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v020",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "EXPLAINED IN 2024",
+          "lines": [],
+          "rows": [
+            [
+              "GHOST CARS",
+              "spawned on steep slopes"
+            ],
+            [
+              "FALLING PLANES",
+              "checks missed thin objects"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_ghost_car",
+          "look": "san_andreas"
+        },
+        {
+          "id": "v021",
+          "kind": "reuse",
+          "of": "img_ghost_car",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "And people who searched the game's files found no Bigfoot model, and no texture. The only thing in those woods was the people looking.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Something in the Woods",
+      "claim_ids": [
+        "C07",
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "v022",
+          "kind": "reuse",
+          "of": "img_clearing",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_beams",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; dozens of distant flashlight beams cross between the trees, pointing in every direction, no figures visible. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 14,
+      "narration": "GTA IV arrived in April 2008, with a secret you really could find. Inside its Statue of Happiness was a giant beating heart, held in place by chains.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "v024",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_heart",
+          "kind": "illustration",
+          "prompt": "Surreal, non-graphic, stylised. Inside a hollow green copper tower, a large glowing red heart-shaped lantern hangs from heavy chains between iron beams. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "A door there carried a helpful sign. No hidden content this way.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_door",
+          "kind": "illustration",
+          "prompt": "Deadpan, non-graphic. A plain grey metal service door on a stone monument in the rain, two small blank brass plaques on it, a sliver of red light under the door. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "Video of it was online by April 30th. But the hunters wanted something stranger.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "v027",
+          "kind": "reuse",
+          "of": "img_heart",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "Within weeks, forum threads were describing the Ratman: half man, half rat, living in the subway.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_ratman",
+          "kind": "illustration",
+          "prompt": "Ominous, non-graphic. A grimy, dim city subway tunnel with flickering lamps, a long hunched shadow with rat-like ears stretched along the tiled wall, its owner out of view. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "The evidence? Orange puddles near the tracks, and squeaks in the dark.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_puddles",
+          "kind": "illustration",
+          "prompt": "Grimy, non-graphic. Close view of rusty orange puddles between subway rails, ripples spreading, a lone bulb reflected. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "Nobody has ever found a Ratman model, or a script for one, in the game's files.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "v030",
+          "kind": "reuse",
+          "of": "img_ratman",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Then, in 2025, a YouTuber called Gator Keys tracked down a faint laugh in the sewers of GTA V. GamesRadar reads it as a nod to the Ratman. The audio file's own name suggests something plainer: hobo laugh.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Rat in the Tunnels",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_sewer",
+          "kind": "illustration",
+          "prompt": "Creepy, non-graphic. A round brick sewer tunnel under a modern city, one shaft of daylight, sound-like ripples on dark water, emptiness beyond. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v032",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE LAUGH",
+          "lines": [],
+          "rows": [
+            [
+              "WHERE",
+              "the sewers of GTA V"
+            ],
+            [
+              "FILE NAME",
+              "hobo laugh"
+            ],
+            [
+              "THE READING",
+              "a nod to the Ratman"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_sewer",
+          "look": "liberty_city"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 21,
+      "narration": "By then, Rockstar had started answering back. In 2010, Red Dead Redemption's Undead Nightmare let players hunt Sasquatch for real.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "v033",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_west_forest",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. An old-west pine forest under a sickly green moon, a wooden hunting cabin with a lantern, huge footprints in the mud. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "An old frontiersman swears they ate a little girl. So you track them down. They run. They don't fight back.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_fleeing",
+          "kind": "illustration",
+          "prompt": "Sad, non-graphic. Large shaggy ape-like silhouettes fleeing away through misty pines at dawn, seen from behind at a distance. No people, no text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v036",
+          "kind": "reuse",
+          "of": "img_fleeing",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "The last one is sitting under a tree, in mourning. Its kind, it tells you, only ever ate berries and mushrooms.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_mourning",
+          "kind": "illustration",
+          "prompt": "Melancholy, gentle, non-graphic. A large shaggy ape-like creature sitting hunched with its back to us under a lone giant tree, scattered berries and mushrooms beside it, soft dawn light. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v038",
+          "kind": "reuse",
+          "of": "img_mourning",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "Suddenly, you were the monster in the story.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v039",
+          "kind": "reuse",
+          "of": "img_west_forest",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "GTA V followed in 2013, and hid its answer behind one hundred percent completion. A hunter sends Franklin after a Sasquatch in the hills.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_canyon",
+          "kind": "illustration",
+          "prompt": "Adventurous, non-graphic. A rocky river canyon in golden California light, a hunting rifle leaning on a boulder, a tuft of brown fur caught on a branch. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v041",
+          "kind": "reuse",
+          "of": "img_canyon",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "Franklin catches it, pulls off the head, and finds a man in a costume.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_costume",
+          "kind": "illustration",
+          "prompt": "Comic, non-graphic. An empty shaggy brown ape costume lying on canyon rocks, its hollow mask head set beside it, zip visible. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "A hoax, in a series famous for one. It looked like the punchline. It wasn't.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Rockstar Plays Along",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v043",
+          "kind": "reuse",
+          "of": "img_costume",
+          "motion": "zoom_to:0.6,0.5,0.45"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 28,
+      "narration": "In September 2015, players noticed an odd new achievement in GTA V. You unlocked all animals for use in Director Mode. Or did you?",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v044",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_achievement",
+          "kind": "illustration",
+          "prompt": "Curious, non-graphic. A dark living room, a television glowing with a small unreadable pop-up badge shaped like a paw print, a controller on the carpet. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "One Reddit user dug leftover coordinates out of the game's files, and at the end of them found a golden peyote plant. Eat it, and you turned into Bigfoot.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "img_cactus",
+          "kind": "illustration",
+          "prompt": "Magical, non-graphic. A small round glowing golden cactus growing alone on a foggy forest floor at dawn, light catching the mist. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_hands",
+          "kind": "illustration",
+          "prompt": "Wonder, non-graphic. First-person view of two huge shaggy ape-like hands held up against a foggy sunrise over a pine valley. No text, no logos.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "There were seven. They only grew in fog or snow, in the early morning, each on its own day of the week.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "v048",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE SEVEN PLANTS",
+          "lines": [],
+          "rows": [
+            [
+              "WEATHER",
+              "fog or snow"
+            ],
+            [
+              "TIME",
+              "early morning"
+            ],
+            [
+              "DAY",
+              "a different one for each"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_cactus",
+          "look": "hd_universe"
+        },
+        {
+          "id": "v049",
+          "kind": "reuse",
+          "of": "img_cactus",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "Solve all of that, and it became a different hunt. You, as Bigfoot, roar into the trees. Something roars back. You follow.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "img_roar",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A foggy moonlit pine forest seen from a ridge, birds scattering from one distant patch of trees as if from a loud sound. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v051",
+          "kind": "reuse",
+          "of": "img_roar",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "It was June 2016 before a player named Louis LeBlond made the first kill. He said more than thirty people had worked on it. The prey was a werewolf-like beast, a tribute, he said, to the film Teen Wolf.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "img_beast",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic. A wolf-like shadow with a long coat of hair cast on a rock wall by a full moon, the creature itself out of frame. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_solved_desk",
+          "kind": "illustration",
+          "prompt": "Triumphant, non-graphic. A desk covered in scribbled maps, weather symbols and a seven-day calendar with every day ticked, morning sun coming in. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "Ten years after Donovan said there was no Bigfoot, players could be him.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Golden Plants",
+      "claim_ids": [
+        "C03",
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v054",
+          "kind": "reuse",
+          "of": "img_hands",
+          "motion": "zoom_in"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 34,
+      "narration": "GTA V's biggest hunt started with a picture. In the cable car station on top of Mount Chiliad, there's a mural of the mountain itself.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v055",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_station",
+          "kind": "illustration",
+          "prompt": "Mysterious, non-graphic. A weathered wooden cable car station on a mountain summit at blue hour, its door open, one lamp lit inside. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "Below it are three symbols: a UFO, a cracked egg, and a man with a jetpack.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "img_symbols",
+          "kind": "illustration",
+          "prompt": "Cryptic, non-graphic. Three original faded red cave-painting style symbols on a wooden wall: a simple flying disc, a cracked egg, a stick figure with flames under a backpack. No letters, no logos.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "Within about a week of the game's launch, there was a forum on Reddit devoted to solving it.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "id": "img_theory_wall",
+          "kind": "illustration",
+          "prompt": "Obsessive, non-graphic. A wall of pinned mountain maps, contour lines and tunnels drawn in red marker, a laptop glowing in the dark. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "The UFOs turned out to be real. Finish the game completely, stand on the summit at three in the morning, in a storm, and one hangs overhead.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C32"
+      ],
+      "visuals": [
+        {
+          "id": "img_ufo",
+          "kind": "illustration",
+          "prompt": "Awe, non-graphic. A huge glowing disc-shaped craft hovering in storm clouds above a mountain lookout deck at night, lightning behind it. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v060",
+          "kind": "reuse",
+          "of": "img_ufo",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "But nobody could find the jetpack. By early 2016, PC Gamer found the mood turning sour. We've made absolutely no progress, one member wrote, since the fourth UFO was discovered.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v061",
+          "kind": "reuse",
+          "of": "img_theory_wall",
+          "motion": "zoom_to:0.4,0.5,0.45"
+        },
+        {
+          "id": "v062",
+          "kind": "reuse",
+          "of": "img_symbols",
+          "motion": "zoom_to:0.8,0.5,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "Then, in December 2017, GTA Online opened the mountain. The Doomsday Heist put a hidden missile base inside it, and added a working jetpack.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "img_silo",
+          "kind": "illustration",
+          "prompt": "Epic, non-graphic. A vast concrete missile silo hidden inside a hollow mountain, catwalks, warning lights, a huge rocket in shadow. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "img_jetpack",
+          "kind": "illustration",
+          "prompt": "Exciting, non-graphic. An original bulky metal jetpack on a stand in a concrete hangar, orange work lights, steam. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "So was that the answer? In 2025, Gator Keys argued for something simpler. The mural just points you to the UFOs. The reports behind this video cite no confirmation from Rockstar.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C35"
+      ],
+      "visuals": [
+        {
+          "id": "v_chiliad",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "THE CHILIAD HUNT",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "answer",
+            "2025",
+            "Rockstar"
+          ],
+          "events": [
+            {
+              "year": 2013,
+              "label": "THE MURAL",
+              "sub": "GTA V",
+              "look": "hd_universe"
+            },
+            {
+              "year": 2017,
+              "label": "THE JETPACK",
+              "sub": "GTA Online",
+              "look": "hd_universe"
+            },
+            {
+              "year": 2025,
+              "label": "A SOLUTION?",
+              "sub": "unconfirmed",
+              "look": "neutral"
+            }
+          ],
+          "bg_of": "img_station",
+          "look": "hd_universe"
+        }
+      ]
+    },
+    {
+      "scene_number": 41,
+      "narration": "A former Rockstar Leeds programmer, Ben Hinchliffe, has said some Easter eggs went in just to mess with people.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Mural on the Mountain",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "v066",
+          "kind": "reuse",
+          "of": "img_station",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 42,
+      "narration": "Which brings us to GTA VI. This time, the cryptid is there on purpose: the Skunk Ape, Florida's own swamp Bigfoot. A man named Kirk puts up fliers, and sends you into the swamp to find its effigies.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C40"
+      ],
+      "visuals": [
+        {
+          "id": "v067",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_swamp",
+          "kind": "illustration",
+          "prompt": "Humid, eerie, non-graphic. A cypress swamp at sunset with hanging moss, a crude figure of twigs and reeds tied to a trunk, still green water. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_flier",
+          "kind": "illustration",
+          "prompt": "Quirky, non-graphic. A sun-bleached wooden noticeboard by a swamp road with a blank paper flier showing only a rough sketch of a shaggy shape. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 43,
+      "narration": "Rob Nelson, of Rockstar North, told Kotaku why they do it. We love it, he said. You never know whether it's real paranormal stuff, or it's phony paranormal stuff.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C41"
+      ],
+      "visuals": [
+        {
+          "id": "v070",
+          "kind": "reuse",
+          "of": "img_swamp",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v071",
+          "kind": "reuse",
+          "of": "img_swamp",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 44,
+      "narration": "The one players can't crack is up in Mount Kalaga National Park. There are four fire lookout towers. One of them has burned.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C43"
+      ],
+      "visuals": [
+        {
+          "id": "img_burned",
+          "kind": "illustration",
+          "prompt": "Desolate, non-graphic. The charred skeleton of a wooden fire lookout tower on a forest ridge, thin smoke, grey morning sky. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v073",
+          "kind": "reuse",
+          "of": "img_tower",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 45,
+      "narration": "In the others are logbooks. They start with routine notes about the weather. Then strange lights. Then sketches of a figure, and a question: who is the Gliding Man?",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C44"
+      ],
+      "visuals": [
+        {
+          "id": "img_logbook",
+          "kind": "illustration",
+          "prompt": "Unsettling, non-graphic. An open notebook on a lookout tower desk by lantern light, its writing only illegible scribble, a rough charcoal sketch of a tall thin shape with very long outstretched arms. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_glider",
+          "kind": "illustration",
+          "prompt": "Unsettling, non-graphic. View from a dark lookout cabin window over a moonlit forest, a faint tall shape with long arms drifting just above the treetops, almost lost in mist. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 46,
+      "narration": "On June 16th, the entries end: smoke, a fire, and an order to evacuate. The log never says who gave it.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C45"
+      ],
+      "visuals": [
+        {
+          "id": "v076",
+          "kind": "reuse",
+          "of": "img_burned",
+          "motion": "zoom_to:0.5,0.35,0.45"
+        },
+        {
+          "id": "v077",
+          "kind": "reuse",
+          "of": "img_burned",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 47,
+      "narration": "One fan theory ties him to the game's UFO, because static on the burned tower's radio is said to match a car from the alien quest. It's only a theory.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C46"
+      ],
+      "visuals": [
+        {
+          "id": "img_radio",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A scorched two-way radio on a blackened windowsill with one small light still glowing, forest beyond. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v079",
+          "kind": "reuse",
+          "of": "img_radio",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 48,
+      "narration": "As of mid-December 2026, it's still listed as unsolved. Players have found his drawings. No one has shown the man himself.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Gliding Man",
+      "claim_ids": [
+        "C47",
+        "C44"
+      ],
+      "visuals": [
+        {
+          "id": "v080",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE GLIDING MAN",
+          "lines": [],
+          "rows": [
+            [
+              "FOUND",
+              "logbooks and sketches"
+            ],
+            [
+              "NOT FOUND",
+              "the Gliding Man"
+            ],
+            [
+              "STATUS",
+              "unsolved, 15 December 2026"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_glider",
+          "look": "hd_universe"
+        },
+        {
+          "id": "v081",
+          "kind": "reuse",
+          "of": "img_glider",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ],
+      "pause_after": 0.6
+    },
+    {
+      "scene_number": 49,
+      "narration": "In 2004 there was nothing in the woods, so players put something there. The makers denied it. Then they joked about it. Then they built it in.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Still Looking",
+      "claim_ids": [
+        "C08",
+        "C50"
+      ],
+      "visuals": [
+        {
+          "id": "v082",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v083",
+          "kind": "text_card",
+          "style": "worlds",
+          "heading": "THE SAME HUNT",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "denied",
+            "joked",
+            "built"
+          ],
+          "panels": [
+            {
+              "title": "DENIED",
+              "sub": "2005",
+              "image": "img_woods",
+              "look": "san_andreas"
+            },
+            {
+              "title": "JOKED",
+              "sub": "2013",
+              "image": "img_costume",
+              "look": "hd_universe"
+            },
+            {
+              "title": "BUILT IN",
+              "sub": "2015-2026",
+              "image": "img_swamp",
+              "look": "hd_universe",
+              "focus": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 50,
+      "narration": "Nelson says he hopes GTA VI will have things for people to be finding for a long time to come.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Still Looking",
+      "claim_ids": [
+        "C42"
+      ],
+      "visuals": [
+        {
+          "id": "v084",
+          "kind": "reuse",
+          "of": "img_tower",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v085",
+          "kind": "reuse",
+          "of": "img_tower",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 51,
+      "narration": "Maybe the Gliding Man is one of them, and someone will catch him next week. Or maybe he's only a drawing, and the hunt is the point.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Still Looking",
+      "claim_ids": [
+        "C47"
+      ],
+      "visuals": [
+        {
+          "id": "v086",
+          "kind": "reuse",
+          "of": "img_glider",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v087",
+          "kind": "reuse",
+          "of": "img_glider",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 52,
+      "narration": "So which GTA myth did you fall for? Tell me in the comments.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Still Looking",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v088",
+          "kind": "reuse",
+          "of": "img_beams",
+          "motion": "zoom_in"
+        }
+      ],
+      "pause_after": 3.0
+    }
+  ],
+  "status": "Agent draft 2026-12-15; approvals recorded only when every free check passes"
+}

@@ -1,0 +1,103 @@
+{
+ "videos": [
+  {
+   "id": "WuJmLvACdB4",
+   "title": "Every 3D-Era GTA Protagonist: How They Rose & What Happened After",
+   "published": "2026-12-20",
+   "age_days": 1,
+   "minutes": 12.2,
+   "production": "every-3d-protagonist",
+   "views": 0,
+   "avg_view_pct": null,
+   "avg_view_min": 0.0,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": null,
+   "likes": null,
+   "top_traffic": "-",
+   "features": {
+    "words": 1818,
+    "opening_words": 77,
+    "chapters": 8,
+    "graphics_share": 0.27,
+    "new_pictures": 34,
+    "looks": [
+     "handheld",
+     "liberty_city",
+     "san_andreas",
+     "vice_city"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  },
+  {
+   "id": "E-KsiZzUVy0",
+   "title": "Every Vice City: How One Fake Miami Became Three Different Cities (1997-2026)",
+   "published": "2026-12-18",
+   "age_days": 3,
+   "minutes": 7.85,
+   "production": "every-vice-city",
+   "views": 0,
+   "avg_view_pct": 0,
+   "avg_view_min": 0.0,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": 0,
+   "likes": 0,
+   "top_traffic": "NO_LINK_OTHER",
+   "features": {
+    "words": 1091,
+    "opening_words": 54,
+    "chapters": 8,
+    "graphics_share": 0.15,
+    "new_pictures": 37,
+    "looks": [
+     "handheld",
+     "hd_universe",
+     "neutral",
+     "vice_city"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  },
+  {
+   "id": "-5EbtNiczbI",
+   "title": "The Dark History of Vice City Before GTA 6",
+   "published": "2026-12-15",
+   "age_days": 6,
+   "minutes": 9.53,
+   "production": "vice-city-dark-history",
+   "views": 0,
+   "avg_view_pct": 0,
+   "avg_view_min": 0.0,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": 0,
+   "likes": 0,
+   "top_traffic": "NO_LINK_OTHER",
+   "features": {
+    "words": 1472,
+    "opening_words": 135,
+    "chapters": 11,
+    "graphics_share": 0.19,
+    "new_pictures": 37,
+    "looks": [
+     "neutral"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  }
+ ],
+ "lessons": [],
+ "enough_data": false,
+ "next_experiment": {
+  "key": "opening_seconds",
+  "description": "Opening length: try a 20-25 s cold open (straight into the first story) vs the 35-40 s hook"
+ }
+}

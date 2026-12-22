@@ -1,0 +1,4728 @@
+{
+  "topic": "Every 3D-Era GTA Protagonist: How They Rose & What Happened After",
+  "scope": "The six protagonists of the 3D Universe (Vice City Stories, Vice City, San Andreas, Liberty City Stories, GTA Advance, GTA III), in story order. 2D and HD universes mentioned only as separate continuities; no GTA VI story content.",
+  "research_status": "Research pass by Claude on 2026-12-01 from search-result excerpts (two or more sources per story claim); Vic and Tommy claims carried over from episode 1 with their evidence. Nothing checked in-game or by a human.",
+  "thesis": "Six criminals in one shared world: five undone by someone close, one who stayed loyal.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - 3D Universe",
+      "url": "https://gta.wiki/w/3D_Universe",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S02",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Protagonist",
+      "url": "https://gta.wiki/w/Protagonist",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S03",
+      "type": "secondary",
+      "family": "press",
+      "title": "GameSpot - GTA protagonists",
+      "url": "https://gamespot.com/articles/gta-protagonists/1100-6486211/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S04",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 5 GTA characters who appear in multiple 3D-era games",
+      "url": "https://www.sportskeeda.com/gta/5-gta-characters-appear-multiple-3d-era-games",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S05",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Claude",
+      "url": "https://gta.wiki/w/Claude",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S06",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Giant Bomb - Claude",
+      "url": "https://giantbomb.com/claude/3005-322/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S07",
+      "type": "secondary",
+      "family": "community",
+      "title": "GTAForums - copy of Rockstar's 'GTA III: Your Questions Answered - Part One' (Dec 15, 2011)",
+      "url": "https://gtaforums.com/topic/495759-gta-iii/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Forum post reproducing Rockstar's Newswire Q&A. Read as a search-result excerpt on 2026-12-01."
+    },
+    {
+      "id": "S08",
+      "type": "secondary",
+      "family": "press",
+      "title": "iGrandTheftAuto - GTA III: Your Questions Answered (Part 1)",
+      "url": "https://www.igrandtheftauto.com/news/gtaiii/623/gta-iii-your-questions-answered-part-1/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S09",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA III's missing missions, how Claude got his look (on Rockstar's 2011 Q&A)",
+      "url": "https://kotaku.com/gta-iii-s-missing-missions-how-claude-got-his-look-and-5868550",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "community",
+      "title": "IMDb - Grand Theft Auto III, plot summary",
+      "url": "https://www.imdb.com/title/tt0277723/plotsummary",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto III",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Introduction (GTA III)",
+      "url": "https://www.grandtheftwiki.com/Introduction_(GTA_III)",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Introduction (GTA III)",
+      "url": "https://gta.wiki/w/Introduction_(GTA_III)",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Giant Bomb - Grand Theft Auto III",
+      "url": "https://giantbomb.com/wiki/Games/Grand_Theft_Auto_III",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - Looking at the backstory of the three GTA trilogy protagonists",
+      "url": "https://www.sportskeeda.com/gta/looking-backstory-three-gta-trilogy-protagonists",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S16",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Protagonist",
+      "url": "https://www.grandtheftwiki.com/Protagonist",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S17",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Giant Bomb - Carl Johnson",
+      "url": "https://giantbomb.com/carl-johnson/3005-329/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S18",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto: San Andreas",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S19",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - End of the Line",
+      "url": "https://gta.wiki/w/End_of_the_Line",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S20",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - End of the Line/Script",
+      "url": "https://www.grandtheftwiki.com/End_of_the_Line/Script",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Los Santos Riots",
+      "url": "https://grandtheftwiki.com/Los_Santos_Riots",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - What happened to CJ after GTA San Andreas?",
+      "url": "https://www.sportskeeda.com/gta/what-happened-cj-gta-san-andreas",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S23",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto: Liberty City Stories",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S24",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Toni Cipriani (revision of Nov 2026)",
+      "url": "https://gta.wiki/?diff=2300228",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S25",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - Toni Cipriani",
+      "url": "https://www.gtabase.com/gta-liberty-city-stories/characters/toni-cipriani",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S26",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Liberty City Stories",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S27",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Toni Cipriani",
+      "url": "https://www.grandtheftwiki.com/Anthony_Cipriani",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S28",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto Advance",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_Advance",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S29",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Mike",
+      "url": "https://gta.wiki/wiki/Mike",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S30",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Rockstar Games Wiki (Fandom) - Grand Theft Auto Advance",
+      "url": "https://rockstargames.fandom.com/wiki/Grand_Theft_Auto_Advance",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S31",
+      "type": "secondary",
+      "family": "community",
+      "title": "TV Tropes - Grand Theft Auto Advance",
+      "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/GrandTheftAutoAdvance",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S32",
+      "type": "secondary",
+      "family": "press",
+      "title": "SVG - The endings of every GTA game explained",
+      "url": "https://svg.com/374435/the-endings-of-every-gta-game-explained",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S33",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Tommy Vercetti",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Vercetti",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S34",
+      "type": "secondary",
+      "family": "press",
+      "title": "SVG - What happened to Tommy Vercetti after GTA: Vice City?",
+      "url": "https://www.svg.com/2297619/what-happened-tommy-vercetti-after-gta-vice-city/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S35",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Tommy Vercetti",
+      "url": "https://www.grandtheftwiki.com/Vercetti",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S36",
+      "type": "secondary",
+      "family": "community",
+      "title": "IMDb - Grand Theft Auto: Liberty City Stories FAQ (series chronology)",
+      "url": "https://www.imdb.de/title/tt0465482/faq/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S37",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Codex Gamicus (Fandom) - Carl 'CJ' Johnson",
+      "url": "https://gamicus.fandom.com/wiki/Carl_%22CJ%22_Johnson",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S38",
+      "type": "secondary",
+      "family": "community",
+      "title": "Writeups.org - Carl 'CJ' Johnson",
+      "url": "https://www.writeups.org/carl-cj-johnson-gta-san-andreas/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S39",
+      "type": "secondary",
+      "family": "community",
+      "title": "IMDb - Grand Theft Auto: San Andreas, plot synopsis",
+      "url": "https://m.imdb.com/title/tt0383385/synopsis",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S40",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - Which GTA game has the best ending?",
+      "url": "https://sportskeeda.com/gta/which-gta-game-best-ending",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S41",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 4 missions from GTA San Andreas that have a sad ending",
+      "url": "https://sportskeeda.com/gta/4-missions-gta-san-andreas-sad-ending",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S42",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA SA Wiki (Fandom) - Carl Johnson",
+      "url": "https://gta-sa.fandom.com/wiki/Carl_Johnson,_CJ",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S43",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Carl Johnson (revision)",
+      "url": "https://gta.wiki/?diff=2309845",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S44",
+      "type": "secondary",
+      "family": "community",
+      "title": "Supercheats - GTA San Andreas finale guide",
+      "url": "https://supercheats.com/guides/grand-theft-auto-san-andreas/finale",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S45",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - End of the Line",
+      "url": "https://www.grandtheftwiki.com/End_of_the_Line",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S46",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Codex Gamicus (Fandom) - Toni Cipriani",
+      "url": "https://gamicus.fandom.com/wiki/Toni_Cipriani",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S47",
+      "type": "secondary",
+      "family": "community",
+      "title": "TV Tropes - Leone Crime Family (GTA characters)",
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/GrandTheftAutoLeoneCrimeFamily",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S48",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Claude",
+      "url": "https://www.grandtheftwiki.com/Claude",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S49",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Fido (Claude's alias)",
+      "url": "https://www.grandtheftwiki.com/Fido",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S50",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki community (Fandom) - Grand Theft Auto III",
+      "url": "https://community.fandom.com/wiki/c:gta:Grand_Theft_Auto_III",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S51",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - The Exchange (GTA III)",
+      "url": "https://www.grandtheftwiki.com/The_Exchange_(GTA_III)",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S52",
+      "type": "secondary",
+      "family": "press",
+      "title": "PowerUp Gaming - Did GTA 3's developer just settle its 25-year ending debate?",
+      "url": "https://powerupgaming.co.uk/2026/10/25/did-gta-3-developer-just-settle-its-25-year-ending-debate/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S53",
+      "type": "secondary",
+      "family": "press",
+      "title": "GGRecon - 23 years later, GTA fans think they know what happened to Claude",
+      "url": "https://www.ggrecon.com/articles/23-years-later-gta-fans-think-they-know-what-happened-to-claude/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S54",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikiwand (Wikipedia mirror) - Tommy Vercetti",
+      "url": "https://wikiwand.com/en/articles/Tommy_Vercetti",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S55",
+      "type": "secondary",
+      "family": "press",
+      "title": "G2A News - All GTA protagonists ranked",
+      "url": "https://www.g2a.com/news/features/all-gta-protagonists-ranked-from-worst-to-best/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S56",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar - Grand Theft Auto: Loose ends",
+      "url": "https://www.gamesradar.com/grand-theft-auto-loose-ends/5",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S57",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 5 GTA San Andreas missions fundamental to the storyline",
+      "url": "https://www.sportskeeda.com/gta/5-gta-san-andreas-missions-fundamental-storyline",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S58",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Plot in GTA San Andreas",
+      "url": "https://www.grandtheftwiki.com/Plot_in_GTA_San_Andreas",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S59",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Characters in GTA San Andreas",
+      "url": "https://www.grandtheftwiki.com/GTA_San_Andreas_Characters",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S60",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 5 important GTA San Andreas missions that changed the storyline",
+      "url": "https://www.sportskeeda.com/gta/5-important-gta-san-andreas-missions-changed-course-storyline",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S61",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Rockstar Games Wiki (Fandom) - Grand Theft Auto: Liberty City Stories",
+      "url": "https://rockstargames.fandom.com/wiki/Grand_Theft_Auto:_Liberty_City_Stories",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S62",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Missions in GTA Liberty City Stories",
+      "url": "https://gta.wiki/w/Missions_in_GTA_Liberty_City_Stories",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S63",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Characters in GTA Liberty City Stories",
+      "url": "https://www.grandtheftwiki.com/Characters_in_GTA_Liberty_City_Stories",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S64",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Yakuza (3D Universe)",
+      "url": "https://gta.fandom.com/wiki/Yakuza_(3D_Universe)",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S65",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Giant Bomb - Grand Theft Auto: Liberty City Stories",
+      "url": "https://www.giantbomb.com/games/3030-6731/",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S66",
+      "type": "secondary",
+      "family": "community",
+      "title": "TV Tropes - Grand Theft Auto: San Andreas, tropes 0 to F",
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/GrandTheftAutoSanAndreas/Tropes0ToF",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S67",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - The Green Sabre (mission screenshots page)",
+      "url": "https://gta.fandom.com/wiki/File:TheGreenSabre-GTASA-SS12.png",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S68",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - A brief look at Ryder",
+      "url": "https://www.sportskeeda.com/gta/who-s-ryder-gta-san-andreas",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S69",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Fort Staunton",
+      "url": "https://www.grandtheftwiki.com/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S70",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Fort Staunton",
+      "url": "https://gta.wiki/w/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S71",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Bringing the House Down",
+      "url": "https://www.grandtheftwiki.com/Bringing_The_House_Down",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S72",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Fort Staunton",
+      "url": "https://gta.fandom.com/wiki/Fort_Staunton",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S73",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Getaway (GTA Advance)",
+      "url": "https://www.grandtheftwiki.com/Getaway",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S74",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Getaway (GTA Advance), with transcript",
+      "url": "https://gta.wiki/w/Getaway",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S75",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto Advance",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto_Advance",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S76",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - The Exchange (GTA III)/Script",
+      "url": "https://www.grandtheftwiki.com/The_Exchange_(GTA_III)/Script",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S77",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Farewell, My Love... (with transcript)",
+      "url": "https://gta.wiki/w/Farewell,_My_Love...",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S78",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - The Sicilian Gambit (with script)",
+      "url": "https://www.grandtheftwiki.com/The_Sicilian_Gambit",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S79",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Freedom Flies (GTA Advance)",
+      "url": "https://gta.wiki/w/Freedom_Flies",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Read as a search-result excerpt by Claude on 2026-12-01. Not checked by a human."
+    },
+    {
+      "id": "S80",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - 'Another Punch in the Gut for Organized Crime' (Liberty Tree article on 8-Ball's arrest)",
+      "url": "https://www.grandtheftwiki.com/Another_Punch_in_the_Gut_for_Organized_Crime",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Reproduces an article from Rockstar's 2001 GTA III promotional website (Liberty Tree). Read as a search-result excerpt on 2026-12-01."
+    },
+    {
+      "id": "S81",
+      "type": "secondary",
+      "family": "official",
+      "title": "Rockstar Newswire - Grand Theft Auto III: Your Questions Answered, Part One (Dec 15, 2011)",
+      "url": "https://www.rockstargames.com/newswire/article/19861/grand-theft-auto-iii-your-questions-answered-part-one-claude-dar.html",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "read_by_assistant": "2026-12-01",
+      "notes": "Original Rockstar page. Could not be opened from Claude's workspace (blocked); URL found via GameVicio. Wording known from independent reproductions (S07, S08, S52). Owner can open the link to confirm."
+    },
+    {
+      "id": "S90",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto III (2001) - story missions",
+      "locator": "GTA III: intro cutscenes through 'The Exchange'",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "notes": "Not checked in-game. Locator from wiki mission pages; confirm by watching a published playthrough."
+    },
+    {
+      "id": "S91",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto: San Andreas (2004) - story missions",
+      "locator": "San Andreas: 'In the Beginning' through 'End of the Line'; Claude in 'Wu Zi Mu' and 'Farewell, My Love...'",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "notes": "Not checked in-game. Locator from wiki mission pages; confirm by watching a published playthrough."
+    },
+    {
+      "id": "S92",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto: Liberty City Stories (2005) - story missions",
+      "locator": "Liberty City Stories: 'Home Sweet Home' through 'The Sicilian Gambit'; Ma Cipriani's missions",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "notes": "Not checked in-game. Locator from wiki mission pages; confirm by watching a published playthrough."
+    },
+    {
+      "id": "S93",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto Advance (2004) - story missions",
+      "locator": "GTA Advance: opening missions through 'Freedom Flies'",
+      "accessed": "2026-12-01",
+      "verified": false,
+      "notes": "Not checked in-game. Locator from wiki mission pages; confirm by watching a published playthrough."
+    },
+    {
+      "id": "S104",
+      "type": "primary_game",
+      "title": "GTA: Vice City Stories - opening missions at Fort Baxter and 'Brawn of the Dead'",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Locator from wiki mission pages; confirm by watching the cutscene or mission. Carried over from episode 1 (S04).",
+      "locator": "Vice City Stories, opening Fort Baxter missions; mission 'Brawn of the Dead'",
+      "family": "game"
+    },
+    {
+      "id": "S110",
+      "type": "secondary",
+      "title": "Wikipedia - Grand Theft Auto: Vice City Stories",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "URL corrected 2026-11-23 (was a malformed Wikipedia link). Not yet opened and read in full. Carried over from episode 1 (S10).",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories",
+      "family": "encyclopedia"
+    },
+    {
+      "id": "S112",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S12).",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S126",
+      "type": "secondary",
+      "title": "TV Tropes - Grand Theft Auto: Vice City Stories",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S26).",
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Videogame/GrandTheftAutoViceCityStories",
+      "family": "community"
+    },
+    {
+      "id": "S143",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Sgt. Jerry Martinez",
+      "url": "https://gta.wiki/w/Sgt._Jerry_Martinez",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S43)."
+    },
+    {
+      "id": "S165",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Victor Vance",
+      "url": "https://gta.wiki/w/Vic_Vance",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S65)."
+    },
+    {
+      "id": "S176",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - 'To Victor, the Spoils'",
+      "url": "https://www.grandtheftwiki.com/To_Victor,_the_Spoils",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S76)."
+    },
+    {
+      "id": "S177",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - 'To Victor, The Spoils'",
+      "url": "https://gtabase.com/gta-vice-city-stories/missions/to-victor-the-spoils",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S77)."
+    },
+    {
+      "id": "S194",
+      "type": "primary_game",
+      "family": "game",
+      "title": "GTA: Vice City Stories - Marty Jay Williams missions and 'To Victor, the Spoils'",
+      "locator": "Vice City Stories: Marty's missions, then 'To Victor, the Spoils' (Louise)",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "notes": "Not checked in-game. Carried over from episode 1 (S94)."
+    },
+    {
+      "id": "S166",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Victor Vance",
+      "url": "https://www.grandtheftwiki.com/Victor_Vance",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S66)."
+    },
+    {
+      "id": "S105",
+      "type": "primary_game",
+      "title": "GTA: Vice City Stories - final mission 'Last Stand' (given by Ricardo Diaz)",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Mission name confirmed by two fan wikis on 2026-11-23 (S39, S40). Not checked in-game yet. Carried over from episode 1 (S05).",
+      "locator": "Vice City Stories, final story mission 'Last Stand' (Mendez Building rooftop), unlocked by 'Over the Top'",
+      "family": "game"
+    },
+    {
+      "id": "S114",
+      "type": "secondary",
+      "title": "GTA Wiki (gta.wiki) - Mendez Cartel",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S14).",
+      "url": "https://gta.wiki/w/Mendez_Brothers",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S127",
+      "type": "secondary",
+      "title": "Digit - GTA recap: Vice City Stories and Vice City",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S27).",
+      "url": "https://www.digit.in/features/gaming/gta-recap-1-vice-city-stories-and-vice-city.html",
+      "family": "press"
+    },
+    {
+      "id": "S173",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Louise Cassidy-Williams",
+      "url": "https://gta.wiki/w/Louise",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S73)."
+    },
+    {
+      "id": "S174",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - Victor Vance",
+      "url": "https://www.gtabase.com/gta-vice-city-stories/characters/victor-vance",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S74)."
+    },
+    {
+      "id": "S175",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - Top 5 characters in GTA Vice City Stories",
+      "url": "https://sportskeeda.com/gta/top-5-characters-gta-vice-city-stories-ranked",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S75)."
+    },
+    {
+      "id": "S139",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - VCS mission 'Last Stand'",
+      "url": "https://gtabase.com/gta-vice-city-stories/missions/last-stand",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S39)."
+    },
+    {
+      "id": "S140",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - 'Last Stand'",
+      "url": "https://www.grandtheftwiki.com/Last_Stand",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S40)."
+    },
+    {
+      "id": "S204",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Lance Vance",
+      "url": "https://www.grandtheftwiki.com/Lance_T_Vance",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 8 verification pass). Carried over from episode 1 (S104)."
+    },
+    {
+      "id": "S202",
+      "type": "secondary",
+      "family": "press",
+      "title": "Digit - GTA Recap #1: Vice City Stories and Vice City",
+      "url": "https://www.digit.in/features/gaming/gta-recap-1-vice-city-stories-and-vice-city.html/amp/",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 8 verification pass). Carried over from episode 1 (S102)."
+    },
+    {
+      "id": "S203",
+      "type": "secondary",
+      "family": "press",
+      "title": "SVG - The endings of every GTA game explained",
+      "url": "https://svg.com/374435/the-endings-of-every-gta-game-explained",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 8 verification pass). Carried over from episode 1 (S103)."
+    },
+    {
+      "id": "S101",
+      "type": "primary_game",
+      "title": "GTA: Vice City - opening cutscene (the docks drug deal)",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Locator from wiki mission pages; confirm by watching the cutscene or mission. Carried over from episode 1 (S01).",
+      "locator": "Vice City, game opening: Introduction cutscene and drug deal at the docks",
+      "family": "game"
+    },
+    {
+      "id": "S111",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Vice City",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S11).",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S109",
+      "type": "secondary",
+      "title": "Wikipedia - Tommy Vercetti",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S09).",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Vercetti",
+      "family": "encyclopedia"
+    },
+    {
+      "id": "S116",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Forelli Mafia Family",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S16).",
+      "url": "https://gta.fandom.com/wiki/Forelli_Mafia-Family",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S129",
+      "type": "secondary",
+      "title": "Grand Theft Wiki - 'Keep Your Friends Close...' mission script",
+      "url": "https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S29).",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S102",
+      "type": "primary_game",
+      "title": "GTA: Vice City - mission 'Rub Out'",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Locator from wiki mission pages; confirm by watching the cutscene or mission. Carried over from episode 1 (S02).",
+      "locator": "Vice City, story mission 'Rub Out' (Diaz's mansion, Starfish Island)",
+      "family": "game"
+    },
+    {
+      "id": "S113",
+      "type": "secondary",
+      "title": "GTA Wiki (gta.wiki) - Rub Out",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S13).",
+      "url": "https://gta.wiki/w/Rub_Out",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S157",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Alex Shrub",
+      "url": "https://gta.wiki/w/Alex_Shrub",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S57)."
+    },
+    {
+      "id": "S158",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Missions in GTA Vice City",
+      "url": "https://gta.wiki/w/Missions_in_GTA_Vice_City",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S58)."
+    },
+    {
+      "id": "S159",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 5 awesome GTA moments of Tommy Vercetti",
+      "url": "https://www.sportskeeda.com/gta/5-awesome-gta-moments-tommy-vercetti",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S59)."
+    },
+    {
+      "id": "S169",
+      "type": "primary_game",
+      "family": "game",
+      "title": "GTA: Vice City - asset and side missions",
+      "locator": "'Martha's Mug Shot' (film studio), 'Spilling the Beans' and 'Hit the Courier' (Print Works), 'Four Iron' and 'Demolition Man' (Avery)",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "notes": "Not checked in-game. Mission names from wiki lists. Carried over from episode 1 (S69)."
+    },
+    {
+      "id": "S160",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Print Works",
+      "url": "https://www.grandtheftwiki.com/Printworks",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S60)."
+    },
+    {
+      "id": "S161",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - 'Hit the Courier' / 'Spilling the Beans'",
+      "url": "https://gta.wiki/w/Hit_the_Courier",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S61)."
+    },
+    {
+      "id": "S103",
+      "type": "primary_game",
+      "title": "GTA: Vice City - final mission 'Keep Your Friends Close...'",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Locator from wiki mission pages; confirm by watching the cutscene or mission. Carried over from episode 1 (S03).",
+      "locator": "Vice City, final story mission 'Keep Your Friends Close...' (Vercetti Estate)",
+      "family": "game"
+    },
+    {
+      "id": "S198",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - 'Keep Your Friends Close...' transcript",
+      "url": "https://gta.wiki/w/Keep_Your_Friends_Close.../Transcript",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 8 verification pass). Carried over from episode 1 (S98)."
+    },
+    {
+      "id": "S168",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Grand Theft Auto: Vice City",
+      "url": "https://gta.wiki/w/GTA:_Vice_City",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S68)."
+    },
+    {
+      "id": "S123",
+      "type": "secondary",
+      "title": "Wikiwand (Wikipedia) - Grand Theft Auto VI",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S23).",
+      "url": "https://wikiwand.com/en/articles/Grand_Theft_Auto_VI",
+      "family": "encyclopedia"
+    },
+    {
+      "id": "S155",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto (1997 game)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S55)."
+    },
+    {
+      "id": "S156",
+      "type": "secondary",
+      "family": "press",
+      "title": "Giant Bomb - Vice City (location)",
+      "url": "https://www.giantbomb.com/vice-city/3035-16/",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S56)."
+    },
+    {
+      "id": "S154",
+      "type": "official",
+      "family": "official",
+      "title": "Rockstar Games - Grand Theft Auto VI official site (People & Places)",
+      "url": "https://www.rockstargames.com/VI",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S54)."
+    },
+    {
+      "id": "S171",
+      "type": "secondary",
+      "family": "press",
+      "title": "iTechPost - GTA VI has its own universe (HD Universe continuity)",
+      "url": "https://www.itechpost.com/articles/237106/20260823/gta-vi-has-its-own-universe-what-hd-universe-continuity-means-its-timeline.htm",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S71)."
+    },
+    {
+      "id": "S172",
+      "type": "secondary",
+      "family": "press",
+      "title": "GTA Intel - HD Universe vs 3D Universe, explained",
+      "url": "https://gtaintel.com/news/hd-universe-vs-3d-universe-explained",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S72)."
+    },
+    {
+      "id": "S128",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Diego Mendez",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S28).",
+      "url": "https://gta.fandom.com/wiki/Diego_Mendez",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S146",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Mendez Building (Mendez Foundation)",
+      "url": "https://www.grandtheftwiki.com/Mendez_Compound",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S46)."
+    },
+    {
+      "id": "S141",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Bryan Forbes",
+      "url": "https://gta.wiki/w/Bryan_Forbes",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as search-result excerpts (page and a revision dated Oct 14, 2026). Carried over from episode 1 (S41)."
+    },
+    {
+      "id": "S142",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - Bryan Forbes",
+      "url": "https://gtabase.com/gta-vice-city-stories/characters/bryan-forbes",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "read_by_assistant": "2026-11-23",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S42)."
+    },
+    {
+      "id": "S145",
+      "type": "primary_game",
+      "family": "game",
+      "title": "GTA: Vice City Stories - Bryan Forbes missions and 'The Mugshot Longshot'",
+      "locator": "Vice City Stories: Forbes missions 'The Audition' to 'The Bum Deal'; Mendez mission 'The Mugshot Longshot'",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Mission names from wiki lists. Carried over from episode 1 (S45)."
+    },
+    {
+      "id": "S130",
+      "type": "secondary",
+      "title": "GTA Wiki (gta.wiki) - Avery Carrington",
+      "url": "https://gta.wiki/w/Avery_Carrington",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S30).",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S131",
+      "type": "secondary",
+      "title": "GTA Wiki (gta.wiki) - Cuban-Haitian Gang War",
+      "url": "https://gta.wiki/w/Cuban-Haitian_Gang_War",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S31).",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S133",
+      "type": "secondary",
+      "title": "Grand Theft Wiki - Missions in GTA Vice City",
+      "url": "https://www.grandtheftwiki.com/GTA_Vice_City_Missions",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S33).",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S136",
+      "type": "primary_game",
+      "title": "GTA: Vice City - Avery Carrington mission 'Two Bit Hit'",
+      "locator": "Vice City mission 'Two Bit Hit' (Avery's briefing at his construction site)",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Mission name unconfirmed. Carried over from episode 1 (S36).",
+      "family": "game"
+    },
+    {
+      "id": "S148",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - 'Two Bit Hit'",
+      "url": "https://www.grandtheftwiki.com/Two_Bit_Hit",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S48)."
+    },
+    {
+      "id": "S149",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - 'Two Bit Hit'",
+      "url": "https://www.gtabase.com/gta-vice-city/missions/two-bit-hit",
+      "accessed": "2026-11-24",
+      "verified": false,
+      "read_by_assistant": "2026-11-24",
+      "notes": "Read as a search-result excerpt. Carried over from episode 1 (S49)."
+    },
+    {
+      "id": "S185",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - El Banco Corrupto Grande",
+      "url": "https://www.grandtheftwiki.com/El_Banco_Corrupto_Grande",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S85)."
+    },
+    {
+      "id": "S186",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - 'The Job'",
+      "url": "https://gta.fandom.com/wiki/The_Job",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S86)."
+    },
+    {
+      "id": "S187",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - A brief history of heists in the GTA series",
+      "url": "https://www.sportskeeda.com/gta/a-brief-history-heists-gta-series",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S87)."
+    },
+    {
+      "id": "S195",
+      "type": "primary_game",
+      "family": "game",
+      "title": "GTA: Vice City - opening and 'The Job' (Malibu Club)",
+      "locator": "Vice City: opening cutscene (airport, Rosenberg); Malibu Club mission 'The Job'",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "notes": "Not checked in-game. Carried over from episode 1 (S95)."
+    },
+    {
+      "id": "S180",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Tommy Vercetti",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Vercetti",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S80)."
+    },
+    {
+      "id": "S197",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - 'In The Beginning...' walkthrough",
+      "url": "https://gta.wiki/w/In_The_Beginning.../Walkthrough",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (two revisions). Carried over from episode 1 (S97)."
+    },
+    {
+      "id": "S201",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "Grand Theft Wiki - Introduction (GTA VC)/Script",
+      "url": "https://www.grandtheftwiki.com/Introduction_%28GTA_VC%29/Script",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 8 verification pass). Carried over from episode 1 (S101)."
+    },
+    {
+      "id": "S188",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - Donald Love (GTA Vice City)",
+      "url": "https://www.gtabase.com/gta-vice-city/characters/donald-love",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S88)."
+    },
+    {
+      "id": "S189",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Donald Love",
+      "url": "https://gta.wiki/w/Donald_Love",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S89)."
+    },
+    {
+      "id": "S190",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "WikiGTA - Donald Love",
+      "url": "https://en.m.wikigta.org/wiki/Donald_Love",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S90)."
+    },
+    {
+      "id": "S191",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - Donald Love (GTA 3)",
+      "url": "https://www.gtabase.com/gta-3/characters/donald-love",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S91)."
+    },
+    {
+      "id": "S193",
+      "type": "secondary",
+      "family": "press",
+      "title": "WhatCulture - 10 most compelling backstories of GTA characters",
+      "url": "https://whatculture.com/gaming/10-most-compelling-backstories-of-gta-characters?page=4",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S93)."
+    },
+    {
+      "id": "S196",
+      "type": "primary_game",
+      "family": "game",
+      "title": "GTA III - Donald Love's missions",
+      "locator": "Grand Theft Auto III (2001): Donald Love missions",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "notes": "Not checked in-game. Carried over from episode 1 (S96)."
+    },
+    {
+      "id": "S192",
+      "type": "secondary",
+      "family": "press",
+      "title": "Giant Bomb - Donald Love",
+      "url": "https://giantbomb.com/wiki/Characters/Donald_Love",
+      "accessed": "2026-11-25",
+      "verified": false,
+      "read_by_assistant": "2026-11-25",
+      "notes": "Read as a search-result excerpt (review 7 expansion pass). Carried over from episode 1 (S92)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "Rockstar North officially calls the world of the second-generation GTA games the 3D Universe; its protagonists are Claude, Tommy Vercetti, Carl Johnson, Mike, Toni Cipriani and Victor Vance.",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtavc",
+        "gtasa",
+        "gta-advance",
+        "gtalcs",
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "The 3D Universe is the official name given by Rockstar North via the Rockstar Games Newswire ... Its protagonists are Claude, Tommy Vercetti, Carl Johnson, Mike, Toni Cipriani and Victor Vance.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Protagonist list: Grand Theft Auto III Claude; Vice City Tommy Vercetti; San Andreas Carl Johnson; Advance Mike; Liberty City Stories Toni Cipriani; Vice City Stories Victor Vance.",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "The 3D era began with Grand Theft Auto III and ended with Vice City Stories; the HD Universe is a separate continuity.",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S04",
+        "S01"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "The 3D era ... started with GTA 3 and ended with Vice City Stories. While the HD Universe is within a separate continuity, all games within the 3D era share the same characters.",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Story years: Vice City Stories 1984, Vice City 1986, San Andreas 1992, Liberty City Stories 1998, GTA Advance 2000, GTA III 2001.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs",
+        "gtavc",
+        "gtasa",
+        "gtalcs",
+        "gta-advance",
+        "gta3"
+      ],
+      "source_ids": [
+        "S36",
+        "S15",
+        "S28",
+        "S23",
+        "S91",
+        "S92",
+        "S93",
+        "S90"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S36",
+          "status": "matched",
+          "passage": "1984 - GTA: Vice City Stories; 1986 - GTA: Vice City; 1992 - GTA: San Andreas; 1998 - GTA: Liberty City Stories; 2000 - GTA Advance; 2001 - Grand Theft Auto III",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "GTA 3 took place in 2001. GTA Vice City took place in 1986. GTA San Andreas took place in 1992.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "The game is set in 2000 within Liberty City.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "The single-player story, set in 1998, follows mobster Toni Cipriani.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "In 1992, after five years in Liberty City, Carl 'CJ' Johnson returns to Los Santos after his brother Sweet tells him their mother has been killed in a drive-by.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S17",
+        "S18",
+        "S39",
+        "S91"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "In 1992, Carl gets a call from his brother Sweet ... Sweet informs him of the death of their mother, and Carl returns to San Andreas to attend the funeral.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "In 1992, after five years in Liberty City, gangster Carl \"CJ\" Johnson returns to Los Santos following his mother's murder.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "On his return, corrupt C.R.A.S.H. officers led by Frank Tenpenny pick CJ up, take his money and make it clear they are watching him.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S37",
+        "S38",
+        "S91"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "returns to Los Santos, only to be confronted by members of C.R.A.S.H., consisting of officers Frank Tenpenny, Eddie Pulaski and Jimmy Hernandez.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S38",
+          "status": "matched",
+          "passage": "Tenpenny and Pulasky 'offered' CJ a ride to intimidate him. They made it clear that they were watching him, and stole his cash.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "CJ finds fellow gang members dead and rival gangs dominating the city.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S39",
+        "S18",
+        "S91"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S39",
+          "status": "matched",
+          "passage": "returns to the city of Los Santos ... to find numerous fellow gang-members dead and enemy gangs having dominance of the city.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "Two of CJ's oldest friends, Big Smoke and Ryder, have betrayed the Grove Street Families to side with Tenpenny and the Ballas.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S40",
+        "S41",
+        "S42",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S40",
+          "status": "matched",
+          "passage": "Tenpenny, along with Big Smoke, Ryder, and Ballas conspired to kill CJ's older brother Sweet so that Big Smoke could control Grove Street.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S41",
+          "status": "matched",
+          "passage": "This mission made it clear to CJ that Ryder had betrayed the Grove Street Families.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "text": "After that betrayal CJ is exiled from Los Santos and works across the rest of San Andreas.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S43",
+        "S18",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S43",
+          "status": "matched",
+          "passage": "Shortly after being exiled from Los Santos ...",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "three major metropolitan cities: Los Santos, San Fierro, and Las Venturas.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "text": "Outside Los Santos, CJ's rise runs through San Fierro and Las Venturas, including a casino heist with the Triads.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S37",
+        "S18",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "After CJ and the Triads pull the heist, Carl flies back to Los Santos",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "three major metropolitan cities: Los Santos, San Fierro, and Las Venturas",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In 1992 Claude is a street racer who owns a garage in San Fierro; CJ beats him in a race and wins the garage, and Catalina leaves CJ to go east with Claude.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa",
+        "gta3"
+      ],
+      "source_ids": [
+        "S06",
+        "S15",
+        "S16",
+        "S05",
+        "S77",
+        "S91",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "In 1992, Claude meets Catalina, a psychotic bank robber who decides to abandon Carl Johnson so she can move to the east coast with Claude.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "He owned the Doherty Garage back in 1992, before losing it to CJ in a race.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "Wu Zi Mu - (Carl Johnson partakes in a race with Claude); Farewell, My Love... - (Carl and Claude race again, and Claude leaves with his new g[irlfriend])",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S77",
+          "status": "matched",
+          "passage": "Catalina: It's too late. I don't love you no more. I love another, OK?",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "text": "Before the final mission, the Grove Street Families must win back gang territory in Los Santos.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S44",
+        "S45",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S44",
+          "status": "matched",
+          "passage": "Before the final mission can be triggered, the Grove Street Families must control the majority of gang territory in the city.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S45",
+          "status": "matched",
+          "passage": "This phone call is achieved right after atleast 35% gang territory has been acquired by the Grove Street Families in Los Santos.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C38",
+      "text": "Los Santos riots after Tenpenny is acquitted.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S21",
+        "S18",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "the riots started because of the acquittal of Frank Tenpenny during 'Riot.'",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In the final mission CJ kills Big Smoke; Tenpenny flees in a fire truck, crashes off a bridge over Grove Street and dies, and the riots end.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S19",
+        "S18",
+        "S21",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "He drives off in a fire truck, followed by CJ and Sweet, but eventually loses control and crashes over the side of a bridge overlooking Grove Street. CJ and his friends watch as Tenpenny dies of his injuries, ending the riot.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "In the final mission of the game, Carl Johnson takes down Big Smoke ... Due to his death, justice is seen to be done and the riots subside.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "Big Smoke's last words: 'When I'm gone, everyone's gonna remember my name, BIG SMOKE!'",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S20",
+        "S19",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "Big Smoke: ... When I'm gone, everyone's gonna remember my name, BIG SMOKE!",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "With his dying breath, Smoke claims that \"everyone will remember his name\"",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "After the credits CJ is back on Grove Street; Rockstar has not returned to him since, and his later life is unknown.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S19",
+        "S22",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "Following the closing cutscene and credits, Carl is back on Grove Street.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "After this, the credits roll, and after that, not much is known about the whereabouts of CJ.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In 1998 Toni Cipriani returns to Liberty City after four years abroad, laying low after killing a made man for the Leone family.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S23",
+        "S25",
+        "S24",
+        "S92"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "In 1998, Leone mobster Antonio \"Toni\" Cipriani returns to Liberty City after a four-year absence, having been forced to live abroad following his murder of a rival made man for the Leone family.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S25",
+          "status": "matched",
+          "passage": "He returns to Liberty City in 1998, after four years of living abroad following a murder he commited.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "Toni returns to a war between the Leone, Sindacco and Forelli families, which Sicilian Mafia underboss Massimo Torini has been orchestrating.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S23",
+        "S26",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "Toni later uncovers evidence that Sicilian Mafia underboss Massimo Torini is orchestrating plans for minor gangs to take control of the Leones' territory, whilst they're engaged in a war with the Sindacco and Forelli families.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S26",
+          "status": "matched",
+          "passage": "Salvatore and Toni later kidnap Mayor Hole's assistant ... the Sicilian Mafia controlled both Franco Forelli and the Forelli Family, wanting a war between the mob families",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "Toni kills Paulie Sindacco; when Torini kidnaps Mayor O'Donovan, Toni kills Torini at Portland Rock. The Leones become the city's dominant Mafia family and Toni becomes a capo.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S26",
+        "S24",
+        "S25",
+        "S78",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S26",
+          "status": "matched",
+          "passage": "Toni kills Paulie before he can escape by sea ... Salvatore and Toni chase Torini to Portland Rock where Toni slays Torini, ending the crisis.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "As a result, the Leone Family becomes the dominant Mafia organization in Liberty City, and Toni earns Salvatore's trust and respect, becoming a Capo within the family.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S25",
+          "status": "matched",
+          "passage": "the Leone Family becomes the dominant Mafia in Liberty City, Toni becoming a Capo in the family.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S78",
+          "status": "matched",
+          "passage": "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "In GTA III (2001) Toni is still a Leone capo, older and heavier, and gives work to Claude; at the end of GTA III the Leone family's fate is unknown.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S27",
+        "S46",
+        "S47",
+        "S03",
+        "S90",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S27",
+          "status": "matched",
+          "passage": "Main Affiliations ... Claude (2001) ... Status Alive",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S46",
+          "status": "matched",
+          "passage": "By GTA III, Toni is fatter and has aged considerably in the three years that have passed.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S47",
+          "status": "matched",
+          "passage": "At the end of GTA III, the Leones' final fate is completely unknown.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Appearing first as a high-level member of the Leone Crime Family in GTA III",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "GTA Advance, a top-down Game Boy Advance game, is set in Liberty City in 2000, a year before GTA III, and is part of the 3D-universe canon.",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S28",
+        "S30"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "despite this, it is part of the series' \"3D universe\" canon, sharing continuity with the three-dimensional games of the franchise ... The game is set in 2000 within Liberty City",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "Platform(s): Game Boy Advance ... Date takes place: 2000 | Location: Liberty City",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "Mike and his partner Vinnie have saved enough to leave Liberty City; Vinnie talks him into a few more jobs, then apparently dies, and Mike works for the city's criminals hunting his killer.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S28",
+        "S29",
+        "S31",
+        "S93"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "At the beginning of the game, Mike and Vinnie have earned enough money to leave Liberty City",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "Vinnie convinces Mike to do work for the ... in his quest to avenge the supposed death of his partner, Vinnie",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "The game then centers on Mike's quest to seek out those who have killed Vinnie, working for multiple Liberty City underworld bosses for clues.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "Vinnie faked his death to leave with all their money and killed Jonnie and Cisco to hide the truth; Mike kills Vinnie and escapes Liberty City on Cisco's private jet.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S29",
+        "S30",
+        "S31",
+        "S16",
+        "S79",
+        "S93"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "Vinnie explains that he faked his death to leave Liberty City with all their money, but ended up following Mike and killing Jonnie and Cisco ... He heads to the airport and finds Cisco's private jet",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "Mike is able to leave behind the criminal life and start over, but he had to kill his mentor to do it.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "allied with Cisco, the leader of the Columbian Cartel",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S79",
+          "status": "matched",
+          "passage": "Mike leaves Liberty City, and remembers his friends, the bar-tender Jonnie, and Cisco, both killed, and 8-Ball, who was arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "In GTA Advance 8-Ball is injured and arrested; GTA III opens with 8-Ball in the prison convoy with Claude, both hands bandaged after an arrest.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance",
+        "gta3"
+      ],
+      "source_ids": [
+        "S30",
+        "S32",
+        "S12",
+        "S13",
+        "S79",
+        "S80",
+        "S93",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "Vinnie's betrayal results in Jonnie and Cisco getting killed and 8-Ball getting injured and arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S32",
+          "status": "matched",
+          "passage": "8-Ball, was arrested in a police raid following Mike's flight from Pike Creek.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "two other inmates: 8-Ball, following an arrest which left both his hands fully bandaged",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S79",
+          "status": "matched",
+          "passage": "8-Ball, who was arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S80",
+          "status": "matched",
+          "passage": "In a short struggle, the criminal's hands were badly damaged when a policeman accidentally poured hot fat on them. He appeared in court with both hands wrapped in bandages.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "Mike and GTA Advance are never directly referenced in later games.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S31",
+        "S29",
+        "S93"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "The game has by large been ignored by the official developers, and is never directly referenced in subsequent games in the series.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C39",
+      "text": "Claude does not speak in any of his appearances.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S48",
+        "S56",
+        "S90",
+        "S91"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S48",
+          "status": "matched",
+          "passage": "There is no voice actor for Claude, as he does not speak in either of his appearances.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S56",
+          "status": "matched",
+          "passage": "poke harmless fun at his inability to speak (with Carl at one point referring to him as \"a snake without a tongue\")",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C40",
+      "text": "After leaving San Andreas in 1992, Claude and Catalina spend years robbing banks across the country, mostly around Texas and New Mexico, before returning to Liberty City in 2001.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S49",
+        "S05",
+        "S90",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S49",
+          "status": "matched",
+          "passage": "they depart to engage in a series of robberies across the USA, most of their time was spent around Texas and New Mexico. In October 2001, Claude and Catalina return to Liberty City.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "their destination by October 2001.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "GTA III opens with Claude and Catalina robbing a bank in Liberty City; Catalina shoots Claude and leaves him to be arrested.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S06",
+        "S05",
+        "S11",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "After a bank robbery, Catalina shoots Claude and leaves him to be arrested by the police.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "At the start of the game, Claude and Catalina robbed a bank in Liberty City.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "Claude's prison convoy is ambushed by the Colombian Cartel on the Callahan Bridge; a bomb wrecks the bridge and Claude escapes with 8-Ball.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S12",
+        "S13",
+        "S14",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "While crossing the Callahan Bridge from Staunton to Portland, the convoy is ambushed by the Colombian Cartel ... giving Claude and 8-Ball a chance to escape. However, the Cartel place a bomb on the bridge which detonates, destroying the bridge.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "the player, along with a explosives expert known as 8-Ball, are set free.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "8-Ball introduces Claude to the Leone family; Salvatore Leone later turns on him and Maria saves him; Claude joins Asuka Kasen's Yakuza and kills Salvatore.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S11",
+        "S10",
+        "S50",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "During his escape, Claude befriends explosives expert and fellow convict 8-Ball, who shelters Claude and introduces him to the Leone Mafia family for work.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Claude is targeted for assassination by his own boss, the elderly Don Salvatore Leone ... Claude is unexpectedly rescued by Maria Latore",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S50",
+          "status": "matched",
+          "passage": "Asuka wants Claude to prove that his ties with Leone's are completely broken by assassinating Salvatore",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C41",
+      "text": "Catalina and Miguel turn out to be leading the Colombian Cartel.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S50",
+        "S14",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S50",
+          "status": "matched",
+          "passage": "Claude follows Curly Bob and finds out that Catalina and Miguel are now leaders of the Cartel.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "In 'The Exchange' Catalina holds Maria for $500,000; Claude destroys Catalina's helicopter, killing her, and rescues Maria; as they walk away Maria keeps talking until a gunshot is heard and the game ends.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S51",
+        "S76",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Claude seemingly kills Catalina, rescues Maria ... gunshots are heard, Maria's voice is silenced, and the game ends. It is left ambiguous",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Claude escapes, rescues Maria, and destroys the helicopter Catalina attempts to flee in, killing her.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S51",
+          "status": "matched",
+          "passage": "She now wants Claude to bring $500,000 to the Cartel mansion",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S76",
+          "status": "matched",
+          "passage": "Maria: I broke a nail, and my hair is ruined! You can believe that? This one cost me fifty dolla... *gunshot*",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "In a 2011 Newswire Q&A, Rockstar said of Claude: 'He certainly isn't dead. What else became of him, we don't know.'",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S07",
+        "S08",
+        "S53",
+        "S81"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Is he dead in the GTAIII canon or he alive? Rockstar says:He certainly isn't dead. What else became of him, we don't know.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "\"He certainly isn't dead. What else became of him, we don't know.\"",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S53",
+          "status": "matched",
+          "passage": "a 2011 Rockstar Newswire confirmed, \"He certainly isn't dead. What else became of him, we don't know.\"",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "Asked in 2011 whether Claude shot Maria, Rockstar answered: 'Some think he did, and some think he didn't.'",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S07",
+        "S08",
+        "S52",
+        "S81"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "At the end of Grand theft Auto 3, did Claude actually shoot Maria? Rockstar says:We're not sure about this. Some think he did, and some think he didn't.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S52",
+          "status": "matched",
+          "passage": "Rockstar again declined to settle it: \"Some think he did, and some think he didn't.\"",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Little is known about Tommy's life after 1986, and the games never return to him.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S54",
+        "S35",
+        "S34",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S54",
+          "status": "matched",
+          "passage": "Not much is known about Tommy's life after 1986 other than his partnership with Ken being short-lived.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S35",
+          "status": "matched",
+          "passage": "Thus nobody knows his later fate.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "not much is known about Tommy Vercetti's experiences post-\"GTA: Vice City.\"",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C43",
+      "text": "The drive-by that killed CJ's mother was aimed at Sweet, and the getaway car was a green Sabre.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S58",
+        "S40",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S58",
+          "status": "matched",
+          "passage": "They decided to do a drive-by shooting on the Johnson House, and they used a green Sabre for the getaway. However, Sweet survived, with Beverly being caught in the cross fire instead.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S40",
+          "status": "matched",
+          "passage": "conspired to kill CJ's older brother Sweet ... the killers were off target and killed CJ's mother instead.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C44",
+      "text": "In 'The Green Sabre' CJ finds the car with Big Smoke and Ryder alongside Tenpenny, and Sweet is ambushed and arrested.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S57",
+        "S66",
+        "S67",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S57",
+          "status": "matched",
+          "passage": "CJ sees the Green Sabre and is able to put the pieces together on who is responsible for killing his mother. Unfortunately for CJ, his brother is ambushed",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S66",
+          "status": "matched",
+          "passage": "\"The Green Sabre\". Smoke and Ryder are soon revealed to have sold the Families out to Tenpenny and the Ballas.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S67",
+          "status": "matched",
+          "passage": "Surrounded by the LSPD, CJ is forced to surrender.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C45",
+      "text": "Undercover government agent Mike Toreno gets Sweet released from prison in return for CJ's work.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S59",
+        "S60",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S59",
+          "status": "matched",
+          "passage": "He is arrested by the police, before being released after undercover government agent Michael \"Mike\" Toreno arranged for his release in return for a favour from Carl.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S60",
+          "status": "matched",
+          "passage": "This mission in GTA San Andreas saw Sweet ultimately getting released and the two brothers being reunited again.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "text": "CJ corners Ryder at Pier 69 in San Fierro and kills him.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtasa"
+      ],
+      "source_ids": [
+        "S41",
+        "S68",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S41",
+          "status": "matched",
+          "passage": "After killing T-Bone and countless goons, CJ kills Ryder who tries to flee.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S68",
+          "status": "matched",
+          "passage": "CJ eventually cornered Ryder at Pier 69, who tries to flee the scene.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C47",
+      "text": "Toni's mother, unimpressed with him, puts a hit on her own son; it is called off once he is made.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S61",
+        "S62",
+        "S92"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S61",
+          "status": "matched",
+          "passage": "Ma is still not impressed and calls a hit on Toni ... Toni becomes a made man in the Leones having Ma call that hit off Toni.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S62",
+          "status": "matched",
+          "passage": "A disappointed Ma informs Toni that she's put a hit on Toni ... Making Toni ... Ma's Hitmen cease attempting to kill Toni",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C48",
+      "text": "On Salvatore's orders Toni kills the Forelli-controlled mayor and campaigns for Donald Love, who loses to Miles O'Donovan; the new mayor has Salvatore arrested, and Toni keeps working for him in prison, posing as his lawyer.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S23",
+        "S24",
+        "S63",
+        "S65",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "Toni soon finds himself entrusted with killing the city's mayor, controlled by the Forellis, and assisting media mogul Donald Love into becoming his replacement.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "Love loses the race due to his connections to organized crime ... O'Donovan promptly has Salvatore arrested ... Toni remains loyal to his boss and continues to accept jobs from him in prison, where he poses as Salvatore's lawyer.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S65",
+          "status": "matched",
+          "passage": "Donald loses the election and goes bankrupt as a result. After Donald loses the election Salvatore is arrested.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C49",
+      "text": "After the rescue, Salvatore makes Mayor O'Donovan grant the Leone family protection.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S23",
+        "S63",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "In return, Salvatore demands that O'Donovan grant his family protection, which he reluctantly accepts to do.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S63",
+          "status": "matched",
+          "passage": "O'Donovan is kidnapped by the Sicilian Mafia but is rescued by Salvatore and Toni, with O'Donovan then under the thumb of Salvatore.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "text": "Donald Love has Claude kill Yakuza co-leader Kenji Kasen while posing as the Cartel, to start a Yakuza-Cartel war that drives down property prices.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S11",
+        "S10",
+        "S14",
+        "S64",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Donald hires Claude to assassinate Kenji under the guise of a Cartel attack to start a gang war that will allow Donald to obtain construction sites for his businesses.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "Love asks Claude to get a Cartel gang car and assassinate Kenji Kasen, in hopes the Yakuza will blame the Cartel and start a bloody turf war that will drive down real-estate prices.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S64",
+          "status": "matched",
+          "passage": "Claude then begins to work for Donald Love, who has Claude kill Kenji while disguised as a Cartel member to start a gang war which would drive down property prices.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C52",
+      "text": "GTA III characters including 8-Ball and Asuka Kasen reappear in GTA Advance.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance",
+        "gta3"
+      ],
+      "source_ids": [
+        "S30",
+        "S64",
+        "S93",
+        "S90"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "some of the GTA III characters re-appearing in the game, including bomb-shop owner 8-Ball and the Yakuza co-leader Asuka Kasen.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S64",
+          "status": "matched",
+          "passage": "The Yakuza ... appears in Grand Theft Auto III, Grand Theft Auto Advance and Grand Theft Auto: Liberty City Stories.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C53",
+      "text": "By 1992 Tommy has sent Ken Rosenberg to rehab in San Andreas and will not take his calls.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S35",
+        "S33",
+        "S34",
+        "S91"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S35",
+          "status": "matched",
+          "passage": "Tommy eventually sends Ken into rehab at the Fort Carson Medical Center in Fort Carson, San Andreas, later refusing to answer his telephone calls.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "\"The Introduction\" in which we see lawyer Ken Rosenberg trying to call Tommy via a payphone.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C54",
+      "text": "On Donald Love's orders, Toni drives a van of 8-Ball's explosives into old subway tunnels under Fort Staunton, and the district on Staunton Island is largely destroyed.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S69",
+        "S70",
+        "S71",
+        "S23",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S69",
+          "status": "matched",
+          "passage": "Fort Staunton was destroyed by Toni Cipriani in GTA Liberty City Stories, after he placed several explosives in an abandoned subway line connected to an unfinished section of the Porter Tunnel. Many buildings, including the opera house, were destroyed. Donald Love, who secretly gave Cipriani the orders",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S71",
+          "status": "matched",
+          "passage": "Toni returns to 8-Ball who has all the explosives ready. Donald Love phones 8-Ball and informs Toni that the weakest points under Fort Staunton is the new Porter Tunnel development and the old subway tunnels.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "Fort Staunton, initially a 'Little Italy' district in the game, until events later in the storyline lead to it being mostly destroyed and becoming a construction site by 2001.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C55",
+      "text": "In GTA III (2001), Fort Staunton is a construction site for the Staunton Plaza redevelopment, run by Panlantic Construction, a front for the Colombian Cartel, which controls the area.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3",
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S72",
+        "S69",
+        "S23",
+        "S90",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S72",
+          "status": "matched",
+          "passage": "the Panlantic Construction Company eventually moved in to redevelop Fort Staunton, clearing away nearly all remnants of the district to start the construction of Staunton Plaza ... By this time, the Colombian Cartel has full control of the Fort Staunton area.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S69",
+          "status": "matched",
+          "passage": "In GTA III, set in 2001, the area is in the process of demolition of old buildings and large-scale redevelopment with the construction of Staunton Plaza",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C56",
+      "text": "When Mike arrives to meet Vinnie before they leave the city, Vinnie's car explodes.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta-advance"
+      ],
+      "source_ids": [
+        "S73",
+        "S74",
+        "S75",
+        "S93"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S73",
+          "status": "matched",
+          "passage": "Vinnie's car explode shortly after Mike arrived.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S74",
+          "status": "matched",
+          "passage": "OH MY GOD! VINNIE! NOOOOOOOOOOO!!! Mike witnesses Vinnie's death",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S75",
+          "status": "matched",
+          "passage": "During one of these missions, Vinnie is apparently killed in a car bomb, taking his and Mike's money with him.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S93",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C57",
+      "text": "In an October 2026 interview with MattJ155, GTA III's former technical director Obbe Vermeij said: 'Yeah, he kills her obviously. That's the joke.' Rockstar has not confirmed it.",
+      "status": "real_world_fact",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "source_ids": [
+        "S52"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S52",
+          "status": "matched",
+          "passage": "Speaking to MattJ155 in an interview marking GTA 3's 25th anniversary, Obbe Vermeij was unequivocal ... 'Yeah, he kills her obviously. That's the joke,' he said.",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C58",
+      "text": "At Portland Rock, Torini flees to a helicopter and Toni destroys it, killing him.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S78",
+        "S63",
+        "S92"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S78",
+          "status": "matched",
+          "passage": "Torini escapes to a helicopter with Toni eventually destroying the helicopter, thus killing Torini in the process.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S63",
+          "status": "matched",
+          "passage": "Torini is killed by Salvatore and Toni after attempting to take the mayor hostage.",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "Every one of the six is betrayed by someone close: Martinez frames Vic, Lance turns on Tommy, Big Smoke and Ryder turn on CJ, Toni's mother puts a hit on him, Vinnie fakes his death on Mike, and Catalina shoots Claude.",
+      "status": "interpretation",
+      "continuity": "3D",
+      "games": [
+        "gtavcs",
+        "gtavc",
+        "gtasa",
+        "gtalcs",
+        "gta-advance",
+        "gta3"
+      ],
+      "source_ids": [
+        "S40",
+        "S29",
+        "S06",
+        "S03",
+        "S61"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S40",
+          "status": "matched",
+          "passage": "Tenpenny, along with Big Smoke, Ryder, and Ballas conspired to kill CJ's older brother Sweet",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "Vinnie explains that he faked his death to leave Liberty City with all their money",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "After a bank robbery, Catalina shoots Claude and leaves him to be arrested by the police.",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C42",
+      "text": "Toni is the exception in loyalty: despite his mother's hit, he never turns on the Leones; even with Salvatore in prison he keeps working for him.",
+      "status": "interpretation",
+      "continuity": "3D",
+      "games": [
+        "gtalcs"
+      ],
+      "source_ids": [
+        "S55",
+        "S24"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S55",
+          "status": "matched",
+          "passage": "Toni Cipriani (GTA: Liberty City Stories) - Fiercely loyal to his crime family",
+          "accessed": "2026-12-01"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "Toni remains loyal to his boss and continues to accept jobs from him in prison",
+          "accessed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "C110",
+      "text": "Victor 'Vic' Vance is a U.S. Army corporal stationed at Fort Baxter in Vice City.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S104",
+        "S110",
+        "S112"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S110",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic is 'a U.S. Army corporal stationed at Fort Baxter'.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C10)."
+    },
+    {
+      "id": "C111",
+      "text": "Vic's sergeant, Jerry Martinez, runs a secret drug business with Vic as his reluctant middleman, then frames Vic for drugs and for bringing a prostitute onto the base, and Vic is dishonorably discharged.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S104",
+        "S112",
+        "S126",
+        "S143"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic 'works as a reluctant middleman for his corrupt sergeant, Jerry Martinez', who runs a secret drug trafficking business; frames Vic; dishonorable discharge.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S143",
+          "status": "matched",
+          "passage": "Drill sergeant says they found the drugs and asks about the prostitute in his car; Vic is dishonorably discharged.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S126",
+          "status": "discovered"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C11)."
+    },
+    {
+      "id": "C131",
+      "text": "Vic needs money for his brother Pete's asthma medication, which is why he goes along with Martinez's schemes.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S104",
+        "S112"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic is 'desperate to raise money for his brother's asthma medication'; later sends money to Pete.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C31)."
+    },
+    {
+      "id": "C153",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "text": "Vic works for Marty Jay Williams, leader of the Trailer Park Mafia; after Marty is killed, Vic takes over his businesses on Louise's suggestion and the gang becomes the Vance Crime Family.",
+      "evidence": [
+        {
+          "source_id": "S194",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S110",
+          "status": "matched",
+          "passage": "Vic works for Marty Jay Williams, leader of the Trailer Park Mafia; with Marty dead, Vic takes over his gang and renames it the Vance Crime Family.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S165",
+          "status": "matched",
+          "passage": "With Marty dead and Louise's support, Victor takes over Marty's and his gang's businesses.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S176",
+          "status": "matched",
+          "passage": "Louise suggests Victor take over Marty's businesses; the Trailer Park Mafia's businesses become Victor's.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S177",
+          "status": "matched",
+          "passage": "Following Louise's advice, Victor takes over Marty's loan sharking business and recruits gang members.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S110",
+        "S165",
+        "S176",
+        "S177",
+        "S194"
+      ],
+      "notes": "Script avoids the domestic-abuse detail around Marty; it isn't needed for the thesis. Wikis disagree on which mission Marty dies in, so no mission is named for his death. Carried over from episode 1 (C53)."
+    },
+    {
+      "id": "C147",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "text": "Vic turns down Lance's offer of cocaine, saying he wants to stay away from drugs, and repeatedly says he wants out of the drug game but has no choice.",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Lance offers twenty kilos of cocaine; Victor denies interest and says he wants to stay away from drugs.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S166",
+          "status": "matched",
+          "passage": "He claims he wants out of the drug game but has no choice; he shows regret.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S104",
+        "S112",
+        "S166"
+      ],
+      "notes": "Carried over from episode 1 (C47)."
+    },
+    {
+      "id": "C115",
+      "text": "After using the Vance brothers for a few jobs, the Mendez brothers betray them, and the Vances go to war with the cartel.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S105",
+        "S112",
+        "S114"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S105",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "The brothers are 'betrayed after doing a few jobs for them'.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S114",
+          "status": "discovered"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C15)."
+    },
+    {
+      "id": "C116",
+      "text": "The war costs Vic dearly: Louise dies after the Mendez brothers kidnap her, Armando is killed at the Mendez mansion, and Vic kills Diego and Martinez on the roof of the Mendez Building.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S105",
+        "S112",
+        "S127"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S105",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic is 'too late to save Louise'; Armando killed at the mansion; Vic kills Diego and Martinez on the Mendez Building roof.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S127",
+          "status": "discovered"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C16)."
+    },
+    {
+      "id": "C150",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "text": "Louise Cassidy-Williams is Vic's love interest in Vice City Stories.",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S173",
+          "status": "matched",
+          "passage": "Louise is Vic's love interest and a business associate.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S174",
+          "status": "matched",
+          "passage": "Vic founds the Vance Crime Family with Lance and his girlfriend, Louise.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S175",
+          "status": "matched",
+          "passage": "Louise is the tritagonist and Victor Vance's love interest.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S104",
+        "S173",
+        "S174",
+        "S175"
+      ],
+      "notes": "Carried over from episode 1 (C50)."
+    },
+    {
+      "id": "C138",
+      "text": "Vice City Stories ends with 'Last Stand': Vic attacks the Mendez Building and kills Diego Mendez and Jerry Martinez on the roof, after stealing an attack helicopter from Fort Baxter in 'Over the Top'.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S105",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S139",
+          "status": "matched",
+          "passage": "Objectives: fly to the Mendez building, take out the guards, take out Mendez and Martinez.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S140",
+          "status": "matched",
+          "passage": "Climax of VCS, given by Diaz; Victor kills both Diego and Martinez.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Final confrontation on the Mendez Building rooftop; Vic kills Diego and Martinez.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "source_ids": [
+        "S105",
+        "S112",
+        "S139",
+        "S140"
+      ],
+      "notes": "Carried over from episode 1 (C38)."
+    },
+    {
+      "id": "C165",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "text": "After Last Stand, Lance suggests hiding the leftover cocaine and selling it later; Vic refuses: 'I am not interested.'",
+      "evidence": [
+        {
+          "source_id": "S105",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S140",
+          "status": "matched",
+          "passage": "Lance: 'We lay low and then we sell it.' Vic: 'No! No, No, I am not interested, got it?'",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S204",
+          "status": "matched",
+          "accessed": "2026-11-25",
+          "passage": "After the victory, Vic briefly reminds Lance not to sell any more drugs and leaves Vice City with him by helicopter."
+        },
+        {
+          "source_id": "S140",
+          "status": "matched",
+          "passage": "Victor Vance: 'No! No, No, I am not interested, got it?'",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S105",
+        "S140",
+        "S204"
+      ],
+      "notes": "Transcript spot-check 2026-11-25 (production approval): wording matched in two independent transcripts. Not checked in the game itself. Carried over from episode 1 (C65)."
+    },
+    {
+      "id": "C132",
+      "text": "Vice City Stories ends with Vic and Lance deciding to leave town and lay low, yet two years later Vic is the dealer at the 1986 exchange where he is killed. The games don't show how he got back in.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S105",
+        "S112",
+        "S139",
+        "S140",
+        "S165",
+        "S202",
+        "S203"
+      ],
+      "spoiler": "major",
+      "risk": "high",
+      "evidence": [
+        {
+          "source_id": "S105",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic refuses Lance's cocaine and wants out; Lance later drags him back; they set up a deal with the Forelli family.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S139",
+          "status": "matched",
+          "passage": "After 'Last Stand' the brothers take out their remaining enemies and decide to get out of town and lay low.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S165",
+          "status": "matched",
+          "passage": "Vic decides to retire from criminal life and leaves Vice City with Lance.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S140",
+          "status": "matched",
+          "passage": "Script: Vic tells Lance 'it's done'.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S202",
+          "status": "matched",
+          "passage": "The two leave Vice City together after the attack on the Mendez headquarters.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S203",
+          "status": "matched",
+          "passage": "The ending sees Victor Vance attempt to end his life of crime.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "notes": "Narrowed 2026-11-24 per review 4. The earlier 'Lance pulls him back in' rests on one wiki (S12) and is no longer claimed. Carried over from episode 1 (C32)."
+    },
+    {
+      "id": "C120",
+      "text": "The deal is ambushed: Victor Vance and two Forelli men, Harry and Lee, are killed, the money and cocaine are taken, and Lance escapes.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S111",
+        "S112"
+      ],
+      "spoiler": "minor",
+      "notes": "S11 does not name which Vance brother dies; S12 says hitmen kill Vic. Carried over from episode 1 (C20).",
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "A Vance brother, Harry and Lee are killed; money and cocaine stolen; Lance survives.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Hitmen kill Vic and two Forelli members, starting the events of Vice City.",
+          "accessed": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "C118",
+      "text": "Tommy Vercetti spent fifteen years in prison before 1986; in the finale Sonny calls him 'the Harwood Butcher' and says those fifteen years were his to spend.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S109",
+        "S116",
+        "S129"
+      ],
+      "spoiler": "none",
+      "notes": "Narrowed 2026-11-24: the cause of the sentence (the Harwood killings) is not sourced well enough and is no longer claimed. Transcript spot-check 2026-11-25 (production approval): wording matched in two independent transcripts. Not checked in the game itself. Carried over from episode 1 (C18).",
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S109",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S116",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S129",
+          "status": "matched",
+          "passage": "Sonny calls Tommy 'the Harwood Butcher'; 'Those fifteen years were mine to spend!'",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S129",
+          "status": "matched",
+          "passage": "Sonny: 'How many was it? Ten? No, eleven men. That's how you get to be called the Harwood Butcher!'",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "C119",
+      "text": "In 1986 Sonny Forelli sends the newly released Tommy to Vice City to oversee a drug deal and expand the family's business south.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S109",
+        "S111"
+      ],
+      "spoiler": "none",
+      "event": "vc_ambush",
+      "year": 1986,
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S109",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Sonny sends the recently released Tommy to profit from the city's growing drug trade.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C19)."
+    },
+    {
+      "id": "C121",
+      "text": "While working for Diaz, Lance learns that Diaz's gang carried out the ambush; he and Tommy then turn on Diaz.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S102",
+        "S109",
+        "S111"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S102",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S109",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "While working for Diaz, Lance learns that Diaz's gang carried out the ambush.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C21)."
+    },
+    {
+      "id": "C122",
+      "text": "Tommy and Lance storm Diaz's mansion on Starfish Island and kill him, and Tommy takes the mansion and Diaz's empire.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S102",
+        "S111",
+        "S113"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S102",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Tommy and Lance go to Diaz's mansion and kill him.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S113",
+          "status": "discovered"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C22)."
+    },
+    {
+      "id": "C144",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "major",
+      "text": "Congressman Alex Shrub plans to ban the legal distribution of pornography to win puritan votes; Tommy, who has just bought a film studio, obtains incriminating photos of him in 'Martha's Mug Shot' to stop it.",
+      "evidence": [
+        {
+          "source_id": "S169",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S157",
+          "status": "matched",
+          "passage": "Shrub seeks to ban legal pornography to gain favor with puritan voters; Tommy, having bought a porn studio, plans to stop this.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S158",
+          "status": "matched",
+          "passage": "'Martha's Mug Shot': acquire incriminating pictures of Alex Shrub.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S159",
+          "status": "matched",
+          "passage": "Tommy blackmails the corrupt congressman with the help of Candy Suxxx.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S157",
+        "S158",
+        "S159",
+        "S169"
+      ],
+      "notes": "Carried over from episode 1 (C44)."
+    },
+    {
+      "id": "C145",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "major",
+      "text": "Tommy buys the Print Works, turns it into a counterfeiting operation by stealing printing plates from a courier ('Hit the Courier'), and plans to pay Sonny with fake money.",
+      "evidence": [
+        {
+          "source_id": "S169",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S160",
+          "status": "matched",
+          "passage": "Tommy buys the Print Works for $70,000; the foreman wants to print counterfeit money; Tommy uses it to make the fake money for Sonny.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S161",
+          "status": "matched",
+          "passage": "Earnest suggests printing money; Tommy steals the courier's counterfeit plates and takes them to the Print Works.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Sonny comes to collect; Lance reveals Tommy's fake-money plan.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S111",
+        "S160",
+        "S161",
+        "S169"
+      ],
+      "notes": "Carried over from episode 1 (C45)."
+    },
+    {
+      "id": "C123",
+      "text": "Sonny Forelli comes to Vice City to collect money he considers his; Lance reveals Tommy's plan to Sonny, and Tommy kills both of them in the final mission.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S103",
+        "S111",
+        "S129",
+        "S198"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S103",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Sonny comes to collect; Lance reveals Tommy's fake-money plan; Tommy kills Lance, then Sonny.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S129",
+          "status": "matched",
+          "passage": "Lance: 'This is Vice City. This is business.'",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S198",
+          "status": "matched",
+          "passage": "Lance: 'I'm sorry, Tommy, this is Vice City. This is business.'",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "notes": "Transcript spot-check 2026-11-25 (production approval): wording matched in two independent transcripts. Not checked in the game itself. Carried over from episode 1 (C23)."
+    },
+    {
+      "id": "C148",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "major",
+      "text": "Tommy rises to become Vice City's major criminal power.",
+      "evidence": [
+        {
+          "source_id": "S102",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S168",
+          "status": "matched",
+          "passage": "The game concerns Tommy Vercetti 'as he rises to become Vice City's major criminal power'.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S102",
+        "S168"
+      ],
+      "notes": "Carried over from episode 1 (C48)."
+    },
+    {
+      "id": "C103",
+      "text": "Vice City first appeared in the original Grand Theft Auto in 1997, in the separate top-down (2D) continuity.",
+      "status": "real_world_fact",
+      "continuity": null,
+      "games": [
+        "gta1"
+      ],
+      "source_ids": [
+        "S123",
+        "S155",
+        "S156"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S123",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S155",
+          "status": "matched",
+          "passage": "The original game's three cities include Vice City (based on Miami).",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S156",
+          "status": "matched",
+          "passage": "Vice City first appeared in the original Grand Theft Auto as one of three playable cities.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C03)."
+    },
+    {
+      "id": "C152",
+      "status": "confirmed_canon",
+      "continuity": "HD",
+      "games": [
+        "gta6"
+      ],
+      "spoiler": "none",
+      "text": "GTA VI's modern Vice City belongs to a separate continuity from the 3D-era games.",
+      "evidence": [
+        {
+          "source_id": "S154",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S171",
+          "status": "matched",
+          "passage": "GTA VI's Vice City is not the same continuity as the 2002 game's, which belongs to the 3D Universe.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S172",
+          "status": "matched",
+          "passage": "The HD and 3D universe games are separate continuities; GTA VI is in the HD universe.",
+          "accessed": "2026-11-24"
+        }
+      ],
+      "source_ids": [
+        "S154",
+        "S171",
+        "S172"
+      ],
+      "notes": "Carried over from episode 1 (C52)."
+    },
+    {
+      "id": "C112",
+      "text": "The cocaine Vic and Lance steal from Martinez turns out to belong to the Mendez brothers, Armando and Diego; Martinez was only moving it for them.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S104",
+        "S112",
+        "S128"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Vic learns Martinez was only transporting the drugs for the Mendez Brothers.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S128",
+          "status": "matched",
+          "passage": "Martinez tells Vic the stolen shipment belonged to the Mendez.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C12)."
+    },
+    {
+      "id": "C113",
+      "text": "In 1984 the Mendez brothers are the city's most powerful drug kingpins, and their headquarters is a downtown tower also known as the Mendez Foundation building.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S104",
+        "S114",
+        "S128",
+        "S146"
+      ],
+      "spoiler": "none",
+      "notes": "The earlier 'public philanthropists' wording is NOT on the VCS wiki page (S12, re-read 2026-11-23). Only the 'Mendez Foundation' name is supported so far; don't claim philanthropy unless confirmed in-game. Carried over from episode 1 (C13).",
+      "evidence": [
+        {
+          "source_id": "S104",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S128",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S114",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S146",
+          "status": "matched",
+          "passage": "The Mendez Building, also called the Mendez Foundation, is the cartel's headquarters in 1984.",
+          "accessed": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "C141",
+      "text": "In 'The Mugshot Longshot', Lance pastes Martinez's photo onto Forbes's government ID to convince the Mendez brothers that Martinez is a DEA agent.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavcs"
+      ],
+      "spoiler": "major",
+      "evidence": [
+        {
+          "source_id": "S145",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S141",
+          "status": "matched",
+          "passage": "Lance sticks Martinez's photo onto Forbes's ID to fabricate that Martinez is a DEA agent.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S142",
+          "status": "matched",
+          "passage": "Forbes's ID card is used to fabricate a fake card for Martinez.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S143",
+          "status": "matched",
+          "passage": "Vic takes photos of Martinez to paste onto Forbes' ID for the Mendez Brothers.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "source_ids": [
+        "S141",
+        "S142",
+        "S143",
+        "S145"
+      ],
+      "notes": "Carried over from episode 1 (C41)."
+    },
+    {
+      "id": "C135",
+      "text": "Real-estate developer Avery Carrington has Tommy, disguised as a Cuban gang member, kill the new Haitian ganglord at a funeral, starting a gang war to drive down property prices.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S111",
+        "S130",
+        "S131",
+        "S133",
+        "S136",
+        "S148",
+        "S149"
+      ],
+      "spoiler": "minor",
+      "notes": "S11 (re-read) does not mention the funeral, gang war or property prices. This rests on unopened pages (S30, S31) and the unchecked mission (S36). Carried over from episode 1 (C35).",
+      "evidence": [
+        {
+          "source_id": "S136",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S130",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S131",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S133",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Carrington is a property developer who gives Tommy work (no funeral or gang war on this page).",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S148",
+          "status": "matched",
+          "passage": "Avery has Tommy dress as a Cuban and attack a Haitian funeral so the Haitians blame the Cubans.",
+          "accessed": "2026-11-24"
+        },
+        {
+          "source_id": "S149",
+          "status": "matched",
+          "passage": "Tommy ambushes a Haitian gang funeral disguised as a Cuban, sparking a Cuban-Haitian gang war.",
+          "accessed": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "C158",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "major",
+      "text": "In 'The Job', planned from his Malibu Club, Tommy's crew robs El Banco Corrupto Grande, a name that is Spanish for 'the big corrupt bank'.",
+      "evidence": [
+        {
+          "source_id": "S195",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S185",
+          "status": "matched",
+          "passage": "The name is Spanish for 'The Big Corrupt Bank'; the bank appears in The Job.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S186",
+          "status": "matched",
+          "passage": "After buying the Malibu Club, Tommy assembles a team for a heist at a bank in Little Havana.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S187",
+          "status": "matched",
+          "passage": "Once Tommy acquires the Malibu Club, he moves to rob El Banco Corrupto Grande, with Ken Rosenberg helping assemble the crew.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S185",
+        "S186",
+        "S187",
+        "S195"
+      ],
+      "notes": "Carried over from episode 1 (C58)."
+    },
+    {
+      "id": "C163",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "minor",
+      "text": "Sonny sends Tommy south to keep him away from Liberty City and to expand into the money being made there: 'Vice City is twenty-four carat gold these days.'",
+      "evidence": [
+        {
+          "source_id": "S102",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S197",
+          "status": "matched",
+          "accessed": "2026-11-25",
+          "passage": "Sonny suggests sending Tommy to Vice City, which he compares to 24-carat gold for the money one can earn there; various groups are making lots of money there."
+        },
+        {
+          "source_id": "S201",
+          "status": "matched",
+          "passage": "Script: 'We treat him like an old friend and keep him busy out of town... Vice City is twenty-four carat gold these days.'",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S180",
+          "status": "matched",
+          "passage": "The deal was arranged by Sonny to keep Tommy outside Liberty City and to let the Forellis expand into the south.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S201",
+          "status": "matched",
+          "passage": "Sonny: 'Vice City is twenty-four carat gold these days.'",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S102",
+        "S180",
+        "S197",
+        "S201"
+      ],
+      "notes": "Transcript spot-check 2026-11-25 (production approval): wording matched in two independent transcripts. Not checked in the game itself. Carried over from episode 1 (C63)."
+    },
+    {
+      "id": "C159",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "spoiler": "major",
+      "text": "Avery's protégé Donald Love follows him with a notepad and writes down the gang-war tactic during 'Two Bit Hit'.",
+      "evidence": [
+        {
+          "source_id": "S136",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S188",
+          "status": "matched",
+          "passage": "Donald is Avery's protégé, following him with pen and paper, learning real estate.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S189",
+          "status": "matched",
+          "passage": "Love becomes Avery's protégé, often following him with a notepad and pen.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S190",
+          "status": "matched",
+          "passage": "He writes down Avery's tactic of creating a gang war to decrease real estate prices in Two Bit Hit.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S136",
+        "S188",
+        "S189",
+        "S190"
+      ],
+      "notes": "Carried over from episode 1 (C59)."
+    },
+    {
+      "id": "C160",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gta3"
+      ],
+      "spoiler": "major",
+      "text": "In Grand Theft Auto III (2001), Donald Love is a real-estate developer and the owner of Love Media.",
+      "evidence": [
+        {
+          "source_id": "S196",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S191",
+          "status": "matched",
+          "passage": "Donald is the owner of Love Media and a real estate developer (GTA 3).",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S193",
+          "status": "matched",
+          "passage": "In GTA III, Donald Love is the owner and operator of Love Media.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S191",
+        "S193",
+        "S196"
+      ],
+      "notes": "Carried over from episode 1 (C60)."
+    },
+    {
+      "id": "C162",
+      "status": "interpretation",
+      "continuity": "3D",
+      "games": [
+        "gtavc",
+        "gta3"
+      ],
+      "spoiler": "major",
+      "text": "Avery's methods outlive Vice City: his protégé carries the criminal real-estate playbook into GTA III.",
+      "evidence": [
+        {
+          "source_id": "S192",
+          "status": "matched",
+          "passage": "In Vice City it appears Donald Love has learned a lot from his mentor Avery.",
+          "accessed": "2026-11-25"
+        },
+        {
+          "source_id": "S190",
+          "status": "matched",
+          "passage": "He uses criminal tactics, taught by Avery Carrington, to increase his profits.",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "source_ids": [
+        "S190",
+        "S192"
+      ],
+      "notes": "Carried over from episode 1 (C62)."
+    }
+  ],
+  "open_questions": [
+    "Human check option: watch the key cutscenes in a published playthrough (viewing only) for C10, C11/C12, C16, C20, C21, C26."
+  ]
+}

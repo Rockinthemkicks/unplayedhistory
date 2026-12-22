@@ -1,0 +1,20 @@
+{
+  "research": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-05); research, outline, claim and storyboard checks, dry-run preview and tests passed 2026-12-22",
+    "hash": "b65d45adb506e684c0d5958403a7f092c219b989ebdffb5c18197ab0a49febc4",
+    "at": "2026-12-22T18:00:13+00:00"
+  },
+  "outline": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-05); research, outline, claim and storyboard checks, dry-run preview and tests passed 2026-12-22",
+    "hash": "1692616f95aa92421a96e5ea10c18f5f99c682ad36ba1542c1dac3847bcf3986",
+    "at": "2026-12-22T18:00:13+00:00"
+  },
+  "script": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-05); research, outline, claim and storyboard checks, dry-run preview and tests passed 2026-12-22",
+    "hash": "3d9af92ba66be70895a964a9459e7c5dc07c0d7b2b3ad7f6269f1d302b488e02",
+    "at": "2026-12-22T18:00:13+00:00"
+  }
+}

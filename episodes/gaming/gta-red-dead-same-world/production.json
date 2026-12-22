@@ -1,0 +1,91 @@
+{
+  "mode": "gaming-lore",
+  "title": "Are GTA and Red Dead the Same World? Every Clue, 2004-2026 (GTA 6 Spoilers)",
+  "franchise": "rdr-gta",
+  "games": [
+    "rdr-revolver",
+    "rdr",
+    "rdr-un",
+    "rdr2",
+    "rdo",
+    "gtasa",
+    "gta4",
+    "gta5",
+    "gtao",
+    "gta6"
+  ],
+  "continuity": [
+    "Revolver",
+    "RDR",
+    "3D",
+    "HD"
+  ],
+  "documentary_format": "investigative history: every cross-reference between the two series, in the order the games came out, then the case for and against",
+  "target_minutes": [
+    6,
+    9
+  ],
+  "spoiler_level": "light",
+  "overrides": {
+    "target_minutes_range": [
+      5,
+      60
+    ]
+  },
+  "scope": "Real-world history of the references between Rockstar's Red Dead and Grand Theft Auto series (2004-2026): Easter eggs, reused names and footage, dataminer finds, and what the press and fans make of them. GTA VI: Easter eggs and their locations only, no main-story content. Red Dead: side content only; no main-story endings.",
+  "owner_decisions": {
+    "2026-12-05": "Standing authorization for the agent to plan, write, produce and upload privately within the limits in CLAUDE.md and docs/AGENT.md.",
+    "2026-12-22 agent plan": "Episode 5 chosen by the agent: scout outlier 'Jason confirms Arthur Morgan's bloodline' (11.8x) plus December 2026 press on Red Dead Easter eggs in GTA VI (Kotaku, Dexerto, Beebom). First episode outside pure GTA lore (new config/franchises/rdr-gta.json). Experiment (playbook): 20-25 s cold open, repeated because episodes 3-4 have no viewer data yet (all uploads still private)."
+  },
+  "thesis": "In GTA's world, the Old West keeps turning up as a story: a book, a film, a poster, a T-shirt. The clues fit a world that tells Red Dead's tales better than one where they happened, and Rockstar has never said which.",
+  "description": "There's a book on a shelf in GTA V called Red Dead, by J. Marston. Thirteen years later, cars in GTA VI carry licence plates from a state that only exists in Red Dead Redemption. Are Rockstar's two biggest series one world? Every clue, from Red Dead Revolver in 2004 to GTA VI in 2026: the borrowed names, the Sasquatch, the president on the money, RDR2's spider webs, and the case against.\n\nSPOILER WARNING: light spoilers for GTA VI's Easter eggs and where to find them, and for side content in Red Dead Redemption 2 and GTA V. No main-story spoilers for either series.\n\nRockstar had not confirmed a shared universe when this was written, on 22 December 2026.",
+  "extra_visuals": [
+    {
+      "id": "thumbnail_bg",
+      "prompt": "Dramatic split scene, non-graphic. The left half is a dusty frontier main street at sunset with a lone horse tied to a wooden hitching rail; the right half is a neon-lit tropical city street at night with palm trees and a parked sports car; the two halves meet in a soft torn-paper seam down the middle. Warm amber left, magenta and teal right. Large empty dark sky across the top for title text. No people, no text, no logos."
+    }
+  ],
+  "ambient_asset_id": "ambient_pad",
+  "chapter_looks": {
+    "ch01": "hd_universe",
+    "ch02": "frontier",
+    "ch03": "hd_universe",
+    "ch04": "frontier",
+    "ch05": "vice_city",
+    "ch06": "neutral",
+    "ch07": "neutral"
+  },
+  "look_prompts": false,
+  "score": true,
+  "voice_id": "g14YnDYCsy3k7XLlcKlO",
+  "watch_names": [
+    "Marston",
+    "Waxman",
+    "Flaco",
+    "Hernández",
+    "Leonida",
+    "Gellhorn",
+    "Kraff",
+    "O'Malley",
+    "Lowry",
+    "Butterworth",
+    "Capolavoro",
+    "Armadillo",
+    "Cholla",
+    "Kotaku",
+    "Beebom",
+    "Sasquatch",
+    "Valentine",
+    "Cairn"
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": [
+      "SAME WORLD?",
+      "GTA × RED DEAD"
+    ],
+    "tag": "UNPLAYED HISTORY · EVERY CLUE 2004-2026 · GTA VI SPOILERS"
+  },
+  "sources_url": "https://github.com/Rockinthemkicks/unplayedhistory/blob/32ac2f67166ec0289b3dbb50a76fd0e72bad1e03/episodes/gaming/gta-red-dead-same-world/SOURCES.md",
+  "youtube_id": "7nsgKefenIE"
+}

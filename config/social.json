@@ -1,0 +1,34 @@
+{
+  "youtube": false,
+  "facebook": true,
+  "instagram": true,
+  "tiktok": true,
+  "youtube_privacy": "private",
+  "youtube_category": "20",
+  "label_ai_content": true,
+  "tiktok_mode": "inbox",
+  "graph_api_version": "v21.0",
+  "hashtags": [
+    "gaming",
+    "gta",
+    "gamelore",
+    "gaminghistory",
+    "unplayedhistory"
+  ],
+  "expect": {
+    "youtube": [
+      "unplayedhistorymedia"
+    ],
+    "facebook": [
+      "unplayed history",
+      "unplayedhistory"
+    ],
+    "instagram": [
+      "unplayedhistory"
+    ],
+    "tiktok": [
+      "unplayedhistory",
+      "unplayed history"
+    ]
+  }
+}

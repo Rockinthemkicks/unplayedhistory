@@ -1,0 +1,103 @@
+{
+  "status": "Agent outline 2026-12-22",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "The Book on the Shelf",
+      "purpose": "Cold open (experiment: 20-25 s), with the spoiler warning.",
+      "target_words": 55,
+      "claim_ids": [
+        "C07",
+        "C26"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "Borrowed Parts",
+      "purpose": "2004-2010: Red Dead Revolver, GTA IV, Red Dead Redemption and Undead Nightmare.",
+      "target_words": 100,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "J. Marston, Author",
+      "purpose": "GTA V and GTA Online (2013-2021): street names, a surname, a film, a shirt.",
+      "target_words": 230,
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "Going the Other Way",
+      "purpose": "Red Dead Redemption 2 (2018): GTA names in the West, the spider webs.",
+      "target_words": 200,
+      "claim_ids": [
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "Leonida's Bookshelf",
+      "purpose": "GTA VI (2025-2026): the president, the novel, the plates, the hat, the spiders.",
+      "target_words": 240,
+      "claim_ids": [
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C33"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "The Case Against",
+      "purpose": "What doesn't fit: real cities, a book that is fiction, no word from Rockstar.",
+      "target_words": 125,
+      "claim_ids": [
+        "C26",
+        "C32",
+        "C33",
+        "C34",
+        "C37"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "Same Blood?",
+      "purpose": "The bloodline theory, the counterpoint, and the verdict.",
+      "target_words": 85,
+      "claim_ids": [
+        "C34",
+        "C35",
+        "C36"
+      ]
+    }
+  ]
+}

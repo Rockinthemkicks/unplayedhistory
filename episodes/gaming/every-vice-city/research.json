@@ -1,0 +1,1855 @@
+{
+  "topic": "Every Vice City: 1997, 1986 and GTA VI",
+  "scope": "The three cities named Vice City: the 2D universe original (GTA, 1997), the 3D universe city of Vice City (2002, set 1986) and Vice City Stories (1984), and GTA VI's modern HD universe city. GTA VI: setting, real-world history and reported Easter eggs only; no GTA VI story content.",
+  "research_status": "Research pass by Claude (agent) on 2026-12-08 from pages fetched or search results read in that session (notes: draft/research_A.json, draft/research_C.json). Tommy's arrival claims carried over from episode 2 with their evidence. Nothing checked in-game or by a human. Wikipedia could not be fetched directly for some pages; a Wikiwand mirror was used.",
+  "thesis": "One name, three cities in three separate universes: what carries over is the idea of Vice City, not the place.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikiwand (Wikipedia mirror) - Grand Theft Auto (game)",
+      "url": "https://www.wikiwand.com/en/articles/Grand_Theft_Auto_(game)",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S02",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Grand Theft Auto (1997 game)",
+      "url": "https://gta.wiki/w/Grand_Theft_Auto_%281997_game%29",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S03",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - The complete history of Grand Theft Auto",
+      "url": "https://www.gamesradar.com/the-complete-history-of-grand-theft-auto",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2008-04-25. Not checked by a human."
+    },
+    {
+      "id": "S04",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - The making of Grand Theft Auto - From Race 'n' Chase to GTA",
+      "url": "https://www.gamesradar.com/making-of-grand-theft-auto",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2017-10-19. Not checked by a human."
+    },
+    {
+      "id": "S05",
+      "type": "secondary",
+      "family": "press",
+      "title": "Engadget - Race'n'Chase: Original GTA design docs posted",
+      "url": "https://www.engadget.com/2011/03/22/race-n-chase-original-gta-design-docs-posted/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2011-03-22. Not checked by a human."
+    },
+    {
+      "id": "S06",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto: Vice City",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S07",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Vice City",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S08",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - With GTA 6 taking us back to Miami, here's how the original GTA Vice City came to life",
+      "url": "https://gamesradar.com/with-gta-6-taking-us-back-to-miami-heres-how-the-original-gta-vice-city-came-to-life",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2023-12-27. Not checked by a human."
+    },
+    {
+      "id": "S09",
+      "type": "secondary",
+      "family": "press",
+      "title": "Nintendo World Report (NPD Group press release via Business Wire) - U.S. Game Sales Hit a Record in 2002",
+      "url": "https://nintendoworldreport.com/pr/8212/us-game-sales-hit-a-record-in-2002",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2003-01-27. Not checked by a human."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "press",
+      "title": "SVG - GTA 6 Isn't The First Time The Series Has Returned To Vice City",
+      "url": "https://www.svg.com/1465838/gta-6-not-first-return-to-vice-city",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2023-12-07. Not checked by a human."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia - Grand Theft Auto: Vice City Stories",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "press",
+      "title": "Warp Zoned - Rockstar answers your questions: Is GTA3's Claude a mute?",
+      "url": "https://warpzoned.com/2011/12/rockstar-answers-your-questions-is-gta3s-claude-a-mute",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2011-12-17. Not checked by a human."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Grand Theft Auto Universes",
+      "url": "https://gta.wiki/w/Universes",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Rant - Grand Theft Auto universes 2D, 3D, HD",
+      "url": "https://gamerant.com/grand-theft-auto-universes-2d-3d-hd/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Not checked by a human."
+    },
+    {
+      "id": "S20",
+      "type": "secondary",
+      "family": "press",
+      "title": "Axios - Grand Theft Auto V turns 10",
+      "url": "https://www.axios.com/2023/09/16/grand-theft-auto-v-turns-10",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2023-09-16 (from URL). Not checked by a human."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "press",
+      "title": "The Next Web - Grand Theft Auto V gets September 17 release date on Xbox 360 and PlayStation 3",
+      "url": "https://thenextweb.com/news/grand-theft-auto-v-gets-september-17-release-date-on-xbox-360-and-playstation-3",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Search-result title/snippet only, read by Claude on 2026-12-08. Published 2013-01-31. Not checked by a human."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "press",
+      "title": "NME - Rockstar says Grand Theft Auto 6 development is well underway",
+      "url": "https://www.nme.com/news/gaming-news/rockstar-says-grand-theft-auto-6-development-is-well-underway-3154285",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2022-02-04. Not checked by a human."
+    },
+    {
+      "id": "S23",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikiwand (Wikipedia mirror) - Grand Theft Auto VI (older stored copy, pre-2025 delay)",
+      "url": "https://wikiwand.com/en/articles/Grand_Theft_Auto_VI",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published stored copy, date unknown (still says 2025 release). Not checked by a human."
+    },
+    {
+      "id": "S24",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Developer - Rockstar confirms hacker penetrated systems, stole Grand Theft Auto VI footage",
+      "url": "https://www.gamedeveloper.com/business/rockstar-confirms-hacker-penetrated-systems-stole-i-grand-theft-auto-vi-i-footage",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2022-09-19. Not checked by a human."
+    },
+    {
+      "id": "S25",
+      "type": "secondary",
+      "family": "press",
+      "title": "Axios - Rockstar Games confirms huge Grand Theft Auto VI leak",
+      "url": "https://www.axios.com/2022/09/19/rockstar-games-grand-theft-auto-vi-6-leak",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2022-09-19 (from URL). Not checked by a human."
+    },
+    {
+      "id": "S26",
+      "type": "secondary",
+      "family": "press",
+      "title": "Guinness World Records - Most viewed YouTube video in 24 hours (non-music)",
+      "url": "https://www.guinnessworldrecords.com/world-records/758375-most-viewed-youtube-video-in-24-hours-non-music",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published record dated 2023-12-05. Not checked by a human."
+    },
+    {
+      "id": "S27",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA 6 trailer 90 million views record",
+      "url": "https://kotaku.com/gta-6-rockstar-games-trailer-90-million-views-record-1851075122",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2023-12-05. Not checked by a human."
+    },
+    {
+      "id": "S28",
+      "type": "secondary",
+      "family": "press",
+      "title": "GameSpot - GTA 6 Trailer Debuts Early After Leak, Confirming 2025 Release And Vice City Setting",
+      "url": "https://gamespot.com/articles/gta-6-trailer-2025-release/1100-6518649/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published not shown on page (Dec 2023). Not checked by a human."
+    },
+    {
+      "id": "S29",
+      "type": "secondary",
+      "family": "press",
+      "title": "Gematsu - Grand Theft Auto VI second trailer; characters and places detailed",
+      "url": "https://www.gematsu.com/2025/05/grand-theft-auto-vi-second-trailer-characters-and-places-detailed",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-05-06. Not checked by a human."
+    },
+    {
+      "id": "S30",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Informer - Rockstar shows off six major areas of Vice City in Grand Theft Auto VI",
+      "url": "https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-05-06. Not checked by a human."
+    },
+    {
+      "id": "S31",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - GTA 6 map returns to Vice City and explores the riches of the Florida-lite state of Leonida",
+      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-map-returns-to-vice-city-and-explores-the-riches-of-the-florida-lite-state-of-leonida-malt-liquor-painkillers-and-truck-stop-energy-drinks",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-05-06. Not checked by a human."
+    },
+    {
+      "id": "S32",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Informer - Grand Theft Auto VI delayed to May 2026",
+      "url": "https://www.gameinformer.com/2025/05/02/grand-theft-auto-vi-delayed-to-may-2026",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-05-02. Not checked by a human."
+    },
+    {
+      "id": "S33",
+      "type": "secondary",
+      "family": "press",
+      "title": "Fortune - Grand Theft Auto VI delay, release date May 2026",
+      "url": "https://fortune.com/2025/05/02/grand-theft-auto-vi-delay-release-date-may-2026/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-05-02. Not checked by a human."
+    },
+    {
+      "id": "S34",
+      "type": "secondary",
+      "family": "press",
+      "title": "Gematsu - Grand Theft Auto VI delayed to November 19, 2026",
+      "url": "https://www.gematsu.com/2025/11/grand-theft-auto-vi-delayed-to-november-19-2026",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-11-06. Not checked by a human."
+    },
+    {
+      "id": "S35",
+      "type": "secondary",
+      "family": "press",
+      "title": "TechRadar - Grand Theft Auto 6 delayed again, but it'll still ship in 2026",
+      "url": "https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-11-06. Not checked by a human."
+    },
+    {
+      "id": "S36",
+      "type": "secondary",
+      "family": "press",
+      "title": "IBTimes UK - Is GTA 6 Coming to PC? What Rockstar Has Confirmed and What Remains Unknown After the Console Launch",
+      "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-20. Not checked by a human."
+    },
+    {
+      "id": "S37",
+      "type": "secondary",
+      "family": "press",
+      "title": "GGRecon - GTA 6 made $3.79 billion on day one, Take-Two confirms",
+      "url": "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-21. Not checked by a human."
+    },
+    {
+      "id": "S38",
+      "type": "secondary",
+      "family": "press",
+      "title": "Boston Globe - Grand Theft Auto first-day sales",
+      "url": "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-20. Not checked by a human."
+    },
+    {
+      "id": "S39",
+      "type": "secondary",
+      "family": "press",
+      "title": "iTech Post - GTA VI has its own universe: what HD Universe continuity means for its timeline",
+      "url": "https://www.itechpost.com/articles/237106/20260823/gta-vi-has-its-own-universe-what-hd-universe-continuity-means-its-timeline.htm",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-08-23. Not checked by a human."
+    },
+    {
+      "id": "S40",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (gta.wiki) - Vice City (HD Universe)",
+      "url": "https://gta.wiki/w/Vice_City_(HD_Universe)",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published last edited 2026-12-07. Not checked by a human."
+    },
+    {
+      "id": "S41",
+      "type": "secondary",
+      "family": "press",
+      "title": "Gizmodo - Grand Theft Auto VI player discovers portal back to 2002 game GTA Vice City",
+      "url": "https://gizmodo.com/grand-theft-auto-vi-player-discovers-portal-back-to-2002-game-gta-vice-city-2000844721",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-24. Not checked by a human."
+    },
+    {
+      "id": "S42",
+      "type": "secondary",
+      "family": "press",
+      "title": "80.lv - GTA 6 Player Discovers Easter Egg That Lets You Travel Back In Time",
+      "url": "https://80.lv/articles/gta-6-player-discovers-easter-egg-that-lets-you-travel-back-in-time",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-24. Not checked by a human."
+    },
+    {
+      "id": "S43",
+      "type": "secondary",
+      "family": "press",
+      "title": "DLCompare - GTA VI players discover a secret gateway to the OG Vice City",
+      "url": "https://www.dlcompare.com/gaming-news/gta-vi-players-discover-a-secret-gateway-to-the-og-vice-city-92727",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-11-24. Not checked by a human."
+    },
+    {
+      "id": "S44",
+      "type": "secondary",
+      "family": "press",
+      "title": "Dexerto - GTA 6's Vice City easter eggs have fans split after fresh sightings",
+      "url": "https://www.dexerto.com/gta/gtas-6s-vice-city-easter-eggs-have-fans-split-after-fresh-sightings-3218650",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2025-06-24. Not checked by a human."
+    },
+    {
+      "id": "S45",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - 21 years later, GTA 6 fans are comparing the new trailer to locations from the original Vice City",
+      "url": "https://gamesradar.com/21-years-later-gta-6-fans-are-comparing-the-new-trailer-to-locations-from-the-original-vice-city-and-the-glow-up-is-incredible",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2023-12-05. Not checked by a human."
+    },
+    {
+      "id": "S46",
+      "type": "secondary",
+      "family": "press",
+      "title": "Miami New Times - Interactive map: 20 Miami landmarks in GTA 6 and where to find them",
+      "url": "https://www.miaminewtimes.com/arts/interactive-map-20-miami-landmarks-in-gta-6-and-where-to-find-them-22206001",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published not shown (trailer-era; says no release date announced). Not checked by a human."
+    },
+    {
+      "id": "S47",
+      "type": "community",
+      "family": "community",
+      "title": "GTA BOOM - Real Miami locations in GTA 6 Vice City",
+      "url": "https://www.gtaboom.com/real-miami-locations-in-gta-6-vice-city-d370",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary of the page). Published 2026-08-31. Not checked by a human."
+    },
+    {
+      "id": "S50",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - 26 GTA 6 screenshot comparisons showing how much things have changed since Vice City",
+      "url": "https://kotaku.com/26-gta-6-screenshot-comparisons-showing-how-much-things-have-changed-since-vice-city-2000729444",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary). Published 2026-08-28. Not checked by a human."
+    },
+    {
+      "id": "S51",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Developer - Grand Theft Auto VI is officially the biggest video game launch ever",
+      "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary). Published 2026-11-20. Not checked by a human."
+    },
+    {
+      "id": "S52",
+      "type": "secondary",
+      "family": "press",
+      "title": "PC Gamer - Charting the GTA 6 map: Vice City, Ambrosia, and everything in between",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary). Published last updated 2026-08-18. Not checked by a human."
+    },
+    {
+      "id": "S53",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Wiki (Fandom) - Vice City (2D Universe)",
+      "url": "https://gta.fandom.com/wiki/Vice_City_(2D_Universe)",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Fetched by Claude on 2026-12-08 (WebFetch summary). Published unknown. Not checked by a human."
+    },
+    {
+      "id": "S90",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto (1997) - the Vice City level",
+      "locator": "GTA (1997): Vice City levels and city map",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "notes": "Not checked in-game (the agent has no copies). Locator from wiki pages."
+    },
+    {
+      "id": "S91",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto: Vice City (2002)",
+      "locator": "Vice City: opening cutscene and 'In the Beginning...'",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "notes": "Not checked in-game (the agent has no copies). Locator from wiki pages."
+    },
+    {
+      "id": "S92",
+      "type": "primary_game",
+      "family": "game",
+      "title": "Grand Theft Auto: Vice City Stories (2006)",
+      "locator": "Vice City Stories: opening missions",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "notes": "Not checked in-game (the agent has no copies). Locator from wiki pages."
+    },
+    {
+      "id": "S112",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Vice City Stories",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S12).",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City_Stories",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S101",
+      "type": "primary_game",
+      "title": "GTA: Vice City - opening cutscene (the docks drug deal)",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Not checked in-game yet. Locator from wiki mission pages; confirm by watching the cutscene or mission. Carried over from episode 1 (S01).",
+      "locator": "Vice City, game opening: Introduction cutscene and drug deal at the docks",
+      "family": "game"
+    },
+    {
+      "id": "S111",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Grand Theft Auto: Vice City",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S11).",
+      "url": "https://gta.fandom.com/wiki/Grand_Theft_Auto:_Vice_City",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S109",
+      "type": "secondary",
+      "title": "Wikipedia - Tommy Vercetti",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S09).",
+      "url": "https://en.wikipedia.org/wiki/Tommy_Vercetti",
+      "family": "encyclopedia"
+    },
+    {
+      "id": "S116",
+      "type": "secondary",
+      "title": "GTA Wiki (Fandom) - Forelli Mafia Family",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Found via web search on 2026-11-23 by Claude; page not yet opened and read in full. Carried over from episode 1 (S16).",
+      "url": "https://gta.fandom.com/wiki/Forelli_Mafia-Family",
+      "family": "fan_wiki"
+    },
+    {
+      "id": "S129",
+      "type": "secondary",
+      "title": "Grand Theft Wiki - 'Keep Your Friends Close...' mission script",
+      "url": "https://www.grandtheftwiki.com/Keep_Your_Friends_Close.../Script",
+      "accessed": "2026-11-23",
+      "verified": false,
+      "notes": "Read in full by Claude on 2026-11-23 and re-read the same day to record supporting passages. Not yet checked by a human. Carried over from episode 1 (S29).",
+      "read_by_assistant": "2026-11-23",
+      "family": "fan_wiki"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "Grand Theft Auto was a 1997 top-down game developed by DMA Design and published by BMG Interactive; its PC version came out in Europe on 28 November 1997.",
+      "status": "real_world_fact",
+      "games": [
+        "gta1"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "Grand Theft Auto is a 1997 action-adventure game developed by DMA Design and published by BMG Interactive.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "The MS-DOS and Windows versions were published in Europe by BMG Interactive on 28 November 1997.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "The gameplay is presented from a top-down perspective.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "PARAPHRASE: developed by DMA Design and published by BMG Interactive; PC UK November 28, 1997 / US February 28, 1998; PlayStation UK December 14, 1997 / US June 30, 1998.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "[the game used] a top-down 2D perspective and crude sprite-based graphics.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C02",
+      "text": "Grand Theft Auto began as a DMA Design cops-and-robbers concept called Race'n'Chase.",
+      "status": "real_world_fact",
+      "games": [
+        "gta1"
+      ],
+      "source_ids": [
+        "S05",
+        "S04",
+        "S02",
+        "S01"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "the early concept was for a game called Race'n'Chase.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "PARAPHRASE: Race 'n' Chase was born and pitched to BMG as a title Dave Jones wanted to develop; Jones: \"I felt that a classic cops and robbers style of game would really appeal.\"",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "The project was originally named Race'n'Chase.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "Race 'n' Chase, in which the player controlled a police officer pursuing criminals.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C03",
+      "text": "The 1997 game's three cities were Liberty City, San Andreas and Vice City, modelled on New York, San Francisco and Miami.",
+      "status": "confirmed_canon",
+      "games": [
+        "gta1"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S90"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "Liberty City (New York City), San Andreas (San Francisco), and Vice City (Miami).",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "PARAPHRASE: the cities were 'modeled after certain cities, in terms of landscape and style': Liberty City on New York City, San Andreas on San Francisco, Vice City on Miami.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Featuring six levels split between three cities - Liberty City, San Andreas and Vice City.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ],
+      "continuity": "2D"
+    },
+    {
+      "id": "C04",
+      "text": "The 1997 Vice City's districts include Vice Beach, Felicity, Little Dominica and Little Bogota.",
+      "status": "confirmed_canon",
+      "games": [
+        "gta1"
+      ],
+      "source_ids": [
+        "S53",
+        "S90"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S53",
+          "status": "matched",
+          "passage": "Miami Beach, Western Miami, Fort Lauderdale, and surrounding areas are depicted as \"Vice Beach\".",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S53",
+          "status": "matched",
+          "passage": "North Miami Beach and the Central Business District have been tagged as \"Felicity\".",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S53",
+          "status": "matched",
+          "passage": "Eastern Vice City is made up of Miramire, Coral City, Greek Heights, Little Dominica, Little Bogota and Richman Heights",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S90",
+          "status": "discovered"
+        }
+      ],
+      "continuity": "2D"
+    },
+    {
+      "id": "C05",
+      "text": "In a December 2011 fan Q&A, Rockstar said its 'universes' are its worlds interpreted at different definitions, 2D, 3D and high definition, and that it didn't believe any GTA III characters could exist in the GTA IV universe.",
+      "status": "real_world_fact",
+      "games": [],
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "[T]he \"universes\" are the worlds interpreted at different definitions, 2d, 3d and high definition",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "so no, we don't believe any GTA3 characters could exist in the GTA4 universe.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "we don't believe any GTA3 characters could exist in the GTA4 universe (cited to a Rockstar Games Q&A on Rockstar Newswire)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C06",
+      "text": "The 2D, 3D and HD universes share names of places and cars but otherwise exist independently; the HD universe started with GTA IV in 2008.",
+      "status": "real_world_fact",
+      "games": [],
+      "source_ids": [
+        "S14",
+        "S13",
+        "S10"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "These universes share things like car names, locations, and [...] otherwise they exist completely independent of one another.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "The Grand Theft Auto HD universe started with Grand Theft Auto 4 in 2008.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "The three universes are designed to be completely separate to each other",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The \"Grand Theft Auto\" universe splits into three groups: a 2D Universe generation...",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C07",
+      "text": "Grand Theft Auto: Vice City was developed by Rockstar North, published by Rockstar Games, and released on PlayStation 2 in October 2002.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "developed by Rockstar North and published by Rockstar Games",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "It was released for the PlayStation 2 on 29 October in North America, and on 8 November in Europe.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "it debuted in North America on October 27, 2002, for PlayStation 2",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C08",
+      "text": "Vice City (2002) is set in 1986 in a Vice City based heavily on Miami.",
+      "status": "confirmed_canon",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06",
+        "S07",
+        "S03",
+        "S91"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The game is set in 1986 in fictional Vice City, which is based heavily on the city of Miami, Florida.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "The game is set in Vice City, Florida, in 1986.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "the Miami Vice-vibed title",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S91",
+          "status": "discovered"
+        }
+      ],
+      "continuity": "3D"
+    },
+    {
+      "id": "C09",
+      "text": "Vice City began as a planned add-on with about a year of development and grew into a full game; technical director Obbe Vermeij called that year probably the most stressful he had at Rockstar.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S08"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "PARAPHRASE: planned as 'a year of development' for an add-on, it grew into a standalone game; technical director Obbe Vermeij: \"That year was probably the most stressful year that I had at Rockstar.\"",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C10",
+      "text": "The team made research trips to Miami shortly after finishing GTA III.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The team organised field research trips to Miami shortly after completing the development of Grand Theft Auto III",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C11",
+      "text": "The film Scarface (1983) and the TV series Miami Vice (1984-1989) were major influences on Vice City.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06",
+        "S07",
+        "S03"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Many themes were borrowed from the crime films Scarface (1983)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The television series Miami Vice (1984–1989) was also a major influence",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Another significant influence on GTA Vice City is the 1983 film Scarface.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "the Miami Vice-vibed title",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C12",
+      "text": "Ray Liotta voiced Vice City's protagonist, Tommy Vercetti.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Tommy Vercetti (voiced by Ray Liotta) is released from prison after serving a fifteen-year sentence for murder.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Ray Liotta portrayed protagonist Tommy Vercetti.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "PARAPHRASE: Liotta voiced Tommy Vercetti; once he joined, \"the quality of the story could stand out quite a bit more.\"",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C13",
+      "text": "Vice City has nine hours of music, with more than 113 songs and commercials; the radio stations were released by Epic Records on seven albums.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "It contains over 90 minutes of cutscenes and nine hours of music, with more than 113 songs and commercials.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "The radio stations were published by Epic Records in seven albums.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C14",
+      "text": "Vice City was the best-selling game of 2002 in the US (NPD) and, for a time, the fastest-selling PlayStation 2 game, until San Andreas.",
+      "status": "real_world_fact",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S09",
+        "S06",
+        "S10",
+        "S03"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "1. Grand Theft Auto: Vice City (PS2, Rockstar Games).",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Vice City became the best-selling game of 2002",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "PARAPHRASE: it became \"the best-selling game of 2002.\"",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Vice City becoming the fastest-selling PS2 title ever - until San Andreas beat it.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C15",
+      "text": "Vice City Stories, released on PSP in October 2006, is a prequel set in Vice City in 1984.",
+      "status": "confirmed_canon",
+      "games": [
+        "gtavcs"
+      ],
+      "source_ids": [
+        "S11",
+        "S10",
+        "S07",
+        "S92"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "the game was initially released as a PlayStation Portable exclusive in October 2006.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Set within the fictional Vice City (based on Miami) in 1984.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The release of \"Grand Theft Auto: Vice City Stories\" in 2006 signaled the next time Vice City appeared chronologically.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "The game's events follow on from Grand Theft Auto: Vice City Stories.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S92",
+          "status": "discovered"
+        }
+      ],
+      "continuity": "3D"
+    },
+    {
+      "id": "C20",
+      "text": "Grand Theft Auto V came out on September 17, 2013.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "GTA V was originally released on Sept. 17, 2013, for the Xbox 360 and PlayStation 3",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "PARAPHRASE (search result title only): 'Grand Theft Auto V gets September 17 release date on Xbox 360 and PlayStation 3', published January 31, 2013",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C21",
+      "text": "On February 4, 2022, Rockstar said development of the next Grand Theft Auto was well underway.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S22",
+        "S23"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "active development for the next entry in the Grand Theft Auto series is well underway",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "PARAPHRASE: page says 'today (February 4)'; embedded Rockstar post dated February 4, 2022",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "PARAPHRASE: Rockstar 'confirmed in February 2022 that the game was in development'; on 4 February 2022 said development was 'well underway'",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C22",
+      "text": "In September 2022, early development footage of the next GTA leaked; Rockstar called it a network intrusion and said work would continue as planned.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S24",
+        "S25",
+        "S23"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "including early development footage for the next Grand Theft Auto",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "PARAPHRASE: Rockstar said it suffered a network intrusion, doesn't expect disruption to live services or long-term effects on ongoing projects, and work on the next game continues as planned. Article dated September 19, 2022.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S25",
+          "status": "matched",
+          "passage": "a network intrusion in which an unauthorized third party illegally accessed and downloaded confidential information",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "PARAPHRASE: On 18 September 2022 a user known as 'teapotuberhacker' published 90 videos (about 50 minutes) of work-in-progress footage; on 19 September Rockstar confirmed a 'network intrusion'.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C23",
+      "text": "GTA VI's first trailer was planned for December 5, 2023, leaked less than a day before, and was released early; it confirmed Vice City and a 2025 release.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S27",
+        "S28"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S27",
+          "status": "matched",
+          "passage": "Minutes later, realizing the cat was out of the bag, Rockstar officially released the trailer early.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S27",
+          "status": "matched",
+          "passage": "The new game, set in Vice City, is coming to PS5 and Xbox Series X/S in 2025.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "initially leaked less than a day before its planned debut, which prompted Rockstar to release it early",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "Rockstar's version of Florida",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C24",
+      "text": "Guinness World Records lists GTA VI Trailer 1 as the most-viewed non-music YouTube video in 24 hours, with 90,421,491 views.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S26",
+        "S23"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S26",
+          "status": "matched",
+          "passage": "Grand Theft Auto VI Trailer 1 ... 90,421,491 view(s) ... 05 December 2023",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "PARAPHRASE: 46 million views within 12 hours (a non-music YouTube record), 93 million within 24 hours, 168 million by January; most-liked game trailer (8.9 million likes in 24 hours).",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C25",
+      "text": "On May 2, 2025, GTA VI was delayed from 2025 to May 26, 2026; on November 6, 2025, it was delayed again to November 19, 2026.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S32",
+        "S33",
+        "S34",
+        "S35"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S32",
+          "status": "matched",
+          "passage": "Grand Theft Auto VI is now set to release on May 26, 2026.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S33",
+          "status": "matched",
+          "passage": "It is now scheduled to release on May 26, 2026.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S34",
+          "status": "matched",
+          "passage": "Rockstar Games has delayed Grand Theft Auto VI from its previously planned May 26, 2026 release date to November 19, 2026.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S35",
+          "status": "matched",
+          "passage": "six months after the previous release date of May 26, 2026",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C26",
+      "text": "GTA VI launched on November 19, 2026, on PlayStation 5 and Xbox Series X|S.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S36",
+        "S37",
+        "S38"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S36",
+          "status": "matched",
+          "passage": "Grand Theft Auto VI launched worldwide on 19 November 2026 for PlayStation 5 and Xbox Series X|S.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "GTA 6 is out now on PS5 and Xbox Series X|S",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S38",
+          "status": "matched",
+          "passage": "PARAPHRASE: figures ran 'through the end of the day Thursday, the day the game launched' (article dated Nov 20, 2026)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C27",
+      "text": "On November 20, 2026, Rockstar announced $3.79 billion in first-day retail sales and 32.5 million units sold before release.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S38",
+        "S37",
+        "S51"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S38",
+          "status": "matched",
+          "passage": "Sales of 'Grand Theft Auto VI' generated a record with $3.79 billion in first-day retail sales",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S38",
+          "status": "matched",
+          "passage": "it sold 32.5 million units prerelease, setting a record across platforms",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S37",
+          "status": "matched",
+          "passage": "Rockstar Games announced the figure in a press release on Friday, November 20.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S51",
+          "status": "matched",
+          "passage": "Day-one retail sales passed a record \"$3.79 billion.\" (WebFetch summary)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C28",
+      "text": "Rockstar's GTA VI is set in Leonida, its version of Florida; with the second trailer in May 2025 it described six areas: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S30",
+        "S31",
+        "S23",
+        "S28"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "PARAPHRASE: six areas Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park; Leonida Keys is 'a clear parody of the Florida Keys'. Published May 6, 2025.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "Florida-lite state of Leonida",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "PARAPHRASE: Leonida is a fictional U.S. state 'based on Florida'; Vice City is 'a fictionalised version of Miami'.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S28",
+          "status": "matched",
+          "passage": "Rockstar's version of Florida",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C29",
+      "text": "Rockstar's descriptions: the Leonida Keys, where life 'isn't flashy but it's easy'; Port Gellhorn, 'Leonida's forgotten coast'; Mount Kalaga, 'a national landmark up against the state's northern border'.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S29",
+        "S31"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "Life in this tropical archipelago isn't flashy but it's easy. (Leonida Keys) / You never know what lies beneath the surface of this primordial expanse. (Grassrivers) / This is Leonida's forgotten coast. (Port Gellhorn) / In the heart of Leonida, American industry and old school values still reign supreme—whatever the cost. (Ambrosia) / Mount Kalaga offers prime hunting, fishing, and off-road trails. (Mount Kalaga National Park)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S31",
+          "status": "matched",
+          "passage": "A national landmark up against the state's northern border. (Mount Kalaga, quoting Rockstar press release)",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C30",
+      "text": "Game Informer called the Leonida Keys a clear parody of the Florida Keys.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S30"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S30",
+          "status": "matched",
+          "passage": "PARAPHRASE: six areas Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park; Leonida Keys is 'a clear parody of the Florida Keys'. Published May 6, 2025.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C31",
+      "text": "GTA VI's Vice City is based on Miami; before launch, Miami New Times mapped real landmarks seen in the trailers, such as the Loews Miami Beach Hotel and the Wynwood Walls, and a fan map matched the game's Sahara Arena to Miami's Kaseya Center.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S46",
+        "S47",
+        "S40",
+        "S52"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S46",
+          "status": "matched",
+          "passage": "PARAPHRASE: Miami New Times lists 1500 Ocean Drive Condos, Loews Miami Beach Hotel (with airplane banner for fictional club Nine1Nine), 500 Brickell, Ten Museum Park, Wynwood Walls, Venetian Isle Condominium, Hotel Breakwater (renamed Hotel Boardwalk), Hotel Victor (renamed Hotel Dixon), Seven Mile Bridge, among 20 landmarks seen in the trailer.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S47",
+          "status": "matched",
+          "passage": "PARAPHRASE: Galina Ballet Opera House -> Adrienne Arsht Center; Sahara Arena -> Kaseya Center; Heath Tower -> Miami Tower; NINE1NINE -> E11EVEN; Fleeca Field -> LoanDepot Park; VCIA Metro Station -> Miami International Airport Station (from the August 28, 2026 GTADB community map dataset).",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S40",
+          "status": "matched",
+          "passage": "is directly based on Miami, Florida",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S52",
+          "status": "matched",
+          "passage": "Inspired by real-life Miami proper.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C32",
+      "text": "Rockstar's own description of the new Vice City: 'We're a long way from the '80s, but Vice City is still the sun and fun capital of America.'",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S29"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "We're a long way from the '80s, but Vice City is still the sun and fun capital of America.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C33",
+      "text": "GTA VI's Vice City is a modern, 21st-century city in the HD universe: a different place from the 1986 city of the 3D universe and the 1990s city of the 2D universe, not a continuation of either.",
+      "status": "interpretation",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S40",
+        "S39",
+        "S29"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S40",
+          "status": "matched",
+          "passage": "a modern 21st-century rendition, in contrast to the 1980s and 1990s depictions of Vice City in the 3D and 2D Universe, respectively",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S39",
+          "status": "matched",
+          "passage": "The HD Universe refers to the modern continuity of the \"Grand Theft Auto\" franchise.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S39",
+          "status": "matched",
+          "passage": "The earlier game belongs to the 3D Universe and takes place in 1986.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S29",
+          "status": "matched",
+          "passage": "We're a long way from the '80s, but Vice City is still the sun and fun capital of America.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": "HD"
+    },
+    {
+      "id": "C34",
+      "text": "Before launch, some fans compared trailer shots to the 2002 game's Ocean View Hotel, the hero's safehouse, and believed a background mansion was his; other fans called that grasping at straws.",
+      "status": "fan_theory",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S45",
+        "S44"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S45",
+          "status": "matched",
+          "passage": "PARAPHRASE (trailer era, Dec 5, 2023): fans compared the beach and the Ocean View Hotel, Tommy Vercetti's safe house, to the GTA 6 trailer.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S44",
+          "status": "matched",
+          "passage": "PARAPHRASE (June 24, 2025, Trailer 2): a Redditor believes a background mansion is Tommy Vercetti's; another fan replied 'Grasping at straws with this one.' No Rockstar confirmation.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": "HD"
+    },
+    {
+      "id": "C35",
+      "text": "Kotaku's comparison screenshots set a rundown trailer park against its 2002 counterpart, and noted how much more crowded and alive GTA VI's dance clubs look than Vice City's smaller Malibu Club.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S50"
+      ],
+      "spoiler": "none",
+      "evidence": [
+        {
+          "source_id": "S50",
+          "status": "matched",
+          "passage": "In both screenshots, Rockstar is trying to recreate a rundown trailer park in the middle of Florida.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S50",
+          "status": "matched",
+          "passage": "how much more crowded and alive the dance clubs in GTA 6 look compared to the smaller Malibu Club in GTA Vice City.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C36",
+      "text": "On November 24, 2026, Gizmodo, 80.lv and DLCompare reported a hidden GTA VI sequence found by a player called Memeio: spelling the Vice City cheat 'Life is passing me by' by visiting 12 substations of the power company LPL opens a pink portal at the LPL power station, leading to a PS2-era Vice City with Kent Paul, voiced by original actor Danny Dyer, and rewards of Tommy Vercetti's Hawaiian shirt and motorcycle. The reports carry no confirmation from Rockstar.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S41",
+        "S42",
+        "S43"
+      ],
+      "spoiler": "minor",
+      "evidence": [
+        {
+          "source_id": "S41",
+          "status": "matched",
+          "passage": "PARAPHRASE: player spells out 'Life is passing me by', a Vice City cheat code, by visiting the 12 substations owned by in-game power company LPL; a glowing pink portal appears at the LPL power station; you return to 2002, reconnect with Kent Paul voiced by Danny Dyer, and come back with Tommy Vercetti's motorcycle and Hawaiian shirt. Found by Memeio. Nov 24, 2026.",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S41",
+          "status": "matched",
+          "passage": "A player named Memeio, who tweeted about it ... The page doesn't say Rockstar confirmed or commented. (WebFetch summary, Nov 24, 2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S42",
+          "status": "matched",
+          "passage": "lets you teleport straight back to classic Vice City, complete with those nostalgic PS2-era graphics",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S42",
+          "status": "matched",
+          "passage": "rewards you with Tommy Vercetti's iconic Hawaiian shirt and motorcycle",
+          "accessed": "2026-12-08"
+        },
+        {
+          "source_id": "S43",
+          "status": "matched",
+          "passage": "PARAPHRASE: 'hidden sequence reportedly opens a gateway to the Vice City seen in the 2002 classic'; players can visit the Malibu Club and meet Kent Paul. Nov 24, 2026.",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "continuity": null
+    },
+    {
+      "id": "C120",
+      "text": "The deal is ambushed: Victor Vance and two Forelli men, Harry and Lee, are killed, the money and cocaine are taken, and Lance escapes.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S111",
+        "S112"
+      ],
+      "spoiler": "minor",
+      "notes": "S11 does not name which Vance brother dies; S12 says hitmen kill Vic. Carried over from episode 1 (C20).",
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "A Vance brother, Harry and Lee are killed; money and cocaine stolen; Lance survives.",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S112",
+          "status": "matched",
+          "passage": "Hitmen kill Vic and two Forelli members, starting the events of Vice City.",
+          "accessed": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "C118",
+      "text": "Tommy Vercetti spent fifteen years in prison before 1986; in the finale Sonny calls him 'the Harwood Butcher' and says those fifteen years were his to spend.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S109",
+        "S116",
+        "S129"
+      ],
+      "spoiler": "none",
+      "notes": "Narrowed 2026-11-24: the cause of the sentence (the Harwood killings) is not sourced well enough and is no longer claimed. Transcript spot-check 2026-11-25 (production approval): wording matched in two independent transcripts. Not checked in the game itself. Carried over from episode 1 (C18).",
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S109",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S116",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S129",
+          "status": "matched",
+          "passage": "Sonny calls Tommy 'the Harwood Butcher'; 'Those fifteen years were mine to spend!'",
+          "accessed": "2026-11-23"
+        },
+        {
+          "source_id": "S129",
+          "status": "matched",
+          "passage": "Sonny: 'How many was it? Ten? No, eleven men. That's how you get to be called the Harwood Butcher!'",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "C119",
+      "text": "In 1986 Sonny Forelli sends the newly released Tommy to Vice City to oversee a drug deal and expand the family's business south.",
+      "status": "confirmed_canon",
+      "continuity": "3D",
+      "games": [
+        "gtavc"
+      ],
+      "source_ids": [
+        "S101",
+        "S109",
+        "S111"
+      ],
+      "spoiler": "none",
+      "event": "vc_ambush",
+      "year": 1986,
+      "evidence": [
+        {
+          "source_id": "S101",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S109",
+          "status": "discovered"
+        },
+        {
+          "source_id": "S111",
+          "status": "matched",
+          "passage": "Sonny sends the recently released Tommy to profit from the city's growing drug trade.",
+          "accessed": "2026-11-23"
+        }
+      ],
+      "notes": "Carried over from episode 1 (C19)."
+    }
+  ],
+  "open_questions": [
+    "C36 (the reported portal Easter egg): three outlets on one day, all from one player's find; no Rockstar confirmation. Narrated as reported, not confirmed. A human check in the game would upgrade it."
+  ]
+}
