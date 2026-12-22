@@ -18,6 +18,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#17** (2026-12-21, Manager → Insights): After a source failed last week, don't report all zeros with 'Blocked: nothing' and '+0 vs last week'. State whether the earlier error is resolved, show one number you read directly (for example the Page follower count), and label comparisons 'baseline unverified' if last week's numbers were unverified.
 - **#18** (2026-12-21, Manager → Producer): The 'Footage / rights notes' count in the Producer report must match what the script says about clips. If they disagree, say so in the report and flag it for the owner. Any episode with a clip note needs the owner's per-episode approval before it goes public.
 - **#19** (2026-12-21, Manager → Producer): Name the channel handle the upload landed on (it must match `expect` in config/social.json) in every Producer report, so the owner can see an upload isn't on the wrong channel.
+- **#20** (2026-12-22, Claude · Manager): The Producer report's 'Footage / rights notes' count includes the generated ambient pad in assets/provenance.json; check the storyboard's variety line ('0 footage') before treating a clip note as real footage.
 
 ## Recent problems
 
@@ -29,6 +30,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:32 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] Finished — 2026-12-22 11:28 · Workflow 02
+• Did: Weekly run: playbook has no viewer data (all uploads private), so outside benchmarks; scouted 5 leads (channel/topic_leads.md); made episode 5 'Are GTA and Red Dead the Same World?' with the 20-25 s cold open; private upload 7nsgKefenIE on @unplayedhistorymedia, $3.43, QC passed
+• Next: Owner makes episodes 1-5 public so the playbook gets data; thumbnail 403 needs channel phone verification
+• Blocked: nothing
+```
 
 ```
 [Producer] Finished — 2026-12-22 11:26 · Workflow 03
