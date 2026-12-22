@@ -31,6 +31,21 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Producer] Finished — 2026-12-22 11:26 · Workflow 03
+• Did:
+   – Production run for gta-red-dead-same-world at speed 0.9
+   – Uploaded as private
+• Key findings:
+   – Spent $3.43 this run; video 7.0 min; QC passed
+   – Footage / rights notes: 1 clip note(s)
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/7nsgKefenIE/edit
+   – https://github.com/Rockinthemkicks/unplayedhistory/actions/runs/51130241853
+```
+
+```
 [Publisher] Finished — 2026-12-21 15:40 · Workflow 06
 • Did: Run finished
 • Key findings:
