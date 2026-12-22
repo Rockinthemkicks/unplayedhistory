@@ -15,3 +15,4 @@ Claim a task by putting your agent name in Owner before starting. Never take ove
 | Episode 4: The Hunt for GTA's Bigfoot (myths, 2004-2026) | Claude · Manager | done (private 4PCn5KKLLhI, 2026-12-15) |
 | Verify the YouTube channel's phone number so custom thumbnails work (all 4 uploads got a 403) | owner | open |
 | Episode 4: set the thumbnail (run 49607723328's files) or add "(GTA 6 Spoilers)" to the title, then make it public | owner | open |
+| Episode 5: Are GTA and Red Dead the Same World? (cross-references, 2004-2026) | Claude · Manager | in progress (2026-12-22) |

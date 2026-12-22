@@ -1,0 +1,567 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_shelf",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Quiet, intriguing, non-graphic. A sun-bleached modern Southern California hillside neighbourhood at golden hour seen through big windows; in the foreground a modern bookshelf with one faded blue hardback slightly pulled out, its spine blank. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v002",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_plate",
+      "scene": 3,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Bright, playful, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings; the rear of a parked pastel convertible with a blank, sun-faded licence plate showing a tiny painted cactus and longhorn skull motif. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v004",
+      "scene": 4,
+      "chapter": "ch01",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v005",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_rails",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock; a lonely railroad track running to the horizon, ending at a wooden buffer stop with a lantern. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_tv",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Retro, wry, non-graphic. A boxy 2000s television in a dim city apartment, its screen glowing with a blurry sunset western scene of a horse and riders. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_town",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Epic, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock; a wide desert valley with a small frontier town of wooden storefronts and a church steeple, telegraph poles marching past. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_footprints",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. An old-west pine forest under a sickly green moon, huge shaggy footprints in mud beside a hunting cabin with a lantern. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v010",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v011",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_ls",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Wide, sunny, non-graphic. A sun-bleached modern Southern California hillside neighbourhood: a sprawling hazy city below dry hills, a big sign-shaped silhouette on a ridge left blank. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v013",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v014",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_reader",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Warm, nostalgic, non-graphic. A teenage boy's corner in an old farmhouse, seen from behind, reading by an oil lamp, a stack of worn books and a notebook beside him. No face visible, no logos, no readable text."
+    },
+    {
+      "visual_id": "v016",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_sandy",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Dusty, sunny, non-graphic. A run-down modern desert town of trailers and a gas station beside a dry lake, two blank green street signs on one pole. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v018",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_cap",
+      "scene": 13,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. An old Mexican-style army officer's cap and sabre on a dusty table beside a modern pair of designer sunglasses and a golf glove. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v020",
+      "scene": 13,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_cinema",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Cinematic, non-graphic. Rows of empty red velvet cinema seats in the dark facing a big screen that shows a sepia frontier street with a clock tower. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v022",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_costume",
+      "scene": 15,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Wry, non-graphic. A foggy modern pine forest; a shaggy ape costume's empty head lies on the grass beside a hunting rifle case. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v024",
+      "scene": 15,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_shirt",
+      "scene": 16,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Bright, playful, non-graphic. A sun-bleached modern Southern California hillside neighbourhood beach boardwalk; a red T-shirt with an abstract cowboy-hat silhouette on a rental stand mannequin, bikes behind. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v026",
+      "scene": 16,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v027",
+      "scene": 17,
+      "chapter": "ch03",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v028",
+      "scene": 17,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v029",
+      "scene": 18,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_camp",
+      "scene": 18,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Majestic, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock, but greener: snowy mountains above a river valley at dawn, a covered-wagon camp with campfire smoke. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_ledger",
+      "scene": 19,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Shadowy, non-graphic. An 1890s hotel ledger on a wooden desk, a fountain pen mid-signature, the handwriting just an illegible scrawl, a gas lamp. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_alley",
+      "scene": 20,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Ominous, non-graphic. A foggy 1890s city alley at night with gas lamps, a single dropped bowler hat on wet cobbles, nobody there. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v033",
+      "scene": 20,
+      "chapter": "ch04",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_cabin",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Mysterious, non-graphic. Inside a remote log cabin, a charcoal sketch pinned to the wall of swirling circles and a bald head in profile, a telescope by the window. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v035",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_boat",
+      "scene": 22,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. An 1890s steamboat moored at a misty river dock, its painted name board blank and weathered. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v037",
+      "scene": 22,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_pole",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock at dusk; a weathered telegraph pole with a small spider shape carved into the wood, a dewy web between the crossbar and wire. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_web",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Eerie, beautiful, non-graphic. A huge dewy spiderweb between two pine branches at night, catching moonlight, a few feathers caught in it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v040",
+      "scene": 24,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_mountain",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Mysterious, non-graphic. A lone mountain summit at night with a faint spiderweb pattern glowing on a rock face, a cable car station far below. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v042",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v043",
+      "scene": 26,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_bills",
+      "scene": 26,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Lively, non-graphic. Paper bills fluttering through neon pink light, the portraits on them only vague engraved ovals. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_skyline",
+      "scene": 27,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Bright, energetic, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings at dusk: a causeway over turquoise water leading to a glittering skyline. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_novel",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Cosy, non-graphic. A cluttered seaside marina office, a bookshelf with a pulpy western paperback face-out, its cover a painted desert sunset with no title. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v047",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v048",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v049",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v050",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_hat",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Sunny, wry, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings suburb; a folding table at a yard sale with a battered brown flat-brimmed cowboy hat, an old lamp and a box of records, a handwritten price card with no readable text. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v052",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_golf",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Kitsch, bright, non-graphic. A western-themed mini-golf hole with a fibreglass cactus and saloon front, a small toy cowboy figure riding a toy chihuahua on the green. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v054",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_ammo",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Gritty, non-graphic. A modern shop counter with stacked vintage-style ammunition boxes printed with an old-west eagle and blank Roman-numeral bands. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v056",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v057",
+      "scene": 33,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v058",
+      "scene": 33,
+      "chapter": "ch05",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v059",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v060",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v061",
+      "scene": 35,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v062",
+      "scene": 35,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v063",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v064",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_puppet",
+      "scene": 37,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Playful, non-graphic. A puppeteer's hands seen from above, holding strings attached to a tiny wooden cowboy and a tiny wooden sports car on a stage. No faces, no logos, no readable text."
+    },
+    {
+      "visual_id": "v066",
+      "scene": 37,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_podium",
+      "scene": 38,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Quiet, non-graphic. An empty press-conference podium with a microphone under a single spotlight, blank backdrop. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v068",
+      "scene": 39,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_photo",
+      "scene": 39,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. An old sepia photograph of a cowboy seen from behind on a porch, lying on a modern car dashboard in Florida sunlight. No face visible, no logos, no readable text."
+    },
+    {
+      "visual_id": "v070",
+      "scene": 40,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v_clues",
+      "scene": 41,
+      "chapter": "ch07",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v072",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 2,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch02": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 4
+      },
+      "ch03": {
+        "new_pictures": 7,
+        "repeats": 2,
+        "reframes": 7,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 6
+      },
+      "ch04": {
+        "new_pictures": 8,
+        "repeats": 0,
+        "reframes": 4,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 8
+      },
+      "ch05": {
+        "new_pictures": 6,
+        "repeats": 2,
+        "reframes": 6,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 6
+      },
+      "ch06": {
+        "new_pictures": 2,
+        "repeats": 3,
+        "reframes": 2,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch07": {
+        "new_pictures": 1,
+        "repeats": 1,
+        "reframes": 1,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      }
+    },
+    "totals": {
+      "new_pictures": 30,
+      "repeats": 9,
+      "reframes": 20,
+      "graphics": 2,
+      "cards": 5,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 27
+    },
+    "most_shown": {
+      "img_shelf": 4,
+      "img_plate": 3,
+      "img_ls": 2,
+      "img_cinema": 2,
+      "img_web": 2,
+      "img_novel": 2,
+      "img_rails": 1,
+      "img_tv": 1
+    },
+    "warnings": [
+      "scene 28: img_novel held for three shots in a row"
+    ]
+  }
+}

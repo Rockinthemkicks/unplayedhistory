@@ -202,6 +202,51 @@
       ],
       "score": "neutral",
       "prompt": ""
+    },
+    "frontier": {
+      "label": "Frontier (Red Dead)",
+      "grade": {
+        "saturation": 0.86,
+        "contrast": 1.06,
+        "brightness": 1.03,
+        "temperature": 0.12,
+        "shadows": [
+          70,
+          44,
+          26
+        ],
+        "shadows_amount": 0.2,
+        "highlights": [
+          246,
+          214,
+          160
+        ],
+        "highlights_amount": 0.18,
+        "wash": [
+          [
+            214,
+            160,
+            96
+          ],
+          [
+            150,
+            110,
+            70
+          ]
+        ],
+        "wash_amount": 0.1,
+        "vignette": 0.2,
+        "grain": 0.04,
+        "gamma": 0.9
+      },
+      "accent": "#C8823C",
+      "card_tint": [
+        34,
+        22,
+        14
+      ],
+      "score": "sunset",
+      "prompt": "dusty frontier palette: tobacco browns, faded denim blue, low amber sun"
     }
   }
 }

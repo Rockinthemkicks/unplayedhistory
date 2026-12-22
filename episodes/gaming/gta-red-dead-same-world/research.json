@@ -1,0 +1,1397 @@
+{
+  "topic": "Are GTA and Red Dead the same world? Every cross-reference, 2004-2026",
+  "scope": "Real-world history of the references between Rockstar's Red Dead and Grand Theft Auto series (2004-2026): Easter eggs, reused names and footage, dataminer finds, and what the press and fans make of them. GTA VI: Easter eggs and their locations only, no main-story content. Red Dead: side content only; no main-story endings.",
+  "research_status": "Research pass by Claude (agent) on 2026-12-22 from WebFetch page summaries in that session, plus three sources reused from episodes 3-4 for the same facts. Nothing checked in-game or by a human.",
+  "thesis": "In GTA's world, the Old West keeps turning up as a story: a book, a film, a poster, a T-shirt. The clues fit a world that tells Red Dead's tales better than one where they happened, and Rockstar has never said which.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "secondary",
+      "family": "press",
+      "title": "Kotaku - GTA 6 includes compelling evidence that it's set in the same universe as Red Dead Redemption (Zack Zwiezen)",
+      "url": "https://kotaku.com/gta-6-includes-compelling-evidence-that-its-set-in-the-same-universe-as-red-dead-redemption-2000758912",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-11-20. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S02",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - All Red Dead Redemption 2 references in GTA 6",
+      "url": "https://www.gtabase.com/gta-6/articles/all-red-dead-redemption-2-references-in-gta-6",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published no date on the page. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S03",
+      "type": "secondary",
+      "family": "press",
+      "title": "Beebom - Is GTA 6 connected to RDR 2? Shared universe theory and lore explained (Sagnik Adhikary)",
+      "url": "https://beebom.com/gta-6-red-dead-redemption-2-shared-universe-connection/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-11-22. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S04",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - GTA 6's new trailer has a blink-and-you'll-miss-it reference to Red Dead Redemption 2 (Kaan Serin)",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-new-trailer-has-a-blink-and-youll-miss-it-reference-to-red-dead-redemption-2-further-proving-theyre-set-in-the-same-universe",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2025-05-08. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S05",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - J. Marston",
+      "url": "https://gta.wiki/w/J._Marston",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S06",
+      "type": "secondary",
+      "family": "press",
+      "title": "PC Gamer - A mystery that went unnoticed for 7 years has Red Dead Redemption 2 players working furiously (Andy Chalk)",
+      "url": "https://www.pcgamer.com/games/action/a-mystery-that-went-unnoticed-for-7-years-has-red-dead-redemption-2-players-working-furiously-to-make-the-connection-between-spiderwebs-telegraph-poles-guitars-and-maybe-even-grand-theft-auto-5",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-01-05. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S07",
+      "type": "secondary",
+      "family": "press",
+      "title": "Hypebeast - Red Dead Redemption 2 developer speaks on viral 'Spider Dream Mystery'",
+      "url": "https://hypebeast.com/2026/1/rockstar-games-red-dead-redemption-2-dev-speaks-viral-spider-dream-mystery",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published January 2026 (URL). Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S08",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "gta.wiki - Red Dead (cross-references between the series)",
+      "url": "https://gta.wiki/w/Red_Dead",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S09",
+      "type": "secondary",
+      "family": "press",
+      "title": "Den of Geek - The wild GTA 6 theory that connects Rockstar's biggest franchises (Isabella Ardetto)",
+      "url": "https://www.denofgeek.com/games/wild-gta-6-theory-connects-rockstars-biggest-franchises/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-06-29. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "press",
+      "title": "Inverse - GTA and Red Dead Redemption shared universe (Danny Paez)",
+      "url": "https://www.inverse.com/gaming/gta-6-release-date-red-dead-redemption-shared-universe/amp",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2020-05-18, updated 2024-02-20. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "press",
+      "title": "Dexerto - Red Dead Redemption 2's biggest mystery continues in GTA 6 as new clues discovered (Michael Gwilliam)",
+      "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-12-07. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "press",
+      "title": "TheGamer via OpenCritic - Red Dead Redemption 2 almost included a reference to GTA 6 (George Foster)",
+      "url": "https://opencritic.com/news/26671/red-dead-redemption-2-almost-included-a-reference-to-gta-6-and-fans-have-only-just-discovered-it",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-01-31. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+ - GTA Online players discover a Red Dead Redemption Easter egg (Alyssa Mercante)",
+      "url": "https://www.gamesradar.com/uk/gta-online-players-discover-a-red-dead-redemption-easter-egg/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2021-06-24. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "press",
+      "title": "Screen Rant - GTA Marston Easter egg and Red Dead Redemption 3 (Ernesto Camacho IV)",
+      "url": "https://screenrant.com/gta-marston-easter-egg-red-dead-redemption-3/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2022-02-01. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "press",
+      "title": "Game Rant - Red Dead Redemption Easter eggs in GTA 5 (Ben Grindle)",
+      "url": "https://gamerant.com/red-dead-redemption-easter-eggs-gta-5/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2021-07-28. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S16",
+      "type": "secondary",
+      "family": "press",
+      "title": "Sportskeeda - 5 GTA Easter eggs that link with Red Dead Redemption's universe",
+      "url": "https://sportskeeda.com/gta/gta-easter-eggs-link-red-dead-redemption-s-universe",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published no date on the page. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S17",
+      "type": "secondary",
+      "family": "press",
+      "title": "SVG - GTA Easter eggs you missed in other games (Shawn Farner)",
+      "url": "https://www.svg.com/142585/gta-easter-eggs-you-missed-in-other-games",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2019-01-10, updated 2019-01-22. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S18",
+      "type": "secondary",
+      "family": "press",
+      "title": "Xbox Wire - Red Dead Redemption 2 now available on Xbox One",
+      "url": "https://news.xbox.com/en-us/2018/10/26/red-dead-redemption-2-now-available-on-xbox-one",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2018-10-26. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S19",
+      "type": "secondary",
+      "family": "press",
+      "title": "GameSpot - Red Dead Redemption turns 10 years old",
+      "url": "https://gamespot.com/articles/red-dead-redemption-turns-10-years-old/1100-6477391/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published May 18 (2020, the tenth anniversary). Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S20",
+      "type": "secondary",
+      "family": "press",
+      "title": "TechCrunch - Red Dead Redemption Undead Nightmare: October 26",
+      "url": "https://techcrunch.com/2010/10/14/red-dead-redemption-undead-nightmare-october-26/amp/",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2010-10-14. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "press",
+      "title": "Push Square - Red Dead Redemption 2: what year does the story take place in?",
+      "url": "https://www.pushsquare.com/guides/red-dead-redemption-2-what-year-does-the-story-take-place-in",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2018-11-08, updated 2025-01-14. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "press",
+      "title": "SteamDB news - 'We enter a new chapter': Take-Two puts GTA VI day one at $3.79 billion",
+      "url": "https://steamdb.com/en/home/gta-6-take-two-day-one-record",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2026-11-20. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S23",
+      "type": "secondary",
+      "family": "press",
+      "title": "Axios - Grand Theft Auto V turns 10",
+      "url": "https://www.axios.com/2023/09/16/grand-theft-auto-v-turns-10",
+      "accessed": "2026-12-08",
+      "verified": false,
+      "read_by_assistant": "2026-12-08",
+      "notes": "Read by Claude for episode 3 (reused, same fact) on 2026-12-08. Published 2023-09-16. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S24",
+      "type": "secondary",
+      "family": "press",
+      "title": "CBR - Red Dead Redemption's Bigfoot mission",
+      "url": "https://www.cbr.com/red-dead-bigfoot-mission-tragic-side-quest/",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Read by Claude for episode 4 (reused, same fact) on 2026-12-15. Published 2020-04-16. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S25",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTABase - The Last One",
+      "url": "https://gtabase.com/grand-theft-auto-v/strangers/the-last-one",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Read by Claude for episode 4 (reused, same fact) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S27",
+      "type": "secondary",
+      "family": "press",
+      "title": "WorthPlaying - Red Dead Revolver (PS2/Xbox) ships to stores",
+      "url": "https://worthplaying.com/article/2004/5/4/news/16831-red-dead-revolver-ps2xbox-ships-to-stores",
+      "accessed": "2026-12-22",
+      "verified": false,
+      "read_by_assistant": "2026-12-22",
+      "notes": "Fetched by Claude (WebFetch summary) on 2026-12-22. Published 2004-05-04. Title may be abbreviated. Not checked by a human."
+    },
+    {
+      "id": "S26",
+      "type": "secondary",
+      "family": "fan_wiki",
+      "title": "GTA Myths Wiki - Bigfoot (GTA San Andreas)",
+      "url": "https://gta-myths.fandom.com/wiki/Bigfoot_(GTA_San_Andreas)",
+      "accessed": "2026-12-15",
+      "verified": false,
+      "read_by_assistant": "2026-12-15",
+      "notes": "Read by Claude for episode 4 (reused, same fact) on 2026-12-15. Published not stated. Title may be abbreviated. Not checked by a human."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "A chapter of Red Dead Revolver (2004) is called 'End of the Line', the same name as the last mission of GTA: San Andreas.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr-revolver",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S08",
+        "S27"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Red Dead Revolver: chapter 'End of the Line' shares its name with the last mission of San Andreas.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S27",
+          "status": "matched",
+          "passage": "Red Dead Revolver shipped to North American stores; listing release date May 3, 2004; PlayStation 2 and Xbox.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "GTA IV's in-game TV show Spittoon reuses footage from Red Dead Revolver's story missions.",
+      "status": "real_world_fact",
+      "games": [
+        "gta4",
+        "rdr-revolver"
+      ],
+      "source_ids": [
+        "S08"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "GTA IV: the Spittoon TV show reuses Red Dead Revolver story mission footage.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Red Dead Redemption first came out on May 18, 2010, for PS3 and Xbox 360; it is set in 1911.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr"
+      ],
+      "source_ids": [
+        "S19",
+        "S21"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "First released for PS3 and Xbox 360 on this day in 2010 (article dated May 18, the tenth anniversary).",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "Red Dead Redemption 2 is set in 1899, prior to the events of Red Dead Redemption, which takes place in 1911.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "Undead Nightmare, released October 26, 2010, includes a Sasquatch hunt.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr-un"
+      ],
+      "source_ids": [
+        "S20",
+        "S24"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "October 26. That's when the Undead Nightmare DLC for Red Dead Redemption will be released on Xbox Live and PSN.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S24",
+          "status": "matched",
+          "passage": "An old frontiersman warns John that Sasquatch are dangerous; John hunts them.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "An Undead Nightmare achievement called 'Six Years In The Making' refers to San Andreas's Bigfoot myth.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr-un",
+        "gtasa"
+      ],
+      "source_ids": [
+        "S08",
+        "S26"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Undead Nightmare: the 'Six Years In The Making' achievement references San Andreas' Bigfoot.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S26",
+          "status": "matched",
+          "passage": "The myth was discussed since the game was released in 2004.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "Grand Theft Auto V came out on September 17, 2013.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S23"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "GTA V was originally released on Sept. 17, 2013, for the Xbox 360 and PlayStation 3",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "In GTA V, a bookshelf in Franklin's house in the Vinewood Hills holds a book called 'Red Dead' by 'J. Marston'.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S05",
+        "S15",
+        "S14",
+        "S04"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "The book appears as a generic texture on the book shelves inside Franklin Clinton's residence on 3671 Whispymound Drive; title Red Dead, author J. Marston.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "A blue hardback labeled Red Dead by J. Marston is in the book collection in Franklin's Vinewood Hills house.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "In Franklin's apartment in GTA 5, a bookshelf holds a book titled Red Dead by J Marston.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "GTA 5 has many Red Dead books on its bookshelves, written by a J. Marston.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "Fans and writers read 'J. Marston' as Jack Marston, the bookish son in Red Dead Redemption, and Screen Rant wondered whether it hinted at a third Red Dead game.",
+      "status": "fan_theory",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S05",
+        "S15",
+        "S10",
+        "S14"
+      ],
+      "spoiler": "none",
+      "continuity": "HD",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "The author is vaguely named after Red Dead Redemption protagonists John Marston and John 'Jack' Marston Jr.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "The article suggests it more likely refers to Jack Marston.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The article suggests Jack Marston, a bookworm in RDR 2, wrote it.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "Could even be a teaser for the yet-to-be-announced Red Dead Redemption 3; more of a hint regarding Jack's fate than a full-blown confirmation.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "text": "GTA V's Sandy Shores has an Armadillo Avenue and a Cholla Springs Avenue, named after Red Dead places.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S08",
+        "S15"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Sandy Shores has Cholla Springs Avenue and Armadillo Avenue.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "Cholla Springs Avenue and Armadillo Avenue take their names from Red Dead locations.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "The surname of GTA V's Michael De Santa nods to Captain De Santa, a villain in Red Dead Redemption.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5",
+        "rdr"
+      ],
+      "source_ids": [
+        "S15",
+        "S08"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "The De Santa surname: Michael's family name nods to Red Dead's antagonist.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Other nods include the De Santa surname; Red Dead Redemption's shootout is named Captain De Santa's Downfall.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "A film called Capolavoro, shown in GTA V's cinemas, uses Red Dead Redemption footage, opening on the Blackwater clock tower.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5"
+      ],
+      "source_ids": [
+        "S08",
+        "S15"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "The Capolavoro movie features Red Dead Redemption footage.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "The opening scenes of this cinema film show the Blackwater Plaza clock tower from the game.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "The Sasquatch hunter from Undead Nightmare returns in a GTA V side mission, which sends Franklin after a Sasquatch that turns out to be a man in a costume.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5",
+        "rdr-un"
+      ],
+      "source_ids": [
+        "S08",
+        "S10",
+        "S25"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "GTA V: Sasquatch Hunter and The Last Sasquatch return from Undead Nightmare in a side mission.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The Sasquatch Hunter appears in Undead Nightmare and GTA 5, looking nearly identical in both.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S25",
+          "status": "matched",
+          "passage": "Unlocked after achieving 100% completion. Franklin pulls off its head and finds a man in a costume.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "Some people in GTA V and GTA Online wear a red John Marston T-shirt; GamesRadar reported the find in 2021.",
+      "status": "real_world_fact",
+      "games": [
+        "gta5",
+        "gtao"
+      ],
+      "source_ids": [
+        "S13",
+        "S15",
+        "S16"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "A GTA Online player has discovered a Red Dead Redemption character in the game, in the form of merch worn by NPCs (24 June 2021).",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "A Mr. Spoke bike rental vendor at Vespucci Beach wears a red tribute shirt; other NPCs in GTA Online also wear it.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "Some NPCs wear a red John Marston shirt, notably in the mission Daddy's Little Girl.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In GTA Online's character creator, John Marston can be picked as your character's father; the GTA wiki calls this non-canon.",
+      "status": "real_world_fact",
+      "games": [
+        "gtao"
+      ],
+      "source_ids": [
+        "S16",
+        "S15",
+        "S08"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "In the Heritage system, John Marston is one of the possible fathers a player could choose.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "John Marston can also be picked as the player's father in GTA Online's character creation.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "GTA Online: a John Marston father option appears in character creation, which the page says is non-canon.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "Red Dead Redemption 2 came out on October 26, 2018, and is set in 1899.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S18",
+        "S21"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "We're excited to announce that Red Dead Redemption 2 is now available worldwide for Xbox One (October 26, 2018).",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "Red Dead Redemption 2 is set in 1899.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In Red Dead Redemption 2, Dutch gives the alias 'Aiden O'Malley', the name of a character in GTA IV.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2",
+        "gta4"
+      ],
+      "source_ids": [
+        "S17",
+        "S08"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "Dutch gives the name Aiden O'Malley when asked for his name on Guarma; also a character in GTA 4's Tunnel of Death mission.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Dutch's alias Aiden O'Malley comes from GTA IV.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "Red Dead Redemption 2's serial killer, Edmund Lowry Jr., echoes GTA IV's serial killer, Eddie Low.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2",
+        "gta4"
+      ],
+      "source_ids": [
+        "S17",
+        "S08"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "RDR2's serial killer Edmund Lowry resembles GTA 4's serial killer, Eddie Low.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Edmund Lowry Jr. is named after GTA IV's Eddie Low.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "In Red Dead Redemption 2, a stranger called Francis Sinclair has a birthmark, and his cabin has a drawing of time travel beneath a bald man with a birthmark; fans link it to Kraff, the figure behind GTA's Epsilon Program.",
+      "status": "fan_theory",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S10",
+        "S08"
+      ],
+      "spoiler": "none",
+      "continuity": "RDR",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Francis Sinclair in RDR 2 has a 1920s accent and a birthmark, and his cabin has a drawing of time travel beneath a bald man with a birthmark. Fans link the bald man to Kraff, from the GTA Epsilon Program.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "Francis Sinclair's birthmark resembles the Epsilon Program's Kraff birthmark.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "Dataminers found an unused Red Dead Redemption 2 boat texture listing ship names, including 'The Leonida'; TheGamer reported it in January 2026.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S12",
+        "S01"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Dataminers have discovered an unused texture; a boat texture lists names meant for ships, including The Leonida (shared by GameRoll_, credited to SonekaSpeedruns; 31 January 2026).",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "GTA V's Florida became Leonida in GTA 6.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In December 2025, Red Dead Redemption 2 players found a spider symbol carved into a telegraph pole; laid on the map, it points to eight spiderwebs, and the clues lead on to poles, Fort Wallace and guitars.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S06",
+        "S11"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "The wheels started turning in December, when players discovered a weird spider symbol carved into a pole; placing that symbol on the map points to eight spiderwebs; the trail leads to Fort Wallace and guitars.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "RDR2's Spider Dream Mystery, a puzzle involving spider webs; players found it in December 2025, more than seven years after the game's release, and have not reached a conclusion.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "Former Rockstar QA tester Adam Butterworth said: 'Absolutely wild people have found this. I remember hearing about this and thinking it would never be discovered.'",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S07",
+        "S11"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Absolutely wild people have found this. I remember hearing about this and thinking it would never be discovered. (Adam Butterworth, former Rockstar Games QA tester)",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Former Rockstar developer Adam Butterworth expressed surprise at the community's discovery.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "Some players think the Red Dead Redemption 2 webs tie to similar webs on GTA V's Mount Chiliad; PC Gamer called that a stretch and quoted a former developer saying some Easter eggs are put in just to mess with people.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2",
+        "gta5"
+      ],
+      "source_ids": [
+        "S06"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Some players think the RDR2 webs are tied to similar webs on Mount Chiliad in GTA 5; the article calls this a stretch: With all Easter eggs, sometimes you just put them in to mess with people.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "GTA VI's second trailer (May 2025) shows dollar bills carrying President Thaddeus Waxman, who led the country during Red Dead Redemption 2.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6",
+        "rdr2"
+      ],
+      "source_ids": [
+        "S04",
+        "S02",
+        "S01"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "President Thaddeus Waxman's face and frowning moustache on the flying dollar bills; Waxman led the country during RDR2's events (8 May 2025).",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Presidents on dollar bills shown in GTA 6's second trailer, including Thaddeus Waxman.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "A president on the cash matching RDR presidents, spotted in pre-release material.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "GTA VI launched on November 19, 2026.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S22"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "Its first day, 19 November 2026; estimates through end of day November 19th worldwide.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "In GTA VI, a western novel, 'The Cowboy's Prayer Is to Die Young', names Blackwater and Armadillo and describes the outlaw Flaco Hernandez's body being found at Cairn Lake, events and places from Red Dead.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S02",
+        "S01",
+        "S03"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Book, The Cowboy's Prayer Is to Die Young: describes Flaco Hernandez's body found at Cairn Lake and names places like Blackwater and Armadillo.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "A book in Brian's Marina references RDR1 and RDR2, including a gunslinger from RDR2, the locations Blackwater and New Austin, and the demise of outlaw Flaco Hernandez.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "A Western novel at Brian's Marina references RDR 2 events, including Flaco Hernandez's death.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "Some cars in GTA VI carry New Austin licence plates; New Austin is Red Dead's version of Texas.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "New Austin license plates on some GTA 6 cars. New Austin is Red Dead's version of Texas.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "New Austin license plates on random vehicles around Leonida.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "New Austin license plates: the strongest evidence that GTA and RDR share a universe, though the plates don't confirm RDR's events happened in the same universe.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "A 'Genuine Cowboy Hat' resembling Arthur Morgan's is for sale at a GTA VI yard sale in Port Gellhorn for $35.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S02",
+        "S01",
+        "S03"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Genuine Cowboy Hat: a yard sale on Orchard Avenue in southern Port Gellhorn, priced at $35; resembles Arthur Morgan's hat.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "A hat resembling Arthur Morgan's.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "A Genuine Cowboy Hat for sale; a callback, not proof.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "At a western-themed mini-golf course in GTA VI, a tiny cowboy figure that looks like Arthur Morgan rides a chihuahua; the street outside is Valentine Drive, after the Red Dead town.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S02",
+        "S01"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Tiny Arthur Morgan on a Chihuahua at Frontier Adventure Golf in Waning Sands (Ride 'Em Chihuahua); Valentine Drive outside, named after the RDR2 town of Valentine.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "A western-themed mini-golf course with a small dog carrying a cowboy doll the author identifies as Arthur Morgan.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "GTA VI's gun shops sell Duke Arms ammunition, a brand adapted from Red Dead; the boxes carry the year 1853 in Roman numerals.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S02",
+        "S08"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Duke Arms ammunition at Ammu-Nation stores across Leonida; the boxes show MDCCCLIII, or 1853.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "GTA VI: the Duke Arms Company is adapted from Red Dead.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "A GTA VI poster advertises the 'Rad Dads Redemption Tour', a play on Red Dead Redemption.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Rad Dads Redemption Tour poster outside Three Sheets Liquor in Key Lento, a play on Red Dead Redemption.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "In December 2026, players reported a sign in GTA VI reading 'The spider infestation problem is mostly resolved', and linked it to Red Dead Redemption 2's spider mystery.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S11"
+      ],
+      "spoiler": "minor",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Players also reported a sign in Brian's lockup reading The spider infestation problem is mostly resolved; xGarbett asked whether the Spider Web Mystery from RDR2 is now in GTA 6 (December 2026).",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "Red Dead Redemption 2 names real places such as New York and San Francisco, where GTA uses fictional cities.",
+      "status": "real_world_fact",
+      "games": [
+        "rdr2"
+      ],
+      "source_ids": [
+        "S04",
+        "S03"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S04",
+          "status": "matched",
+          "passage": "A counterpoint: RDR2 often uses real places like New York and San Francisco, where GTA uses fictionalized versions.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Continuity conflict: RDR 2 mentions New York City, which is Liberty City in GTA's universe.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Kotaku notes the two series' lore doesn't line up, that Rockstar has retconned such things before, and concludes Rockstar is playing around with the idea rather than confirming it.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "The lore of both franchises has discrepancies, and Rockstar has retconned such issues before; Rockstar is playing around with that idea rather than confirming a shared universe. No Rockstar statement is quoted.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "Rockstar has not officially confirmed that the two series share a universe.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6",
+        "rdr2"
+      ],
+      "source_ids": [
+        "S09",
+        "S01",
+        "S03"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "There's no official confirmation from Rockstar Games that any narrative link exists.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S01",
+          "status": "matched",
+          "passage": "None (no Rockstar statement) are quoted; all claims come from fans, discoveries or the author's analysis.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S03",
+          "status": "matched",
+          "passage": "Final verdict: No, GTA 6 and Red Dead Redemption 2 do not share a universe; the references are simply easter eggs.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "A fan theory holds that GTA VI's Jason Duval descends from Arthur Morgan, based on face comparisons and a 'Morgan revolver' in GTA VI.",
+      "status": "fan_theory",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S09",
+        "S02"
+      ],
+      "spoiler": "none",
+      "continuity": "HD",
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "Jason Duval may be a descendant of Arthur Morgan; side-by-side comparisons of their faces; a weapon called the Morgan revolver in GTA 6, which fans read as a nod to Arthur.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "The page speculates that Jason Duval may be related to Arthur Morgan, but states this has no confirmed connection.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "text": "Den of Geek points out that Rockstar reuses archetypes like the rugged outlaw, so a resemblance may be house style rather than a story link.",
+      "status": "real_world_fact",
+      "games": [
+        "gta6"
+      ],
+      "source_ids": [
+        "S09"
+      ],
+      "spoiler": "none",
+      "continuity": null,
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "Rockstar reuses archetypes like rugged outlaws, so the resemblance may reflect its design style rather than a story connection.",
+          "accessed": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "text": "Inside GTA's world, Red Dead mostly appears as something people made: a book on a shelf, a film in the cinema, a T-shirt, a novel and a tour poster.",
+      "status": "interpretation",
+      "games": [
+        "gta5",
+        "gta6"
+      ],
+      "source_ids": [
+        "S05",
+        "S08",
+        "S02"
+      ],
+      "spoiler": "none",
+      "continuity": "HD",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "J. Marston wrote Red Dead, published by Spines Press, a book texture on shelves.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "The Capolavoro movie features Red Dead Redemption footage; a John Marston T-shirt.",
+          "accessed": "2026-12-22"
+        },
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "A western novel in a marina office; a Rad Dads Redemption Tour poster.",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "notes": "The episode's own reading of C07, C11, C13, C25 and C30, narrated as a reading. The New Austin plates (C26) are the exception and are narrated as such."
+    }
+  ],
+  "open_questions": [
+    "C34: Rockstar may comment after recording; the narration dates the status to December 2026.",
+    "C01, C02, C05, C19, C30 and C31 each rest on one source or one source family; narrated as reported.",
+    "C25-C31 locations come from fan guides and press in the weeks after GTA VI's launch, not checked in-game.",
+    "Game Rant (S15) says a GTA V Pisswasser ad uses Red Dead 2 footage while the GTA wiki (S08) describes GTA IV's Pisswasser ads; the conflict is unresolved, so the ads are left out."
+  ]
+}
