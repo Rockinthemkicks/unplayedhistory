@@ -1,21 +1,72 @@
 {
  "videos": [
   {
+   "id": "7nsgKefenIE",
+   "title": "Are GTA and Red Dead the Same World? Every Clue, 2004-2026 (GTA 6 Spoilers)",
+   "published": "2026-12-23",
+   "age_days": 5,
+   "minutes": 6.98,
+   "production": "gta-red-dead-same-world",
+   "views": 308,
+   "avg_view_pct": 24.63,
+   "avg_view_min": 1.72,
+   "retention_30s": 46.8,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": 0,
+   "likes": 3,
+   "top_traffic": "SUBSCRIBER",
+   "features": {
+    "words": 980,
+    "opening_words": 54,
+    "chapters": 7,
+    "graphics_share": 0.1,
+    "new_pictures": 30,
+    "looks": [
+     "frontier",
+     "hd_universe",
+     "neutral",
+     "vice_city"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": [
+    {
+     "at": "0:20",
+     "fall_pct": 12.2,
+     "chapter": "ch01",
+     "line": "Thirteen years later, GTA VI cars carry plates from a state that only exists in Red Dead."
+    },
+    {
+     "at": "0:29",
+     "fall_pct": 4.9,
+     "chapter": "ch02",
+     "line": "The trail starts small. Red Dead Revolver came out in 2004, and one of its chapters is called End of the Line. That's also the name of San Andreas's final mission."
+    },
+    {
+     "at": "5:01",
+     "fall_pct": 3.7,
+     "chapter": "ch05",
+     "line": "At a western mini-golf course, a tiny cowboy who looks like Arthur rides a chihuahua. The street outside is Valentine Drive, named after a Red Dead town."
+    }
+   ]
+  },
+  {
    "id": "WuJmLvACdB4",
    "title": "Every 3D-Era GTA Protagonist: How They Rose & What Happened After",
    "published": "2026-12-20",
-   "age_days": 1,
+   "age_days": 8,
    "minutes": 12.2,
    "production": "every-3d-protagonist",
    "views": 0,
-   "avg_view_pct": null,
+   "avg_view_pct": 0,
    "avg_view_min": 0.0,
    "retention_30s": null,
    "ctr_pct": null,
    "impressions": null,
-   "subs": null,
-   "likes": null,
-   "top_traffic": "-",
+   "subs": 0,
+   "likes": 0,
+   "top_traffic": "NO_LINK_OTHER",
    "features": {
     "words": 1818,
     "opening_words": 77,
@@ -36,10 +87,10 @@
    "id": "E-KsiZzUVy0",
    "title": "Every Vice City: How One Fake Miami Became Three Different Cities (1997-2026)",
    "published": "2026-12-18",
-   "age_days": 3,
+   "age_days": 10,
    "minutes": 7.85,
    "production": "every-vice-city",
-   "views": 0,
+   "views": 1,
    "avg_view_pct": 0,
    "avg_view_min": 0.0,
    "retention_30s": null,
@@ -47,7 +98,7 @@
    "impressions": null,
    "subs": 0,
    "likes": 0,
-   "top_traffic": "NO_LINK_OTHER",
+   "top_traffic": "YT_SEARCH",
    "features": {
     "words": 1091,
     "opening_words": 54,
@@ -68,7 +119,7 @@
    "id": "-5EbtNiczbI",
    "title": "The Dark History of Vice City Before GTA 6",
    "published": "2026-12-15",
-   "age_days": 6,
+   "age_days": 13,
    "minutes": 9.53,
    "production": "vice-city-dark-history",
    "views": 0,
