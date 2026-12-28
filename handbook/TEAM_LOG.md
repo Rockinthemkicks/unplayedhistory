@@ -32,6 +32,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Insights] Finished — 2026-12-27 23:10 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-21)
+• Key findings:
+   – Instagram @unplayedhistory: 0 posts this week, 0 followers (+0 vs last week)
+   – Facebook Unplayed History: 0 posts this week, 0 followers (+0 vs last week)
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] Finished — 2026-12-22 11:28 · Workflow 02
 • Did: Weekly run: playbook has no viewer data (all uploads private), so outside benchmarks; scouted 5 leads (channel/topic_leads.md); made episode 5 'Are GTA and Red Dead the Same World?' with the 20-25 s cold open; private upload 7nsgKefenIE on @unplayedhistorymedia, $3.43, QC passed
 • Next: Owner makes episodes 1-5 public so the playbook gets data; thumbnail 403 needs channel phone verification
