@@ -30,3 +30,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 02 doc: add 'footage: yes/no, rights notes saved' to the Manager's episode report line so it can be compared with the Producer's rights-notes line.
 - PROPOSED: Workflow 01 doc: when there are no public videos, the Insights report must say 'no public videos to analyse' instead of a generic 'nothing new'.
 - PROPOSED: Still waiting from last week's review (no change here): NEEDS ATTENTION status on blocked Insights sources, the Facebook #10 note in Workflow 07, the TikTok handle comparison, and the two troubleshooting rows.
+
+### 2026-12-28 03:20 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 01 and 07 code: when no uploads or posts are public, or a source errored last run, the report should say so itself ('no data: all uploads private', 'baseline unverified') instead of printing 'nothing new' or '+0 vs last week'.
+- PROPOSED: Workflow 03 doc: add 'Uploaded to: @handle (matches expect: yes/no)' and 'Footage notes: N real clips / N generated pad' as required lines in the Producer report.
+- PROPOSED: Workflow 02 doc: make 'sources count' and 'flagged items' required fields in the Manager's episode report, and list owner-pending actions under Blocked.
+- PROPOSED: Owner decision: decide whether to make episodes 1-5 public (clip rights approval still applies to any episode that has a real clip note), so Workflow 01 gets viewer data. Also complete the phone verification so thumbnail uploads stop failing with 403.
