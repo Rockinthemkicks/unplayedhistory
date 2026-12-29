@@ -1,0 +1,112 @@
+{
+  "status": "Agent outline 2026-12-15",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Nobody Was There",
+      "purpose": "Cold open (experiment: 20-25 s), with the GTA VI spoiler warning.",
+      "target_words": 62,
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C05",
+        "C40",
+        "C47"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "Something in the Woods",
+      "purpose": "San Andreas, 2004-2024: the rumour, the hoaxes, the doctored quote, the causes.",
+      "target_words": 225,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "The Rat in the Tunnels",
+      "purpose": "GTA IV: a real secret nobody doubted, and a fake one nobody dropped.",
+      "target_words": 160,
+      "claim_ids": [
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "Rockstar Plays Along",
+      "purpose": "Undead Nightmare (2010) and GTA V's The Last One (2013).",
+      "target_words": 150,
+      "claim_ids": [
+        "C20",
+        "C21",
+        "C22"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "The Golden Plants",
+      "purpose": "2015-2016: the hidden, playable Bigfoot and the beast hunt.",
+      "target_words": 165,
+      "claim_ids": [
+        "C03",
+        "C23",
+        "C24",
+        "C25"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "The Mural on the Mountain",
+      "purpose": "Mount Chiliad, 2013-2025.",
+      "target_words": 205,
+      "claim_ids": [
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Gliding Man",
+      "purpose": "GTA VI side secrets: the Skunk Ape quest and the unsolved logbooks.",
+      "target_words": 225,
+      "claim_ids": [
+        "C40",
+        "C41",
+        "C43",
+        "C44",
+        "C45",
+        "C46",
+        "C47"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "Still Looking",
+      "purpose": "Conclusion and the comment question.",
+      "target_words": 100,
+      "claim_ids": [
+        "C08",
+        "C42",
+        "C47",
+        "C50"
+      ]
+    }
+  ]
+}

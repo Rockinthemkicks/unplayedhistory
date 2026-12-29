@@ -1,0 +1,1084 @@
+{
+  "title": "Are GTA and Red Dead the Same World? Every Clue, 2004-2026 (GTA 6 Spoilers)",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "A house above Los Santos. On the shelf, a blue book. Title: Red Dead. Author: J. Marston.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "The Book on the Shelf",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_shelf",
+          "kind": "illustration",
+          "prompt": "Quiet, intriguing, non-graphic. A sun-bleached modern Southern California hillside neighbourhood at golden hour seen through big windows; in the foreground a modern bookshelf with one faded blue hardback slightly pulled out, its spine blank. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "Light spoilers ahead: GTA VI Easter eggs and Red Dead side content. No main-story spoilers.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "The Book on the Shelf",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v002",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "SPOILER WARNING",
+          "lines": [],
+          "rows": [
+            [
+              "GTA VI",
+              "Easter eggs only"
+            ],
+            [
+              "RED DEAD",
+              "side content only"
+            ],
+            [
+              "MAIN STORIES",
+              "no spoilers"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_shelf",
+          "look": "hd_universe"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "Thirteen years later, GTA VI cars carry plates from a state that only exists in Red Dead.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "The Book on the Shelf",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_plate",
+          "kind": "illustration",
+          "prompt": "Bright, playful, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings; the rear of a parked pastel convertible with a blank, sun-faded licence plate showing a tiny painted cactus and longhorn skull motif. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "One world? Here's every clue.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "The Book on the Shelf",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v004",
+          "kind": "reuse",
+          "of": "img_shelf",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 0.6
+    },
+    {
+      "scene_number": 5,
+      "narration": "The trail starts small. Red Dead Revolver came out in 2004, and one of its chapters is called End of the Line. That's also the name of San Andreas's final mission.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Borrowed Parts",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v005",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_rails",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock; a lonely railroad track running to the horizon, ending at a wooden buffer stop with a lantern. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "Four years later, GTA IV had a TV show called Spittoon, built from Red Dead Revolver's own footage.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Borrowed Parts",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_tv",
+          "kind": "illustration",
+          "prompt": "Retro, wry, non-graphic. A boxy 2000s television in a dim city apartment, its screen glowing with a blurry sunset western scene of a horse and riders. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "Then, on May 18th, 2010, came Red Dead Redemption, set in 1911.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Borrowed Parts",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_town",
+          "kind": "illustration",
+          "prompt": "Epic, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock; a wide desert valley with a small frontier town of wooden storefronts and a church steeple, telegraph poles marching past. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "That October, its Undead Nightmare add-on sent players hunting Sasquatch. One of its achievements is called Six Years in the Making. San Andreas, and its Bigfoot rumours, had arrived six years earlier.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "Borrowed Parts",
+      "claim_ids": [
+        "C04",
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_footprints",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. An old-west pine forest under a sickly green moon, huge shaggy footprints in mud beside a hunting cabin with a lantern. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v010",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "SIX YEARS",
+          "lines": [],
+          "rows": [
+            [
+              "2004",
+              "San Andreas: the Bigfoot rumours"
+            ],
+            [
+              "2010",
+              "Undead Nightmare: Six Years in the Making"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_footprints",
+          "look": "frontier"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 9,
+      "narration": "GTA V came out on September 17th, 2013, and that's when the references stopped being one-offs.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v011",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_ls",
+          "kind": "illustration",
+          "prompt": "Wide, sunny, non-graphic. A sun-bleached modern Southern California hillside neighbourhood: a sprawling hazy city below dry hills, a big sign-shaped silhouette on a ridge left blank. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "Back to that bookshelf. It's in Franklin's house in the Vinewood Hills: a blue hardback, Red Dead, by J. Marston.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v013",
+          "kind": "reuse",
+          "of": "img_shelf",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v014",
+          "kind": "reuse",
+          "of": "img_shelf",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "Who is J. Marston? Many fans think it's Jack, the bookish son in Red Dead Redemption. Screen Rant even wondered if it might hint at a third game. That's a theory, not a fact.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_reader",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. A teenage boy's corner in an old farmhouse, seen from behind, reading by an oil lamp, a stack of worn books and a notebook beside him. No face visible, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v016",
+          "kind": "reuse",
+          "of": "img_reader",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "Out in the desert town of Sandy Shores, two streets are named Armadillo Avenue and Cholla Springs Avenue. Both are places in Red Dead.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_sandy",
+          "kind": "illustration",
+          "prompt": "Dusty, sunny, non-graphic. A run-down modern desert town of trailers and a gas station beside a dry lake, two blank green street signs on one pole. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v018",
+          "kind": "reuse",
+          "of": "img_sandy",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "Even a main character's name points west. Michael De Santa shares his surname with Captain De Santa, a villain from Red Dead Redemption.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_cap",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. An old Mexican-style army officer's cap and sabre on a dusty table beside a modern pair of designer sunglasses and a golf glove. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v020",
+          "kind": "reuse",
+          "of": "img_cap",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "Go to the cinema in Los Santos and you can watch a film called Capolavoro. It opens on a clock tower from Red Dead's city of Blackwater, using Red Dead Redemption footage.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_cinema",
+          "kind": "illustration",
+          "prompt": "Cinematic, non-graphic. Rows of empty red velvet cinema seats in the dark facing a big screen that shows a sepia frontier street with a clock tower. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v022",
+          "kind": "reuse",
+          "of": "img_cinema",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "And the Sasquatch hunter from Undead Nightmare is back, looking almost the same. He sends Franklin after one more Sasquatch. This time it's a man in a costume.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_costume",
+          "kind": "illustration",
+          "prompt": "Wry, non-graphic. A foggy modern pine forest; a shaggy ape costume's empty head lies on the grass beside a hunting rifle case. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v024",
+          "kind": "reuse",
+          "of": "img_costume",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "Online, the nods turned into merchandise. In 2021 a GTA Online player spotted people wearing a red John Marston T-shirt.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_shirt",
+          "kind": "illustration",
+          "prompt": "Bright, playful, non-graphic. A sun-bleached modern Southern California hillside neighbourhood beach boardwalk; a red T-shirt with an abstract cowboy-hat silhouette on a rental stand mannequin, bikes behind. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v026",
+          "kind": "reuse",
+          "of": "img_shirt",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "And when you make a GTA Online character, you can pick John Marston as your dad. The GTA wiki calls that non-canon.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "J. Marston, Author",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "v027",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "GTA V AND ONLINE",
+          "lines": [],
+          "rows": [
+            [
+              "THE BOOK",
+              "Red Dead, by J. Marston"
+            ],
+            [
+              "THE STREETS",
+              "Armadillo, Cholla Springs"
+            ],
+            [
+              "THE FILM",
+              "Capolavoro"
+            ],
+            [
+              "THE SHIRT",
+              "John Marston"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_ls",
+          "look": "hd_universe"
+        },
+        {
+          "id": "v028",
+          "kind": "reuse",
+          "of": "img_ls",
+          "motion": "pan_left"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 18,
+      "narration": "The references run both ways. Red Dead Redemption 2 came out on October 26th, 2018, set in 1899.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "v029",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_camp",
+          "kind": "illustration",
+          "prompt": "Majestic, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock, but greener: snowy mountains above a river valley at dawn, a covered-wagon camp with campfire smoke. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "When the gang's leader, Dutch, needs a fake name, he uses Aiden O'Malley. That's a character from GTA IV.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_ledger",
+          "kind": "illustration",
+          "prompt": "Shadowy, non-graphic. An 1890s hotel ledger on a wooden desk, a fountain pen mid-signature, the handwriting just an illegible scrawl, a gas lamp. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Its serial killer is Edmund Lowry Jr. GTA IV's serial killer was Eddie Low.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_alley",
+          "kind": "illustration",
+          "prompt": "Ominous, non-graphic. A foggy 1890s city alley at night with gas lamps, a single dropped bowler hat on wet cobbles, nobody there. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v033",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "SAME NAMES",
+          "lines": [],
+          "rows": [
+            [
+              "GTA IV",
+              "Aiden O'Malley · Eddie Low"
+            ],
+            [
+              "RED DEAD 2",
+              "Dutch's alias · Edmund Lowry Jr."
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_alley",
+          "look": "frontier"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "Then there's Francis Sinclair, a stranger with a birthmark and a drawing of time travel in his cabin. Some fans link him to Kraff, the bald figure behind GTA's Epsilon Program. That's a theory too.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_cabin",
+          "kind": "illustration",
+          "prompt": "Mysterious, non-graphic. Inside a remote log cabin, a charcoal sketch pinned to the wall of swirling circles and a bald head in profile, a telescope by the window. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v035",
+          "kind": "reuse",
+          "of": "img_cabin",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "Dataminers later found an unused boat texture in the game's files with a list of ship names. One of them is The Leonida, and Leonida is GTA VI's state.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_boat",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. An 1890s steamboat moored at a misty river dock, its painted name board blank and weathered. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v037",
+          "kind": "reuse",
+          "of": "img_boat",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "And in December 2025, seven years after launch, players found a spider carved into a telegraph pole. Laid over the map, it pointed to eight spiderwebs, then to more poles, Fort Wallace, and guitars.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_pole",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A dusty 1890s frontier landscape, golden low sun, sagebrush and red rock at dusk; a weathered telegraph pole with a small spider shape carved into the wood, a dewy web between the crossbar and wire. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_web",
+          "kind": "illustration",
+          "prompt": "Eerie, beautiful, non-graphic. A huge dewy spiderweb between two pine branches at night, catching moonlight, a few feathers caught in it. No people, no logos, no readable text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "A former Rockstar tester, Adam Butterworth, said he never thought it would be discovered.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "v040",
+          "kind": "reuse",
+          "of": "img_web",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "Some players think the webs connect to the ones on GTA V's Mount Chiliad. PC Gamer called that a stretch, and quoted a former developer: sometimes Easter eggs are just there to mess with people.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Going the Other Way",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_mountain",
+          "kind": "illustration",
+          "prompt": "Mysterious, non-graphic. A lone mountain summit at night with a faint spiderweb pattern glowing on a rock face, a cable car station far below. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v042",
+          "kind": "reuse",
+          "of": "img_mountain",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 26,
+      "narration": "GTA VI kept the trail going before it was even out. In its second trailer, in May 2025, the dollar bills show Thaddeus Waxman, the president during Red Dead Redemption 2.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v043",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_bills",
+          "kind": "illustration",
+          "prompt": "Lively, non-graphic. Paper bills fluttering through neon pink light, the portraits on them only vague engraved ovals. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "The game launched on November 19th, 2026. The next day, Kotaku was already writing up Red Dead clues.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C24",
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "img_skyline",
+          "kind": "illustration",
+          "prompt": "Bright, energetic, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings at dusk: a causeway over turquoise water leading to a glittering skyline. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "On a marina office shelf there's a western novel, The Cowboy's Prayer Is to Die Young. It names Blackwater and Armadillo, and it tells how the outlaw Flaco Hernandez was found dead at Cairn Lake. Flaco is a gunslinger from Red Dead 2.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "img_novel",
+          "kind": "illustration",
+          "prompt": "Cosy, non-graphic. A cluttered seaside marina office, a bookshelf with a pulpy western paperback face-out, its cover a painted desert sunset with no title. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v047",
+          "kind": "reuse",
+          "of": "img_novel",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v048",
+          "kind": "reuse",
+          "of": "img_novel",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "Then the plates. Some cars in GTA VI carry New Austin licence plates. New Austin is Red Dead's Texas. Beebom calls them the strongest evidence of all.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v049",
+          "kind": "reuse",
+          "of": "img_plate",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v050",
+          "kind": "reuse",
+          "of": "img_plate",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "At a yard sale in Port Gellhorn there's a Genuine Cowboy Hat for 35 dollars. It looks a lot like Arthur Morgan's.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "img_hat",
+          "kind": "illustration",
+          "prompt": "Sunny, wry, non-graphic. A humid modern subtropical Florida-like coast, palms and pastel buildings suburb; a folding table at a yard sale with a battered brown flat-brimmed cowboy hat, an old lamp and a box of records, a handwritten price card with no readable text. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v052",
+          "kind": "reuse",
+          "of": "img_hat",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "At a western mini-golf course, a tiny cowboy who looks like Arthur rides a chihuahua. The street outside is Valentine Drive, named after a Red Dead town.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "img_golf",
+          "kind": "illustration",
+          "prompt": "Kitsch, bright, non-graphic. A western-themed mini-golf hole with a fibreglass cactus and saloon front, a small toy cowboy figure riding a toy chihuahua on the green. No people, no logos, no readable text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v054",
+          "kind": "reuse",
+          "of": "img_golf",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "Gun shops sell Duke Arms ammunition, a brand from Red Dead, and the boxes carry 1853 in Roman numerals. There's even a poster for the Rad Dads Redemption Tour.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C29",
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "img_ammo",
+          "kind": "illustration",
+          "prompt": "Gritty, non-graphic. A modern shop counter with stacked vintage-style ammunition boxes printed with an old-west eagle and blank Roman-numeral bands. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v056",
+          "kind": "reuse",
+          "of": "img_ammo",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "And in December, players spotted a sign: the spider infestation problem is mostly resolved. Red Dead's spider hunters noticed.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Leonida's Bookshelf",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "id": "v057",
+          "kind": "reuse",
+          "of": "img_web",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v058",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "GTA VI",
+          "lines": [],
+          "rows": [
+            [
+              "THE MONEY",
+              "President Waxman"
+            ],
+            [
+              "THE NOVEL",
+              "Blackwater, Armadillo"
+            ],
+            [
+              "THE PLATES",
+              "New Austin"
+            ],
+            [
+              "THE SIGN",
+              "spiders, mostly resolved"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_skyline",
+          "look": "vice_city"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 34,
+      "narration": "So, one world? Here's the problem. Red Dead Redemption 2 names real places, like New York and San Francisco. In GTA, New York is Liberty City.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Case Against",
+      "claim_ids": [
+        "C32"
+      ],
+      "visuals": [
+        {
+          "id": "v059",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v060",
+          "kind": "text_card",
+          "style": "compare",
+          "heading": "THE SAME COAST?",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "New York",
+            "Liberty City"
+          ],
+          "left": {
+            "label": "RED DEAD 2",
+            "sub": "names New York",
+            "image": "img_alley",
+            "look": "frontier"
+          },
+          "right": {
+            "label": "GTA",
+            "sub": "has Liberty City",
+            "image": "img_skyline",
+            "look": "hd_universe"
+          }
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "And look at what the clues actually are. A book. A film. A T-shirt. A novel. A tour poster. One reading is that, inside GTA's world, Red Dead is a story people tell, not history.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Case Against",
+      "claim_ids": [
+        "C37"
+      ],
+      "visuals": [
+        {
+          "id": "v061",
+          "kind": "reuse",
+          "of": "img_cinema",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v062",
+          "kind": "reuse",
+          "of": "img_novel",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "The licence plates are the one clue that doesn't fit that reading, and even Beebom says they don't prove the events happened.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Case Against",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v063",
+          "kind": "reuse",
+          "of": "img_plate",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v064",
+          "kind": "reuse",
+          "of": "img_plate",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "Kotaku points out that the two series' lore doesn't line up, and that Rockstar has retconned things before. Its verdict: Rockstar is playing with the idea.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Case Against",
+      "claim_ids": [
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "img_puppet",
+          "kind": "illustration",
+          "prompt": "Playful, non-graphic. A puppeteer's hands seen from above, holding strings attached to a tiny wooden cowboy and a tiny wooden sports car on a stage. No faces, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v066",
+          "kind": "reuse",
+          "of": "img_puppet",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "And Rockstar itself? It has never confirmed a shared universe.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "The Case Against",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "img_podium",
+          "kind": "illustration",
+          "prompt": "Quiet, non-graphic. An empty press-conference podium with a microphone under a single spotlight, blank backdrop. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 39,
+      "narration": "Which leaves the boldest theory. Some fans believe Jason, one of GTA VI's two leads, is descended from Arthur Morgan. They compare faces, and point to a Morgan revolver in the game.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Same Blood?",
+      "claim_ids": [
+        "C35"
+      ],
+      "visuals": [
+        {
+          "id": "v068",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_photo",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. An old sepia photograph of a cowboy seen from behind on a porch, lying on a modern car dashboard in Florida sunlight. No face visible, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "Den of Geek's counterpoint: Rockstar reuses the rugged outlaw type. A resemblance might just be house style.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Same Blood?",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "v070",
+          "kind": "reuse",
+          "of": "img_photo",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 41,
+      "narration": "So here's where it stands in December 2026. More than twenty winks, in both directions. No confirmation.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Same Blood?",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "v_clues",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "EVERY CLUE",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "twenty",
+            "winks",
+            "directions",
+            "confirmation"
+          ],
+          "events": [
+            {
+              "year": 2004,
+              "label": "END OF THE LINE",
+              "sub": "Red Dead Revolver",
+              "look": "frontier"
+            },
+            {
+              "year": 2013,
+              "label": "J. MARSTON",
+              "sub": "GTA V",
+              "look": "hd_universe"
+            },
+            {
+              "year": 2018,
+              "label": "AIDEN O'MALLEY",
+              "sub": "Red Dead 2",
+              "look": "frontier"
+            },
+            {
+              "year": 2026,
+              "label": "NEW AUSTIN",
+              "sub": "GTA VI",
+              "look": "vice_city"
+            }
+          ],
+          "reveal_from_empty": true,
+          "bg_of": "img_town",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "scene_number": 42,
+      "narration": "Same world, or the same storytellers? Tell me which clue convinced you, in the comments.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Same Blood?",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v072",
+          "kind": "reuse",
+          "of": "img_shelf",
+          "motion": "zoom_in"
+        }
+      ],
+      "pause_after": 3.0
+    }
+  ],
+  "status": "Agent draft 2026-12-22; approvals recorded only when every free check passes"
+}

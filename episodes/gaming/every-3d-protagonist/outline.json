@@ -1,0 +1,166 @@
+{
+  "status": "EDITORIALLY APPROVED (2026-12-01)",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Six Lives, One World",
+      "purpose": "Hook: six protagonists whose stories cross, in one shared world.",
+      "target_words": 80,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C10",
+        "C17",
+        "C25",
+        "C120",
+        "C152"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "Victor Vance: The Soldier",
+      "purpose": "1984. The man who wanted out.",
+      "target_words": 270,
+      "claim_ids": [
+        "C110",
+        "C111",
+        "C112",
+        "C113",
+        "C115",
+        "C116",
+        "C120",
+        "C131",
+        "C132",
+        "C138",
+        "C141",
+        "C147",
+        "C150",
+        "C153",
+        "C165"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "Tommy Vercetti: The Inheritor",
+      "purpose": "1986. The man who took the city.",
+      "target_words": 230,
+      "claim_ids": [
+        "C33",
+        "C53",
+        "C118",
+        "C119",
+        "C120",
+        "C121",
+        "C122",
+        "C123",
+        "C135",
+        "C144",
+        "C145",
+        "C148",
+        "C158",
+        "C159",
+        "C163"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "Carl Johnson: The One Who Came Home",
+      "purpose": "1992. The man who went back for his family.",
+      "target_words": 290,
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C43",
+        "C44",
+        "C45",
+        "C46"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "Toni Cipriani: The Loyal Soldier",
+      "purpose": "1998. The man who stayed loyal.",
+      "target_words": 270,
+      "claim_ids": [
+        "C03",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C47",
+        "C48",
+        "C49",
+        "C54",
+        "C55",
+        "C58"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "Mike: The Forgotten One",
+      "purpose": "2000. The man who got out.",
+      "target_words": 200,
+      "claim_ids": [
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C52",
+        "C56"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "Claude: The Silent One",
+      "purpose": "2001. The man who never spoke.",
+      "target_words": 280,
+      "claim_ids": [
+        "C23",
+        "C24",
+        "C25",
+        "C26",
+        "C28",
+        "C29",
+        "C39",
+        "C40",
+        "C41",
+        "C50",
+        "C57",
+        "C159",
+        "C162"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "What They Share",
+      "purpose": "The pattern across six lives.",
+      "target_words": 140,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C13",
+        "C17",
+        "C20",
+        "C26",
+        "C30",
+        "C33",
+        "C42",
+        "C47",
+        "C120"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "sources": [
+    {"key": "axios-gtav-10", "title": "Axios - Grand Theft Auto V turns 10", "url": "https://www.axios.com/2023/09/16/grand-theft-auto-v-turns-10", "family": "press", "published": "2023-09-16 (from URL)", "how_read": "fetched"},
+    {"key": "tnw-gtav-date", "title": "The Next Web - Grand Theft Auto V gets September 17 release date on Xbox 360 and PlayStation 3", "url": "https://thenextweb.com/news/grand-theft-auto-v-gets-september-17-release-date-on-xbox-360-and-playstation-3", "family": "press", "published": "2013-01-31", "how_read": "search-snippet"},
+    {"key": "nme-underway", "title": "NME - Rockstar says Grand Theft Auto 6 development is well underway", "url": "https://www.nme.com/news/gaming-news/rockstar-says-grand-theft-auto-6-development-is-well-underway-3154285", "family": "press", "published": "2022-02-04", "how_read": "fetched"},
+    {"key": "wikiwand-gta6", "title": "Wikiwand (Wikipedia mirror) - Grand Theft Auto VI (older stored copy, pre-2025 delay)", "url": "https://wikiwand.com/en/articles/Grand_Theft_Auto_VI", "family": "encyclopedia", "published": "stored copy, date unknown (still says 2025 release)", "how_read": "fetched"},
+    {"key": "gamedev-leak", "title": "Game Developer - Rockstar confirms hacker penetrated systems, stole Grand Theft Auto VI footage", "url": "https://www.gamedeveloper.com/business/rockstar-confirms-hacker-penetrated-systems-stole-i-grand-theft-auto-vi-i-footage", "family": "press", "published": "2022-09-19", "how_read": "fetched"},
+    {"key": "axios-leak", "title": "Axios - Rockstar Games confirms huge Grand Theft Auto VI leak", "url": "https://www.axios.com/2022/09/19/rockstar-games-grand-theft-auto-vi-6-leak", "family": "press", "published": "2022-09-19 (from URL)", "how_read": "fetched"},
+    {"key": "guinness-24h", "title": "Guinness World Records - Most viewed YouTube video in 24 hours (non-music)", "url": "https://www.guinnessworldrecords.com/world-records/758375-most-viewed-youtube-video-in-24-hours-non-music", "family": "official", "published": "record dated 2023-12-05", "how_read": "fetched"},
+    {"key": "kotaku-90m", "title": "Kotaku - GTA 6 trailer 90 million views record", "url": "https://kotaku.com/gta-6-rockstar-games-trailer-90-million-views-record-1851075122", "family": "press", "published": "2023-12-05", "how_read": "fetched"},
+    {"key": "gamespot-t1", "title": "GameSpot - GTA 6 Trailer Debuts Early After Leak, Confirming 2025 Release And Vice City Setting", "url": "https://gamespot.com/articles/gta-6-trailer-2025-release/1100-6518649/", "family": "press", "published": "not shown on page (Dec 2023)", "how_read": "fetched"},
+    {"key": "gematsu-t2", "title": "Gematsu - Grand Theft Auto VI second trailer; characters and places detailed", "url": "https://www.gematsu.com/2025/05/grand-theft-auto-vi-second-trailer-characters-and-places-detailed", "family": "press", "published": "2025-05-06", "how_read": "fetched"},
+    {"key": "gi-six-areas", "title": "Game Informer - Rockstar shows off six major areas of Vice City in Grand Theft Auto VI", "url": "https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi", "family": "press", "published": "2025-05-06", "how_read": "fetched"},
+    {"key": "gr-leonida", "title": "GamesRadar+ - GTA 6 map returns to Vice City and explores the riches of the Florida-lite state of Leonida", "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-map-returns-to-vice-city-and-explores-the-riches-of-the-florida-lite-state-of-leonida-malt-liquor-painkillers-and-truck-stop-energy-drinks", "family": "press", "published": "2025-05-06", "how_read": "fetched"},
+    {"key": "gi-delay-may26", "title": "Game Informer - Grand Theft Auto VI delayed to May 2026", "url": "https://www.gameinformer.com/2025/05/02/grand-theft-auto-vi-delayed-to-may-2026", "family": "press", "published": "2025-05-02", "how_read": "fetched"},
+    {"key": "fortune-delay", "title": "Fortune - Grand Theft Auto VI delay, release date May 2026", "url": "https://fortune.com/2025/05/02/grand-theft-auto-vi-delay-release-date-may-2026/", "family": "press", "published": "2025-05-02", "how_read": "fetched"},
+    {"key": "gematsu-nov19", "title": "Gematsu - Grand Theft Auto VI delayed to November 19, 2026", "url": "https://www.gematsu.com/2025/11/grand-theft-auto-vi-delayed-to-november-19-2026", "family": "press", "published": "2025-11-06", "how_read": "fetched"},
+    {"key": "techradar-nov19", "title": "TechRadar - Grand Theft Auto 6 delayed again, but it'll still ship in 2026", "url": "https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026", "family": "press", "published": "2025-11-06", "how_read": "fetched"},
+    {"key": "ibt-pc", "title": "IBTimes UK - Is GTA 6 Coming to PC? What Rockstar Has Confirmed and What Remains Unknown After the Console Launch", "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680", "family": "press", "published": "2026-11-20", "how_read": "fetched"},
+    {"key": "ggrecon-379", "title": "GGRecon - GTA 6 made $3.79 billion on day one, Take-Two confirms", "url": "https://www.ggrecon.com/articles/gta-6-3-79-billion-day-one-official/", "family": "press", "published": "2026-11-21", "how_read": "fetched"},
+    {"key": "globe-379", "title": "Boston Globe - Grand Theft Auto first-day sales", "url": "https://www.bostonglobe.com/2026/11/20/business/grand-theft-auto-first-day-sales/", "family": "press", "published": "2026-11-20", "how_read": "fetched"},
+    {"key": "joblo-launch-trailer", "title": "JoBlo - Rockstar's Launch Trailer for Grand Theft Auto VI", "url": "https://www.joblo.com/grand-theft-auto-6-launch-trailer/", "family": "press", "published": "2026-10-15", "how_read": "fetched"},
+    {"key": "itechpost-hd", "title": "iTech Post - GTA VI has its own universe: what HD Universe continuity means for its timeline", "url": "https://www.itechpost.com/articles/237106/20260823/gta-vi-has-its-own-universe-what-hd-universe-continuity-means-its-timeline.htm", "family": "press", "published": "2026-08-23", "how_read": "fetched"},
+    {"key": "gtawiki-vc-hd", "title": "GTA Wiki (gta.wiki) - Vice City (HD Universe)", "url": "https://gta.wiki/w/Vice_City_(HD_Universe)", "family": "fan_wiki", "published": "last edited 2026-12-07", "how_read": "fetched"},
+    {"key": "gizmodo-portal", "title": "Gizmodo - Grand Theft Auto VI player discovers portal back to 2002 game GTA Vice City", "url": "https://gizmodo.com/grand-theft-auto-vi-player-discovers-portal-back-to-2002-game-gta-vice-city-2000844721", "family": "press", "published": "2026-11-24", "how_read": "fetched"},
+    {"key": "80lv-portal", "title": "80.lv - GTA 6 Player Discovers Easter Egg That Lets You Travel Back In Time", "url": "https://80.lv/articles/gta-6-player-discovers-easter-egg-that-lets-you-travel-back-in-time", "family": "press", "published": "2026-11-24", "how_read": "fetched"},
+    {"key": "dlcompare-portal", "title": "DLCompare - GTA VI players discover a secret gateway to the OG Vice City", "url": "https://www.dlcompare.com/gaming-news/gta-vi-players-discover-a-secret-gateway-to-the-og-vice-city-92727", "family": "press", "published": "2026-11-24", "how_read": "fetched"},
+    {"key": "dexerto-t2-eggs", "title": "Dexerto - GTA 6's Vice City easter eggs have fans split after fresh sightings", "url": "https://www.dexerto.com/gta/gtas-6s-vice-city-easter-eggs-have-fans-split-after-fresh-sightings-3218650", "family": "press", "published": "2025-06-24", "how_read": "fetched"},
+    {"key": "gr-21years", "title": "GamesRadar+ - 21 years later, GTA 6 fans are comparing the new trailer to locations from the original Vice City", "url": "https://gamesradar.com/21-years-later-gta-6-fans-are-comparing-the-new-trailer-to-locations-from-the-original-vice-city-and-the-glow-up-is-incredible", "family": "press", "published": "2023-12-05", "how_read": "fetched"},
+    {"key": "mnt-20-landmarks", "title": "Miami New Times - Interactive map: 20 Miami landmarks in GTA 6 and where to find them", "url": "https://www.miaminewtimes.com/arts/interactive-map-20-miami-landmarks-in-gta-6-and-where-to-find-them-22206001", "family": "press", "published": "not shown (trailer-era; says no release date announced)", "how_read": "fetched"},
+    {"key": "gtaboom-miami", "title": "GTA BOOM - Real Miami locations in GTA 6 Vice City", "url": "https://www.gtaboom.com/real-miami-locations-in-gta-6-vice-city-d370", "family": "community", "published": "2026-08-31", "how_read": "fetched"}
+  ],
+  "claims": [
+    {"id": "C1", "text": "Grand Theft Auto V was released on September 17, 2013 (Xbox 360 and PlayStation 3) - more than 13 years before GTA VI.",
+     "evidence": [
+       {"source": "axios-gtav-10", "passage": "GTA V was originally released on Sept. 17, 2013, for the Xbox 360 and PlayStation 3"},
+       {"source": "tnw-gtav-date", "passage": "PARAPHRASE (search result title only): 'Grand Theft Auto V gets September 17 release date on Xbox 360 and PlayStation 3', published January 31, 2013"}
+     ],
+     "notes": "Only one family (press). en.wikipedia.org could not be fetched in this session (permission request timed out). '13 years' is arithmetic, not a sourced phrase."},
+    {"id": "C2", "text": "On February 4, 2022, Rockstar confirmed that active development of the next Grand Theft Auto was 'well underway'.",
+     "evidence": [
+       {"source": "nme-underway", "passage": "active development for the next entry in the Grand Theft Auto series is well underway"},
+       {"source": "nme-underway", "passage": "PARAPHRASE: page says 'today (February 4)'; embedded Rockstar post dated February 4, 2022"},
+       {"source": "wikiwand-gta6", "passage": "PARAPHRASE: Rockstar 'confirmed in February 2022 that the game was in development'; on 4 February 2022 said development was 'well underway'"},
+       {"source": "fortune-delay", "passage": "PARAPHRASE: the game was first announced in February 2022"}
+     ],
+     "notes": "Two families (press, encyclopedia mirror). Wikiwand copy is an older snapshot."},
+    {"id": "C3", "text": "In September 2022 (leak on Sept 18, Rockstar statement Sept 19), a hacker leaked work-in-progress GTA VI footage; Rockstar called it a 'network intrusion' and said it included 'early development footage for the next Grand Theft Auto', adding work would continue as planned.",
+     "evidence": [
+       {"source": "gamedev-leak", "passage": "including early development footage for the next Grand Theft Auto"},
+       {"source": "gamedev-leak", "passage": "PARAPHRASE: Rockstar said it suffered a network intrusion, doesn't expect disruption to live services or long-term effects on ongoing projects, and work on the next game continues as planned. Article dated September 19, 2022."},
+       {"source": "axios-leak", "passage": "a network intrusion in which an unauthorized third party illegally accessed and downloaded confidential information"},
+       {"source": "wikiwand-gta6", "passage": "PARAPHRASE: On 18 September 2022 a user known as 'teapotuberhacker' published 90 videos (about 50 minutes) of work-in-progress footage; on 19 September Rockstar confirmed a 'network intrusion'."}
+     ],
+     "notes": "Two families (press x2, encyclopedia mirror). Avoid naming the hacker in the video (not needed)."},
+    {"id": "C4", "text": "GTA VI's first trailer was scheduled for Tuesday, December 5, 2023, but leaked and was released early by Rockstar (evening of Dec 4 US time). It confirmed Vice City, the Florida-based state of Leonida, PS5/Xbox Series X|S and a 2025 target. Guinness lists it as the most-viewed non-music YouTube video in 24 hours (90,421,491 views).",
+     "evidence": [
+       {"source": "guinness-24h", "passage": "Grand Theft Auto VI Trailer 1 ... 90,421,491 view(s) ... 05 December 2023"},
+       {"source": "kotaku-90m", "passage": "Minutes later, realizing the cat was out of the bag, Rockstar officially released the trailer early."},
+       {"source": "kotaku-90m", "passage": "The new game, set in Vice City, is coming to PS5 and Xbox Series X/S in 2025."},
+       {"source": "gamespot-t1", "passage": "initially leaked less than a day before its planned debut, which prompted Rockstar to release it early"},
+       {"source": "gamespot-t1", "passage": "Rockstar's version of Florida"},
+       {"source": "wikiwand-gta6", "passage": "PARAPHRASE: 46 million views within 12 hours (a non-music YouTube record), 93 million within 24 hours, 168 million by January; most-liked game trailer (8.9 million likes in 24 hours)."}
+     ],
+     "notes": "Families: official-ish record body (Guinness), press, encyclopedia. CONFLICT on date: Kotaku says 'On December 4, Rockstar released the first trailer'; Guinness dates the record 5 December 2023; GameSpot says planned for Tuesday (= Dec 5). Safe wording: 'scheduled for December 5, 2023, released hours early after it leaked'. CONFLICT on 24h count: Guinness 90,421,491 vs Wikiwand 93 million - use Guinness."},
+    {"id": "C5", "text": "Trailer 2 and Rockstar's info dump (May 6, 2025) detailed Leonida's regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park. Leonida is Rockstar's Florida; Vice City is a fictionalised Miami.",
+     "evidence": [
+       {"source": "gematsu-t2", "passage": "We're a long way from the '80s, but Vice City is still the sun and fun capital of America."},
+       {"source": "gematsu-t2", "passage": "Life in this tropical archipelago isn't flashy but it's easy. (Leonida Keys) / You never know what lies beneath the surface of this primordial expanse. (Grassrivers) / This is Leonida's forgotten coast. (Port Gellhorn) / In the heart of Leonida, American industry and old school values still reign supreme—whatever the cost. (Ambrosia) / Mount Kalaga offers prime hunting, fishing, and off-road trails. (Mount Kalaga National Park)"},
+       {"source": "gi-six-areas", "passage": "PARAPHRASE: six areas Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park; Leonida Keys is 'a clear parody of the Florida Keys'. Published May 6, 2025."},
+       {"source": "gr-leonida", "passage": "Florida-lite state of Leonida"},
+       {"source": "gr-leonida", "passage": "A national landmark up against the state's northern border. (Mount Kalaga, quoting Rockstar press release)"},
+       {"source": "wikiwand-gta6", "passage": "PARAPHRASE: Leonida is a fictional U.S. state 'based on Florida'; Vice City is 'a fictionalised version of Miami'."},
+       {"source": "gtawiki-vc-hd", "passage": "is directly based on Miami, Florida"}
+     ],
+     "notes": "Region descriptions are Rockstar text quoted by Gematsu/GamesRadar (not read directly on rockstargames.com). Families: press, encyclopedia, fan_wiki. Trailer 2 date: articles dated May 6, 2025; none fetched states the exact trailer timestamp."},
+    {"id": "C6", "text": "Delays: on May 2, 2025 Rockstar moved GTA VI from its 2025 window (widely expected that fall) to May 26, 2026; on November 6, 2025 it moved again to November 19, 2026.",
+     "evidence": [
+       {"source": "gi-delay-may26", "passage": "Grand Theft Auto VI is now set to release on May 26, 2026."},
+       {"source": "fortune-delay", "passage": "It is now scheduled to release on May 26, 2026."},
+       {"source": "fortune-delay", "passage": "PARAPHRASE: dated May 2, 2025; the game was 'widely expected to release this fall'."},
+       {"source": "fortune-delay", "passage": "We hope you understand that we need this extra time to deliver at the level of quality you expect and deserve."},
+       {"source": "gematsu-nov19", "passage": "Rockstar Games has delayed Grand Theft Auto VI from its previously planned May 26, 2026 release date to November 19, 2026."},
+       {"source": "gematsu-nov19", "passage": "to finish the game with the level of polish you have come to expect and deserve."},
+       {"source": "techradar-nov19", "passage": "six months after the previous release date of May 26, 2026"},
+       {"source": "wikiwand-gta6", "passage": "PARAPHRASE: in May 2024 Take-Two confirmed a Q3 or Q4 2025 release."}
+     ],
+     "notes": "Press only for the two delays (plus encyclopedia for the 2025 window). 'Fall 2025' is supported only as 'widely expected ... this fall' (Fortune) and Take-Two's 'Q3 or Q4 2025' (Wikiwand); Game Informer says it 'never had a locked-in release date beyond 2025'. Say 'from 2025' rather than 'from fall 2025' unless a Take-Two source is added."},
+    {"id": "C7", "text": "GTA VI launched worldwide on November 19, 2026 on PlayStation 5 and Xbox Series X|S; no PC version at launch and none announced as of Nov 20, 2026.",
+     "evidence": [
+       {"source": "ibt-pc", "passage": "Grand Theft Auto VI launched worldwide on 19 November 2026 for PlayStation 5 and Xbox Series X|S."},
+       {"source": "ibt-pc", "passage": "The developer has not announced a PC version, PC price, storefront listing or system requirements."},
+       {"source": "ggrecon-379", "passage": "GTA 6 is out now on PS5 and Xbox Series X|S"},
+       {"source": "globe-379", "passage": "PARAPHRASE: figures ran 'through the end of the day Thursday, the day the game launched' (article dated Nov 20, 2026)"}
+     ],
+     "notes": "Press only (no official page fetched). IBT cites Rockstar's Nov 19 post 'Grand Theft Auto VI Now Available' naming only the two consoles. GamesBeat's 'early 2027 PC' is an unconfirmed report - do not state."},
+    {"id": "C8", "text": "Rockstar announced (Friday, November 20, 2026) a record $3.79 billion in first-day retail sales and 32.5 million units sold before release (a record across platforms).",
+     "evidence": [
+       {"source": "globe-379", "passage": "Sales of 'Grand Theft Auto VI' generated a record with $3.79 billion in first-day retail sales"},
+       {"source": "globe-379", "passage": "it sold 32.5 million units prerelease, setting a record across platforms"},
+       {"source": "ggrecon-379", "passage": "$3.79 billion in day one retail sales"},
+       {"source": "ggrecon-379", "passage": "sold 32.5 million units before release"},
+       {"source": "ggrecon-379", "passage": "Rockstar Games announced the figure in a press release on Friday, November 20."}
+     ],
+     "notes": "Press only (two outlets). Important precision: $3.79B is estimated RETAIL spend (consumer), not Take-Two revenue (GGRecon notes this); 32.5M is units sold PRE-RELEASE, not pre-orders or day-one sales. Announcer is Rockstar (Take-Two parent); headlines vary. Primary press release not fetched."},
+    {"id": "C9", "text": "GTA VI's Vice City is the modern HD-universe version, separate from the 1986 Vice City of the 3D-universe 2002 game; Rockstar's own text nods to the gap ('We're a long way from the '80s').",
+     "evidence": [
+       {"source": "gematsu-t2", "passage": "We're a long way from the '80s, but Vice City is still the sun and fun capital of America."},
+       {"source": "gtawiki-vc-hd", "passage": "a modern 21st-century rendition, in contrast to the 1980s and 1990s depictions of Vice City in the 3D and 2D Universe, respectively"},
+       {"source": "itechpost-hd", "passage": "The HD Universe refers to the modern continuity of the \"Grand Theft Auto\" franchise."},
+       {"source": "itechpost-hd", "passage": "The earlier game belongs to the 3D Universe and takes place in 1986."}
+     ],
+     "notes": "No direct Rockstar statement using 'HD Universe' found; that term is fan/press taxonomy. Rockstar's '80s line is official text quoted by Gematsu. Families: official (via press quote), press, fan_wiki. iTech Post itself attributes the HD placement to GTA BOOM, not Rockstar."},
+    {"id": "C10", "text": "Post-launch (reported Nov 24, 2026): a player (Memeio) found a hidden Easter egg - spelling the Vice City cheat 'Life is passing me by' via 12 LPL substations - that opens a portal back to a PS2-style 2002 Vice City, with Kent Paul (Danny Dyer) and rewards of Tommy Vercetti's Hawaiian shirt and motorcycle. Pre-launch, fans had compared trailer shots to the Ocean View Hotel and Tommy's mansion.",
+     "evidence": [
+       {"source": "gizmodo-portal", "passage": "PARAPHRASE: player spells out 'Life is passing me by', a Vice City cheat code, by visiting the 12 substations owned by in-game power company LPL; a glowing pink portal appears at the LPL power station; you return to 2002, reconnect with Kent Paul voiced by Danny Dyer, and come back with Tommy Vercetti's motorcycle and Hawaiian shirt. Found by Memeio. Nov 24, 2026."},
+       {"source": "80lv-portal", "passage": "lets you teleport straight back to classic Vice City, complete with those nostalgic PS2-era graphics"},
+       {"source": "80lv-portal", "passage": "rewards you with Tommy Vercetti's iconic Hawaiian shirt and motorcycle"},
+       {"source": "dlcompare-portal", "passage": "PARAPHRASE: 'hidden sequence reportedly opens a gateway to the Vice City seen in the 2002 classic'; players can visit the Malibu Club and meet Kent Paul. Nov 24, 2026."},
+       {"source": "gr-21years", "passage": "PARAPHRASE (trailer era, Dec 5, 2023): fans compared the beach and the Ocean View Hotel, Tommy Vercetti's safe house, to the GTA 6 trailer."},
+       {"source": "dexerto-t2-eggs", "passage": "PARAPHRASE (June 24, 2025, Trailer 2): a Redditor believes a background mansion is Tommy Vercetti's; another fan replied 'Grasping at straws with this one.' No Rockstar confirmation."}
+     ],
+     "notes": "Portal Easter egg: reported by 3 outlets on the same day (press family only), all crediting one player's video; NO Rockstar confirmation found. 'Malibu Club' appears only in DLCompare (and Gizmodo does not mention it) - treat as single-source. Trailer-era mansion/hotel sightings are fan claims. Danny Dyer is a real actor - reference by name only as reported, do not imitate his voice."},
+    {"id": "C11", "text": "Press and fans have matched GTA VI's Vice City to real Miami places, e.g. Ocean Drive art-deco buildings, Loews Miami Beach Hotel, Brickell towers, Wynwood Walls, the Venetian Causeway, Seven Mile Bridge; and (fan map) Kaseya Center -> Sahara Arena, Miami Tower -> Heath Tower, E11EVEN -> NINE1NINE, loanDepot Park -> Fleeca Field.",
+     "evidence": [
+       {"source": "mnt-20-landmarks", "passage": "PARAPHRASE: Miami New Times lists 1500 Ocean Drive Condos, Loews Miami Beach Hotel (with airplane banner for fictional club Nine1Nine), 500 Brickell, Ten Museum Park, Wynwood Walls, Venetian Isle Condominium, Hotel Breakwater (renamed Hotel Boardwalk), Hotel Victor (renamed Hotel Dixon), Seven Mile Bridge, among 20 landmarks seen in the trailer."},
+       {"source": "gtaboom-miami", "passage": "PARAPHRASE: Galina Ballet Opera House -> Adrienne Arsht Center; Sahara Arena -> Kaseya Center; Heath Tower -> Miami Tower; NINE1NINE -> E11EVEN; Fleeca Field -> LoanDepot Park; VCIA Metro Station -> Miami International Airport Station (from the August 28, 2026 GTADB community map dataset)."},
+       {"source": "gtawiki-vc-hd", "passage": "PARAPHRASE: Rockstar researched Miami extensively and based a dedicated research team in the city (Influence section, unsourced in fetch)."},
+       {"source": "gi-six-areas", "passage": "a clear parody of the Florida Keys (Leonida Keys)"}
+     ],
+     "notes": "Both main lists are PRE-LAUNCH (trailer/community map based); no post-launch press comparison was fetched. Miami New Times = press; GTA BOOM = community/fan site. Present as 'fans and press spotted', not as Rockstar-confirmed."}
+  ],
+  "blocked_urls": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_6 (permission request timed out; not fetched)"]
+}

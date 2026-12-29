@@ -1,0 +1,1526 @@
+{
+  "title": "Every Vice City: How One Fake Miami Became Three Different Cities (1997-2026)",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "Vice City has been built three times.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "One Name, Three Cities",
+      "claim_ids": [
+        "C03",
+        "C08",
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "img_postcards",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. Three postcards of the same fictional subtropical coastal city pinned side by side on a sun-faded corkboard: one a flat overhead map in blocky bright colours, one a pink and teal neon skyline at night, one a modern glass skyline in hard daylight. No people, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "First in 1997, seen from straight above. Then in 2002, as a neon 1986. And on November 19th, 2026, as the heart of GTA VI.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "One Name, Three Cities",
+      "claim_ids": [
+        "C01",
+        "C08",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_grid",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a small coastal city grid with beaches, a bay, a few bridges and tiny cars. No people, no text.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "img_neon_strip",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, a beach boulevard at dusk, a vintage convertible parked under a glowing hotel sign with no letters. No people.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_causeway",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight, aerial view of a long causeway into a skyline, boats in turquoise water, midday glare. No people, no logos.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "Same name. Three separate universes. No GTA VI story spoilers, just the city. Here's how one fake Miami became three different places.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "One Name, Three Cities",
+      "claim_ids": [
+        "C05",
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v005",
+          "kind": "text_card",
+          "style": "worlds",
+          "heading": "ONE NAME, THREE CITIES",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "Three",
+            "spoilers",
+            "Miami"
+          ],
+          "panels": [
+            {
+              "title": "1997",
+              "sub": "2D universe",
+              "image": "img_grid",
+              "look": "handheld",
+              "focus": true
+            },
+            {
+              "title": "1986",
+              "sub": "3D universe",
+              "image": "img_neon_strip",
+              "look": "vice_city",
+              "focus": true
+            },
+            {
+              "title": "TODAY",
+              "sub": "HD universe",
+              "image": "img_causeway",
+              "look": "hd_universe",
+              "focus": true,
+              "badge": "NO STORY SPOILERS"
+            }
+          ]
+        }
+      ],
+      "pause_after": 0.6
+    },
+    {
+      "scene_number": 4,
+      "narration": "It starts with a cops-and-robbers idea at a studio called DMA Design. The working name was Race'n'Chase.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v006",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_studio",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A cluttered mid-1990s game studio desk at night: a chunky beige computer monitor showing a tiny overhead city, floppy disks, graph paper covered in hand-drawn street plans, a cold mug. No people, no logos, no readable text."
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "In late 1997 it shipped as Grand Theft Auto, published by BMG Interactive, with the camera looking straight down on the streets.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_topdown_cars",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a crossroads with tiny cars and a small police car with flashing lights, palm trees as green dots. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v009",
+          "kind": "reuse",
+          "of": "img_topdown_cars",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "It had three cities. Liberty City was its New York, San Andreas its San Francisco, and the third, Vice City, its Miami.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "v010",
+          "kind": "text_card",
+          "style": "worlds",
+          "heading": "GRAND THEFT AUTO, 1997",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "New",
+            "San",
+            "Vice"
+          ],
+          "panels": [
+            {
+              "title": "LIBERTY CITY",
+              "sub": "New York",
+              "image": "img_ny_overhead",
+              "look": "handheld"
+            },
+            {
+              "title": "SAN ANDREAS",
+              "sub": "San Francisco",
+              "image": "img_sf_overhead",
+              "look": "handheld"
+            },
+            {
+              "title": "VICE CITY",
+              "sub": "Miami",
+              "image": "img_grid",
+              "look": "handheld",
+              "focus": true
+            }
+          ]
+        },
+        {
+          "id": "img_ny_overhead",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a dense grid of grey city blocks on an island between two rivers, an elevated railway line, tiny yellow cars. No people, no text.",
+          "show": false
+        },
+        {
+          "id": "img_sf_overhead",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: steep hilly streets running down to a bay, a long suspension bridge, tiny cable cars. No people, no text.",
+          "show": false
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "This first Vice City was a flat grid of streets, with districts named Vice Beach, Felicity, Little Dominica and Little Bogota.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_vice_beach_old",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Seen from directly overhead like a 1990s top-down map, flat bright colours, simple blocky shapes: a beachfront strip of tiny hotels and a long sandy beach, a marina with little boats, turquoise water. No people, no text.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "v014",
+          "kind": "reuse",
+          "of": "img_vice_beach_old",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "Fans now file it under the 2D universe. In a 2011 fan Q&A, Rockstar described its universes as its worlds interpreted at different definitions: 2D, 3D and high definition.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "v015",
+          "kind": "reuse",
+          "of": "img_grid",
+          "motion": "zoom_to:0.5,0.5,0.45"
+        },
+        {
+          "id": "v016",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE 2D UNIVERSE",
+          "lines": [],
+          "rows": [
+            [
+              "CITY",
+              "Vice City"
+            ],
+            [
+              "GAME",
+              "Grand Theft Auto, 1997"
+            ],
+            [
+              "MODELLED ON",
+              "Miami"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_vice_beach_old",
+          "look": "handheld"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "Five years later, the city came back. This time, you could look up.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The First Vice City",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v017",
+          "kind": "reuse",
+          "of": "img_neon_strip",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 10,
+      "narration": "Grand Theft Auto: Vice City came out on PlayStation 2 in October 2002, made by Rockstar North.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v018",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v019",
+          "kind": "reuse",
+          "of": "img_neon_strip",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "It was meant to be a smaller add-on, about a year of work, and grew into a full game. Technical director Obbe Vermeij later called that year probably the most stressful he had at Rockstar.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_crunch",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. An early-2000s open-plan game studio late at night: rows of bulky monitors glowing with a pastel city under construction, a wall calendar with every day crossed off, takeaway boxes. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v021",
+          "kind": "reuse",
+          "of": "img_crunch",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "It's set in 1986, in a city based heavily on Miami, and the team made research trips there after finishing GTA III.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C08",
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_ocean_drive",
+          "kind": "illustration",
+          "prompt": "Warm, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters: an ocean-side boulevard at golden hour, a row of pastel hotels with curved balconies, roller-skate tracks in the sand. No people, no readable signs.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_research_trip",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A research-trip table in a hotel room: instant photos of pastel hotels and palm trees, a fold-out city map with circled streets, a disposable camera. No people, no readable text."
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "The influences are easy to spot. The film Scarface and the TV series Miami Vice both shaped it.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_powerboat",
+          "kind": "illustration",
+          "prompt": "Cinematic, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters: a fast white powerboat cutting across a bay at night toward a lit skyline, spray glowing pink. No people visible, no logos.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "Ray Liotta voiced the lead, Tommy Vercetti, who spent fifteen years in prison before 1986.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C12",
+        "C118"
+      ],
+      "visuals": [
+        {
+          "id": "img_release",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. A 1980s prison release room: a cardboard box of personal belongings on a counter, a folded suit, an old wristwatch, a release form with no readable text. No people.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "His old crime family sends him south to oversee a drug deal and grow their business. The deal is ambushed, and the money and the drugs are gone.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C119",
+        "C120"
+      ],
+      "visuals": [
+        {
+          "id": "img_empty_case",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. Night at a fictional 1980s harbour dock: an open, empty briefcase on wet boards, banknotes blowing away in the wind, distant flashing lights across the water. No people.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v027",
+          "kind": "reuse",
+          "of": "img_empty_case",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "What happens next is the story most players remember. Our first documentary told its darker side, so here, let's stay with the city.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v028",
+          "kind": "reuse",
+          "of": "img_ocean_drive",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        },
+        {
+          "id": "v029",
+          "kind": "reuse",
+          "of": "img_ocean_drive",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "And the city was loud. Over nine hours of music, more than a hundred and thirteen songs and commercials, later released by Epic Records on seven albums.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_radio",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A 1980s car dashboard at night with a glowing radio dial, a stack of cassette tapes on the passenger seat, neon reflections on the windscreen. No logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_records",
+          "kind": "illustration",
+          "prompt": "Colourful, non-graphic. Seven vinyl record sleeves fanned out on a pastel bedspread, each a different neon colour with abstract palm and sunset shapes, no text or logos."
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "It was the best-selling game of 2002 in the United States, and for a while the fastest-selling PlayStation 2 game ever, until San Andreas beat it.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_shop_window",
+          "kind": "illustration",
+          "prompt": "Celebratory, non-graphic. A 2002 game shop window at night lined with identical anonymous game boxes in pink and teal, a hand-drawn 'sold out' style sign shape with no readable text, a queue line marked on the floor. No people, no logos.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v033",
+          "kind": "reuse",
+          "of": "img_shop_window",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "In 2006, Vice City Stories went back two years, to 1984, in the same city.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_1984_dawn",
+          "kind": "illustration",
+          "prompt": "Calm, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, an earlier, quieter version of the same skyline at dawn with fewer towers and construction cranes on the waterfront. No people.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Together, 1984 and 1986 are the Vice City most people mean when they say the name.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Neon City",
+      "claim_ids": [
+        "C15",
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "v_vc_years",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "VICE CITY, THREE TIMES",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "1984",
+            "1986"
+          ],
+          "events": [
+            {
+              "year": 1984,
+              "label": "VICE CITY",
+              "sub": "Vice City Stories",
+              "look": "vice_city"
+            },
+            {
+              "year": 1986,
+              "label": "VICE CITY",
+              "sub": "Vice City (2002)",
+              "look": "vice_city"
+            }
+          ],
+          "reveal_from_empty": true,
+          "bg_of": "img_1984_dawn",
+          "look": "vice_city"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 21,
+      "narration": "Here's the part that trips people up. In 2008, GTA IV started what fans call the HD universe.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Separate Universes",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v036",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_domes",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. Three glass snow-globe-like domes on a dark table, each holding a tiny different city: a flat blocky one, a neon one, a modern glass one, lit from above. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "These worlds share city names and car names. Otherwise, they're independent of one another.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Separate Universes",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v038",
+          "kind": "reuse",
+          "of": "img_domes",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "Rockstar has said as much. In that same 2011 Q&A, it said it didn't believe any GTA III characters could exist in the GTA IV universe.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Separate Universes",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_glass_wall",
+          "kind": "illustration",
+          "prompt": "Moody, non-graphic. A single empty chair under a spotlight on one side of a closed glass wall, a different modern city skyline visible through the glass beyond. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v040",
+          "kind": "reuse",
+          "of": "img_glass_wall",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "So the 1997 city, the 1986 city and the modern one aren't one place growing older. They're three cities that share a name.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Separate Universes",
+      "claim_ids": [
+        "C33",
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "v041",
+          "kind": "text_card",
+          "style": "worlds",
+          "heading": "THREE UNIVERSES",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "1997",
+            "1986",
+            "modern"
+          ],
+          "panels": [
+            {
+              "title": "2D",
+              "sub": "Vice City, 1997",
+              "image": "img_grid",
+              "look": "handheld"
+            },
+            {
+              "title": "3D",
+              "sub": "Vice City, 1984-1986",
+              "image": "img_ocean_drive",
+              "look": "vice_city"
+            },
+            {
+              "title": "HD",
+              "sub": "Vice City, today",
+              "image": "img_causeway",
+              "look": "hd_universe",
+              "focus": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "Rockstar's own description of the new one says it plainly: we're a long way from the eighties, but Vice City is still the sun and fun capital of America.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "Separate Universes",
+      "claim_ids": [
+        "C32"
+      ],
+      "visuals": [
+        {
+          "id": "v042",
+          "kind": "reuse",
+          "of": "img_causeway",
+          "motion": "zoom_to:0.6,0.4,0.5"
+        },
+        {
+          "id": "v043",
+          "kind": "reuse",
+          "of": "img_causeway",
+          "motion": "pan_left"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 26,
+      "narration": "GTA V came out on September 17th, 2013.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "v044",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_calendar",
+          "kind": "illustration",
+          "prompt": "Quiet, non-graphic. A wall calendar from 2013 with one September date circled in marker, pinned in a sunlit room, dust in the light. No people, no readable text other than shapes.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "Rockstar didn't confirm the next game until February 4th, 2022, when it said development was well underway.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_phone",
+          "kind": "illustration",
+          "prompt": "Hopeful, non-graphic. A phone lying on a bedside table at night, its screen lit with an unreadable notification, a stack of old game cases beside it. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "That September, early development footage leaked. Rockstar called it a network intrusion, and said work would continue as planned.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_server",
+          "kind": "illustration",
+          "prompt": "Tense, non-graphic. A dark server room with one rack's lights flashing red, a cracked open laptop on the floor glowing with blurry video thumbnails. No people, no readable text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "The first trailer was planned for December 5th, 2023. It leaked less than a day before, so Rockstar put it out early. It confirmed Vice City, and a 2025 release.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "img_tv_trailer",
+          "kind": "illustration",
+          "prompt": "Exciting, non-graphic. A dark living room lit only by a big TV showing a blurred fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight at sunset, a game controller on the sofa. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v049",
+          "kind": "reuse",
+          "of": "img_tv_trailer",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "Guinness World Records lists it as the most-viewed non-music YouTube video in its first 24 hours: about 90.4 million views.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "v050",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "TRAILER 1",
+          "lines": [],
+          "rows": [
+            [
+              "PLANNED",
+              "5 December 2023"
+            ],
+            [
+              "FIRST 24 HOURS",
+              "90.4 million views"
+            ],
+            [
+              "RECORD",
+              "Most-viewed non-music video"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_tv_trailer",
+          "look": "hd_universe"
+        },
+        {
+          "id": "v051",
+          "kind": "reuse",
+          "of": "img_tv_trailer",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "Then the waiting got longer. In May 2025, the game moved to May 26th, 2026. That November, it moved again, to November 19th, 2026.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "v052",
+          "kind": "reuse",
+          "of": "img_calendar",
+          "motion": "zoom_to:0.4,0.5,0.45"
+        },
+        {
+          "id": "v_wait",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "THE LONG WAIT",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "2013",
+            "2022",
+            "2023",
+            "May",
+            "November",
+            "19th"
+          ],
+          "reveal_from_empty": true,
+          "events": [
+            {
+              "year": 2013,
+              "label": "GTA V",
+              "sub": "Sept 17",
+              "look": "neutral"
+            },
+            {
+              "year": 2022,
+              "label": "CONFIRMED",
+              "sub": "Feb 4",
+              "look": "neutral"
+            },
+            {
+              "year": 2023,
+              "label": "TRAILER 1",
+              "sub": "Dec 5",
+              "look": "hd_universe"
+            },
+            {
+              "year": 2025,
+              "label": "DELAYED",
+              "sub": "to May 26, 2026",
+              "look": "neutral"
+            },
+            {
+              "year": 2025,
+              "label": "DELAYED",
+              "sub": "to Nov 19, 2026",
+              "look": "neutral"
+            },
+            {
+              "year": 2026,
+              "label": "LAUNCH",
+              "sub": "Nov 19",
+              "look": "hd_universe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "This time the date held. On November 19th, 2026, GTA VI launched on PlayStation 5 and Xbox Series X and S.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_midnight",
+          "kind": "illustration",
+          "prompt": "Celebratory, non-graphic. A midnight launch outside a shop on a warm night, a long empty queue barrier, confetti on the pavement, the shop window glowing pink and teal. No people, no logos, no readable text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "v055",
+          "kind": "reuse",
+          "of": "img_midnight",
+          "motion": "zoom_to:0.5,0.3,0.45"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "The next day, Rockstar announced 3.79 billion dollars in first-day retail sales, and 32.5 million units sold before release.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Long Wait",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "v056",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "LAUNCH",
+          "lines": [],
+          "rows": [
+            [
+              "FIRST DAY",
+              "$3.79 billion in retail sales"
+            ],
+            [
+              "BEFORE RELEASE",
+              "32.5 million units"
+            ],
+            [
+              "SOURCE",
+              "Rockstar, 20 Nov 2026"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_midnight",
+          "look": "hd_universe"
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 34,
+      "narration": "The new Vice City sits in Leonida, Rockstar's version of Florida.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "v057",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v058",
+          "kind": "reuse",
+          "of": "img_causeway",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "Alongside the second trailer, in May 2025, Rockstar described six areas: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "v_leonida",
+          "kind": "text_card",
+          "style": "map",
+          "heading": "LEONIDA",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "Vice",
+            "Keys",
+            "Grassrivers",
+            "Gellhorn",
+            "Ambrosia",
+            "Kalaga"
+          ],
+          "outline": "usa",
+          "markers": [
+            {
+              "label": "VICE CITY",
+              "lonlat": [
+                -80.2,
+                25.8
+              ],
+              "look": "hd_universe"
+            },
+            {
+              "label": "LEONIDA KEYS",
+              "lonlat": [
+                -81.3,
+                24.7
+              ],
+              "look": "hd_universe",
+              "side": "left"
+            },
+            {
+              "label": "GRASSRIVERS",
+              "lonlat": [
+                -81.0,
+                26.0
+              ],
+              "look": "hd_universe",
+              "side": "left"
+            },
+            {
+              "label": "PORT GELLHORN",
+              "lonlat": [
+                -85.6,
+                30.2
+              ],
+              "look": "hd_universe",
+              "side": "left"
+            },
+            {
+              "label": "AMBROSIA",
+              "lonlat": [
+                -82.0,
+                28.0
+              ],
+              "look": "hd_universe",
+              "side": "left"
+            },
+            {
+              "label": "MOUNT KALAGA",
+              "lonlat": [
+                -84.0,
+                30.6
+              ],
+              "look": "hd_universe"
+            }
+          ],
+          "tags": [
+            "SETTING ONLY · NO STORY SPOILERS",
+            "PLACEMENT ILLUSTRATIVE"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "The descriptions read like travel brochures. The Keys, where life isn't flashy but it's easy. Port Gellhorn, Leonida's forgotten coast. Mount Kalaga, a national landmark up against the state's northern border.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_keys",
+          "kind": "illustration",
+          "prompt": "Relaxed, non-graphic. A small tropical island chain at sunset seen from a low bridge, mangroves, a lone fishing boat, warm orange light. No people, no logos.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_forgotten_coast",
+          "kind": "illustration",
+          "prompt": "Melancholy, non-graphic. A faded small coastal town on an overcast day: shuttered motels, an empty pier, rusting beach rides. No people, no readable signs.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "img_kalaga",
+          "kind": "illustration",
+          "prompt": "Peaceful, non-graphic. A forested hill country at dawn with mist in the valleys, an off-road trail and a wooden ranger lookout. No people.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "Game Informer called the Keys a clear parody of the Florida Keys.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v063",
+          "kind": "reuse",
+          "of": "img_keys",
+          "motion": "zoom_to:0.5,0.5,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "And Vice City is again Rockstar's Miami. Before launch, Miami New Times mapped real landmarks spotted in the trailers, from the Loews Miami Beach Hotel to the Wynwood Walls.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "id": "img_murals",
+          "kind": "illustration",
+          "prompt": "Vibrant, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a street of warehouses covered in huge abstract colourful murals with no letters or faces, palm trees, afternoon light. No people, no logos.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_beach_hotel",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a curved white beachfront hotel tower above a busy beach, a small plane towing a blank banner across the sky. No people visible up close, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "Fan mappers matched its Sahara Arena to Miami's Kaseya Center.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "id": "img_arena",
+          "kind": "illustration",
+          "prompt": "Bright, non-graphic. Fictional present-day subtropical coastal city, glass towers, palm-lined causeways, hard bright sunlight: a large modern arena on the waterfront at dusk with a curved roof, cruise ship in the bay behind. No logos, no readable text, no people.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "Where the 2002 game was a period piece, this is a modern, 21st-century city.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Leonida's Vice City",
+      "claim_ids": [
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v067",
+          "kind": "text_card",
+          "style": "compare",
+          "heading": "SAME NAME",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "21st-century"
+          ],
+          "left": {
+            "label": "1986",
+            "sub": "3D universe",
+            "image": "img_ocean_drive",
+            "look": "vice_city"
+          },
+          "right": {
+            "label": "TODAY",
+            "sub": "HD universe",
+            "image": "img_beach_hotel",
+            "look": "hd_universe"
+          }
+        }
+      ],
+      "pause_after": 0.5
+    },
+    {
+      "scene_number": 41,
+      "narration": "So did anything make it across? Before launch, some fans held trailer shots up against the 2002 game.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "v068",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_side_by_side",
+          "kind": "illustration",
+          "prompt": "Curious, non-graphic. Two printed photos held side by side over a desk, one of a pastel 1980s beach hotel at night, one of a modern beach hotel in daylight, a magnifying glass between them. No people's faces, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 42,
+      "narration": "They pointed to a beachfront hotel like the Ocean View, the hero's safehouse, and a mansion some fans believed was his. Other fans called that grasping at straws.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "v070",
+          "kind": "reuse",
+          "of": "img_ocean_drive",
+          "motion": "zoom_to:0.7,0.55,0.5"
+        },
+        {
+          "id": "img_far_mansion",
+          "kind": "illustration",
+          "prompt": "Mysterious, non-graphic. A grand white waterfront mansion on a private island at dusk, seen from far across the water through a telephoto haze. No people.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 43,
+      "narration": "Kotaku lined up screenshots too: a rundown trailer park in both games, and dance clubs far more crowded and alive than the old Malibu Club.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C35"
+      ],
+      "visuals": [
+        {
+          "id": "img_trailer_park",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. A rundown Florida trailer park under a heavy afternoon sky, plastic flamingos, a satellite dish, an old pickup. No people, no readable signs.",
+          "motion": "pan_left"
+        },
+        {
+          "id": "img_club",
+          "kind": "illustration",
+          "prompt": "Energetic, non-graphic. An empty modern nightclub dance floor lit by pink and teal lasers, haze, a DJ booth with no one in it. No people, no logos.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 44,
+      "narration": "Then, five days after launch, came the strangest report.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "img_power_station",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. Fictional present-day subtropical coastal city at night: a fenced electrical power station humming with light, cables overhead, a faint pink glow between two transformers. No people, no logos, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 45,
+      "narration": "On November 24th, Gizmodo, 80.lv and DLCompare reported a player's find: spell out an old Vice City cheat, life is passing me by, by visiting twelve substations of the power company LPL, and a pink portal opens at its power station.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "v075",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "REPORTED, NOT CONFIRMED",
+          "lines": [],
+          "rows": [
+            [
+              "FOUND BY",
+              "a player, Memeio"
+            ],
+            [
+              "THE KEY",
+              "an old cheat, spelled across 12 substations"
+            ],
+            [
+              "REPORTED",
+              "24 November 2026"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_power_station",
+          "look": "hd_universe"
+        },
+        {
+          "id": "img_portal",
+          "kind": "illustration",
+          "prompt": "Eerie, non-graphic. A glowing pink circular portal hanging in the air inside a fenced power station yard at night, sparks of light drifting, chain-link fence in the foreground. No people.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v077",
+          "kind": "reuse",
+          "of": "img_portal",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 46,
+      "narration": "Through it, those reports say, is a PS2-era Vice City, an old face, Kent Paul, voiced by original actor Danny Dyer, and Tommy's Hawaiian shirt and motorcycle as rewards.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "img_lowpoly",
+          "kind": "illustration",
+          "prompt": "Nostalgic, non-graphic. Fictional 1986 subtropical coastal city, pastel art-deco hotels, palm silhouettes, pink and teal neon with no letters, rendered in chunky low-polygon early-2000s style with blurry textures, a patterned short-sleeved shirt folded on the seat of a parked motorcycle. No people.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v079",
+          "kind": "reuse",
+          "of": "img_lowpoly",
+          "motion": "zoom_to:0.3,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 47,
+      "narration": "Rockstar hasn't confirmed it in any of those reports. If it's real, it's a door between universes that, officially, don't touch.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "What Carried Over",
+      "claim_ids": [
+        "C36",
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "v080",
+          "kind": "text_card",
+          "style": "compare",
+          "heading": "A DOOR BETWEEN WORLDS",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "door"
+          ],
+          "left": {
+            "label": "2002",
+            "sub": "3D universe",
+            "image": "img_lowpoly",
+            "look": "vice_city"
+          },
+          "right": {
+            "label": "2026",
+            "sub": "HD universe",
+            "image": "img_portal",
+            "look": "hd_universe"
+          }
+        }
+      ],
+      "pause_after": 0.6
+    },
+    {
+      "scene_number": 48,
+      "narration": "Three Vice Cities. A 1997 grid seen from above. A neon 1986 shaped by Scarface and Miami Vice. And a modern city that's a long way from the eighties.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Same Name, Different City",
+      "claim_ids": [
+        "C03",
+        "C08",
+        "C11",
+        "C32"
+      ],
+      "visuals": [
+        {
+          "id": "v081",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v082",
+          "kind": "reuse",
+          "of": "img_postcards",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 49,
+      "narration": "None of them is the same place; Rockstar treats them as separate universes. What survives is the idea: a sunburnt parody of Miami, rebuilt for whatever a game could be at the time.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Same Name, Different City",
+      "claim_ids": [
+        "C05",
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v083",
+          "kind": "text_card",
+          "style": "worlds",
+          "heading": "EVERY VICE CITY",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": false,
+          "panels": [
+            {
+              "title": "1997",
+              "sub": "2D universe",
+              "image": "img_grid",
+              "look": "handheld",
+              "focus": true
+            },
+            {
+              "title": "1986",
+              "sub": "3D universe",
+              "image": "img_ocean_drive",
+              "look": "vice_city",
+              "focus": true
+            },
+            {
+              "title": "TODAY",
+              "sub": "HD universe",
+              "image": "img_causeway",
+              "look": "hd_universe",
+              "focus": true
+            }
+          ]
+        },
+        {
+          "id": "v084",
+          "kind": "reuse",
+          "of": "img_domes",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 50,
+      "narration": "So, which Vice City did you grow up with?",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Same Name, Different City",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v085",
+          "kind": "reuse",
+          "of": "img_neon_strip",
+          "motion": "zoom_to:0.5,0.4,0.4"
+        }
+      ]
+    },
+    {
+      "scene_number": 51,
+      "narration": "And does the new one feel like the same city? Tell me in the comments.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Same Name, Different City",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v086",
+          "kind": "reuse",
+          "of": "img_causeway",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 52,
+      "narration": "If you want the 1986 city's darker history, that documentary is on the channel.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Same Name, Different City",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v087",
+          "kind": "reuse",
+          "of": "img_ocean_drive",
+          "motion": "zoom_out"
+        }
+      ],
+      "pause_after": 3.0
+    }
+  ],
+  "status": "Agent draft 2026-12-08; approvals recorded only when every free check passes"
+}

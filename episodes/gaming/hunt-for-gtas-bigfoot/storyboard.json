@@ -1,0 +1,683 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_woods",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; a dirt trail disappears between huge trunks and a vague, tall, shaggy shape may or may not stand in the mist far away. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v002",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_clearing",
+      "scene": 3,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze: an empty clearing lit by a single flashlight lying on the ground, fog rolling past. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_tower",
+      "scene": 4,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A tall wooden fire lookout tower above a misty pine forest at night, a faint strange light behind the clouds. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v005",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_mountain",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Wide, atmospheric, non-graphic. A lone flat-topped mountain over dusty farmland and dark forest at sunset, an empty two-lane road leading to it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_bedroom",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Nostalgic, non-graphic. A mid-2000s teenager's bedroom desk at night: a small boxy television showing a blurry green forest, a game controller, a hand-drawn map with circles. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_corkboard",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Playful, mysterious, non-graphic. A corkboard covered in blurry instant photos of dark trees with smudgy shapes, red string, push pins. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_hoax_pc",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Quirky, non-graphic. An old beige computer showing an abstract wireframe of a shaggy ape-like costume being pasted into a forest picture. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_magazine",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Quiet, non-graphic. An open mid-2000s magazine on a coffee table under a lamp, its print only grey lines, a tape recorder beside it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v011",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v012",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v013",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v014",
+      "scene": 9,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v015",
+      "scene": 9,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_myth_video",
+      "scene": 10,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Retro, eerie, non-graphic. A dark room where an old monitor glows with a grainy night-vision style forest, green light spilling over a webcam and cheap headset. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v017",
+      "scene": 10,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_ghost_car",
+      "scene": 11,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; a battered empty old car rolls down a steep forest slope with its headlights on, nobody in it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_plane",
+      "scene": 11,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Tense, non-graphic. A small propeller plane flying far too low over pine trees in hazy golden light, seen from below. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v020",
+      "scene": 12,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v021",
+      "scene": 12,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v022",
+      "scene": 13,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_beams",
+      "scene": 13,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. A foggy early-1990s California redwood forest at dusk, dusty golden haze; dozens of distant flashlight beams cross between the trees, pointing in every direction, no figures visible. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v024",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_heart",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Surreal, non-graphic, stylised. Inside a hollow green copper tower, a large glowing red heart-shaped lantern hangs from heavy chains between iron beams. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_door",
+      "scene": 15,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Deadpan, non-graphic. A plain grey metal service door on a stone monument in the rain, two small blank brass plaques on it, a sliver of red light under the door. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v027",
+      "scene": 16,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_ratman",
+      "scene": 17,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Ominous, non-graphic. A grimy, dim city subway tunnel with flickering lamps, a long hunched shadow with rat-like ears stretched along the tiled wall, its owner out of view. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_puddles",
+      "scene": 18,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Grimy, non-graphic. Close view of rusty orange puddles between subway rails, ripples spreading, a lone bulb reflected. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v030",
+      "scene": 19,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_sewer",
+      "scene": 20,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Creepy, non-graphic. A round brick sewer tunnel under a modern city, one shaft of daylight, sound-like ripples on dark water, emptiness beyond. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v032",
+      "scene": 20,
+      "chapter": "ch03",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v033",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_west_forest",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Moody, non-graphic. An old-west pine forest under a sickly green moon, a wooden hunting cabin with a lantern, huge footprints in the mud. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_fleeing",
+      "scene": 22,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Sad, non-graphic. Large shaggy ape-like silhouettes fleeing away through misty pines at dawn, seen from behind at a distance. No people, no text."
+    },
+    {
+      "visual_id": "v036",
+      "scene": 22,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_mourning",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Melancholy, gentle, non-graphic. A large shaggy ape-like creature sitting hunched with its back to us under a lone giant tree, scattered berries and mushrooms beside it, soft dawn light. No people, no text."
+    },
+    {
+      "visual_id": "v038",
+      "scene": 23,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v039",
+      "scene": 24,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_canyon",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Adventurous, non-graphic. A rocky river canyon in golden California light, a hunting rifle leaning on a boulder, a tuft of brown fur caught on a branch. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v041",
+      "scene": 25,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_costume",
+      "scene": 26,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Comic, non-graphic. An empty shaggy brown ape costume lying on canyon rocks, its hollow mask head set beside it, zip visible. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v043",
+      "scene": 27,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v044",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_achievement",
+      "scene": 28,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Curious, non-graphic. A dark living room, a television glowing with a small unreadable pop-up badge shaped like a paw print, a controller on the carpet. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_cactus",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Magical, non-graphic. A small round glowing golden cactus growing alone on a foggy forest floor at dawn, light catching the mist. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_hands",
+      "scene": 29,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Wonder, non-graphic. First-person view of two huge shaggy ape-like hands held up against a foggy sunrise over a pine valley. No text, no logos."
+    },
+    {
+      "visual_id": "v048",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v049",
+      "scene": 30,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_roar",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Tense, non-graphic. A foggy moonlit pine forest seen from a ridge, birds scattering from one distant patch of trees as if from a loud sound. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v051",
+      "scene": 31,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_beast",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Dramatic, non-graphic. A wolf-like shadow with a long coat of hair cast on a rock wall by a full moon, the creature itself out of frame. No people, no text."
+    },
+    {
+      "visual_id": "img_solved_desk",
+      "scene": 32,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Triumphant, non-graphic. A desk covered in scribbled maps, weather symbols and a seven-day calendar with every day ticked, morning sun coming in. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v054",
+      "scene": 33,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v055",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_station",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Mysterious, non-graphic. A weathered wooden cable car station on a mountain summit at blue hour, its door open, one lamp lit inside. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_symbols",
+      "scene": 35,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Cryptic, non-graphic. Three original faded red cave-painting style symbols on a wooden wall: a simple flying disc, a cracked egg, a stick figure with flames under a backpack. No letters, no logos."
+    },
+    {
+      "visual_id": "img_theory_wall",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Obsessive, non-graphic. A wall of pinned mountain maps, contour lines and tunnels drawn in red marker, a laptop glowing in the dark. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_ufo",
+      "scene": 37,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Awe, non-graphic. A huge glowing disc-shaped craft hovering in storm clouds above a mountain lookout deck at night, lightning behind it. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v060",
+      "scene": 37,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v061",
+      "scene": 38,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v062",
+      "scene": 38,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_silo",
+      "scene": 39,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Epic, non-graphic. A vast concrete missile silo hidden inside a hollow mountain, catwalks, warning lights, a huge rocket in shadow. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_jetpack",
+      "scene": 39,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Exciting, non-graphic. An original bulky metal jetpack on a stand in a concrete hangar, orange work lights, steam. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v_chiliad",
+      "scene": 40,
+      "chapter": "ch06",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v066",
+      "scene": 41,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v067",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_swamp",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Humid, eerie, non-graphic. A cypress swamp at sunset with hanging moss, a crude figure of twigs and reeds tied to a trunk, still green water. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_flier",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Quirky, non-graphic. A sun-bleached wooden noticeboard by a swamp road with a blank paper flier showing only a rough sketch of a shaggy shape. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v070",
+      "scene": 43,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v071",
+      "scene": 43,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_burned",
+      "scene": 44,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Desolate, non-graphic. The charred skeleton of a wooden fire lookout tower on a forest ridge, thin smoke, grey morning sky. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v073",
+      "scene": 44,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_logbook",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Unsettling, non-graphic. An open notebook on a lookout tower desk by lantern light, its writing only illegible scribble, a rough charcoal sketch of a tall thin shape with very long outstretched arms. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "img_glider",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Unsettling, non-graphic. View from a dark lookout cabin window over a moonlit forest, a faint tall shape with long arms drifting just above the treetops, almost lost in mist. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v076",
+      "scene": 46,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v077",
+      "scene": 46,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_radio",
+      "scene": 47,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Eerie, non-graphic. A scorched two-way radio on a blackened windowsill with one small light still glowing, forest beyond. No people, no logos, no readable text."
+    },
+    {
+      "visual_id": "v079",
+      "scene": 47,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v080",
+      "scene": 48,
+      "chapter": "ch07",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v081",
+      "scene": 48,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v082",
+      "scene": 49,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v083",
+      "scene": 49,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v084",
+      "scene": 50,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v085",
+      "scene": 50,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v086",
+      "scene": 51,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v087",
+      "scene": 51,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v088",
+      "scene": 52,
+      "chapter": "ch08",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 3,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch02": {
+        "new_pictures": 9,
+        "repeats": 3,
+        "reframes": 4,
+        "graphics": 0,
+        "cards": 2,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 9
+      },
+      "ch03": {
+        "new_pictures": 5,
+        "repeats": 2,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 5
+      },
+      "ch04": {
+        "new_pictures": 5,
+        "repeats": 1,
+        "reframes": 4,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 5
+      },
+      "ch05": {
+        "new_pictures": 6,
+        "repeats": 2,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 5
+      },
+      "ch06": {
+        "new_pictures": 6,
+        "repeats": 3,
+        "reframes": 1,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 5
+      },
+      "ch07": {
+        "new_pictures": 6,
+        "repeats": 4,
+        "reframes": 3,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 6
+      },
+      "ch08": {
+        "new_pictures": 0,
+        "repeats": 3,
+        "reframes": 2,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      }
+    },
+    "totals": {
+      "new_pictures": 40,
+      "repeats": 18,
+      "reframes": 15,
+      "graphics": 2,
+      "cards": 6,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 38
+    },
+    "most_shown": {
+      "img_tower": 3,
+      "img_glider": 3,
+      "img_clearing": 2,
+      "img_corkboard": 2,
+      "img_ghost_car": 2,
+      "img_beams": 2,
+      "img_heart": 2,
+      "img_ratman": 2
+    },
+    "warnings": [
+      "scene 8: img_magazine held for three shots in a row"
+    ]
+  }
+}

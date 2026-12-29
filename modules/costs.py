@@ -50,6 +50,23 @@ TOKEN_RATES = {
     "gpt-image-2": {"text_input": 5.00, "image_input": 8.00, "image_output": 30.00},
 }
 
+# Text models used for outline and script writing: USD per 1M tokens
+# (input, output). From OpenAI's pricing page, checked 2026-11-23. Reasoning
+# tokens bill as output; estimates assume the full max_output_tokens.
+TEXT_PRICES = {
+    "gpt-5.4": (2.50, 15.00),
+    "gpt-5-mini": (0.25, 2.00),
+}
+
+
+def text_unit_cost(model, input_tokens, output_tokens):
+    try:
+        rate_in, rate_out = TEXT_PRICES[model]
+    except KeyError:
+        raise ValueError(f"No text price on file for {model}; add it to modules/costs.py TEXT_PRICES")
+    return (input_tokens * rate_in + output_tokens * rate_out) / 1_000_000
+
+
 # ElevenLabs bills by character, at a rate that depends on your plan
 # (published figures in 2026 range from about $0.08 to $0.30 per 1,000
 # characters for Multilingual v2). The default is the conservative top of
@@ -141,23 +158,44 @@ def ledger_actual_total(path):
     return total
 
 
+def ledger_month_total(path, month=None):
+    """Budget total (as ledger_total) of the calls that began in `month` ('YYYY-MM', UTC; default: this month)."""
+    month = month or datetime.now(timezone.utc).strftime("%Y-%m")
+    calls = {}
+    for e in _read(path):
+        calls.setdefault(e["call_id"], {}).update({k: v for k, v in e.items() if not (k == "time" and
+                                                                                       e.get("status") != "pending")})
+    total = 0.0
+    for c in calls.values():
+        if not str(c.get("time", "")).startswith(month) or c.get("status") == "not_billed":
+            continue
+        est = c.get("estimate_usd") or 0.0
+        act = c.get("actual_usd")
+        total += max(est, act) if (c.get("status") == "done" and act is not None) else est
+    return total
+
+
 class CostLedger:
     """
-    Enforces three limits, all checked before every paid call:
+    Enforces four limits, all checked before every paid call:
       run_cap     - this invocation only
       episode_cap - everything ever recorded in <project>/costs.jsonl
       total_cap   - everything ever recorded in the global ledger
+      month_cap   - everything begun this calendar month (UTC) in the global ledger; defaults to the
+                    HO_MONTHLY_CAP environment variable (the autonomous agent's monthly limit)
     Any cap may be None (no limit).
     """
 
     def __init__(self, project_dir, run_cap=None, episode_cap=None, total_cap=None,
-                 global_path=None):
+                 global_path=None, month_cap=None):
         os.makedirs(project_dir, exist_ok=True)
         self.project_path = os.path.join(project_dir, "costs.jsonl")
         self.global_path = global_path or GLOBAL_LEDGER_PATH
         os.makedirs(os.path.dirname(self.global_path) or ".", exist_ok=True)
         self.project_name = os.path.basename(os.path.abspath(project_dir))
         self.run_cap, self.episode_cap, self.total_cap = run_cap, episode_cap, total_cap
+        env_cap = os.environ.get("HO_MONTHLY_CAP")
+        self.month_cap = month_cap if month_cap is not None else (float(env_cap) if env_cap else None)
         self.run_spent = 0.0
 
     # -- totals --
@@ -173,6 +211,7 @@ class CostLedger:
             ("this run's", self.run_cap, self.run_spent, "--max-run-cost"),
             ("this episode's", self.episode_cap, self.episode_spent(), "--episode-budget"),
             ("the overall", self.total_cap, self.total_spent(), "--total-budget"),
+            ("this month's", self.month_cap, ledger_month_total(self.global_path), "HO_MONTHLY_CAP"),
         ]
         for label, cap, spent, flag in checks:
             if cap is not None and spent + next_cost > cap + 1e-9:

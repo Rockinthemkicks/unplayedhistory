@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C34: Rockstar may comment after recording; the narration dates the status to December 2026."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C01, C02, C05, C19, C30 and C31 each rest on one source or one source family; narrated as reported."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C25-C31 locations come from fan guides and press in the weeks after GTA VI's launch, not checked in-game."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Game Rant (S15) says a GTA V Pisswasser ad uses Red Dead 2 footage while the GTA wiki (S08) describes GTA IV's Pisswasser ads; the conflict is unresolved, so the ads are left out."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "corroborated",
+    "C02": "matched",
+    "C03": "matched",
+    "C04": "matched",
+    "C05": "matched",
+    "C06": "matched",
+    "C07": "corroborated",
+    "C08": "corroborated",
+    "C09": "corroborated",
+    "C10": "corroborated",
+    "C11": "corroborated",
+    "C12": "corroborated",
+    "C13": "matched",
+    "C14": "corroborated",
+    "C15": "matched",
+    "C16": "corroborated",
+    "C17": "corroborated",
+    "C18": "corroborated",
+    "C19": "matched",
+    "C20": "matched",
+    "C21": "matched",
+    "C22": "matched",
+    "C23": "corroborated",
+    "C24": "matched",
+    "C25": "corroborated",
+    "C26": "corroborated",
+    "C27": "corroborated",
+    "C28": "corroborated",
+    "C29": "matched",
+    "C30": "matched",
+    "C31": "matched",
+    "C32": "matched",
+    "C33": "matched",
+    "C34": "matched",
+    "C35": "corroborated",
+    "C36": "matched",
+    "C37": "matched"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 17,
+    "matched": 20,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 27,
+    "claims": 37,
+    "confirmed_canon": 0,
+    "interpretation": 1,
+    "fan_theory": 3,
+    "speculation": 0,
+    "real_world_fact": 33
+  }
+}

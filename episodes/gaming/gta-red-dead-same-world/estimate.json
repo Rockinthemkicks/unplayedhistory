@@ -1,0 +1,24 @@
+{
+  "images": {
+    "generated_visuals": 31,
+    "to_generate": 32,
+    "reused": 0,
+    "quality": "medium",
+    "unit_usd": 0.056,
+    "estimate_usd": 1.78
+  },
+  "narration": {
+    "characters": 5494,
+    "clips_to_generate": 42,
+    "estimate_usd": 1.65
+  },
+  "total_usd": 3.43,
+  "words": 980,
+  "minutes_at_wpm": 7.0,
+  "limits": {
+    "run": 5.0,
+    "episode": 10.0,
+    "overall": 250.0
+  },
+  "note": "Estimates; prices in modules/costs.py. Limits are never raised automatically."
+}

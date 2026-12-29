@@ -1,0 +1,149 @@
+{
+  "franchise_id": "rdr-gta",
+  "name": "Red Dead and Grand Theft Auto (Rockstar cross-references)",
+  "notes": "Made by the agent 2026-12-22 for episodes that compare the two series. Each series keeps its own continuity; a reference from one in the other is a real-world fact about the game (an Easter egg), never proof of shared canon unless an official source says so.",
+  "publisher_policy": {
+    "name": "Rockstar Games: Policy on posting copyrighted Rockstar Games material",
+    "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+    "summary_for_review": "Same publisher and policy as config/franchises/gta.json. Re-check before every publication; the policy can change.",
+    "checked": "2026-11-23"
+  },
+  "continuities": {
+    "Revolver": {
+      "label": "Red Dead Revolver",
+      "note": "The 2004 game. Not part of the Redemption story."
+    },
+    "RDR": {
+      "label": "Red Dead Redemption continuity",
+      "note": "Red Dead Redemption 2 (1899) and Red Dead Redemption (1911), plus Red Dead Online. Undead Nightmare is a non-canon add-on to it."
+    },
+    "3D": {
+      "label": "GTA 3D universe",
+      "note": "As in gta.json."
+    },
+    "HD": {
+      "label": "GTA HD universe",
+      "note": "As in gta.json. GTA IV, V, Online and VI."
+    }
+  },
+  "games": [
+    {
+      "id": "rdr-revolver",
+      "title": "Red Dead Revolver",
+      "continuity": "Revolver"
+    },
+    {
+      "id": "rdr",
+      "title": "Red Dead Redemption",
+      "continuity": "RDR"
+    },
+    {
+      "id": "rdr-un",
+      "title": "Red Dead Redemption: Undead Nightmare",
+      "continuity": "RDR"
+    },
+    {
+      "id": "rdr2",
+      "title": "Red Dead Redemption 2",
+      "continuity": "RDR"
+    },
+    {
+      "id": "rdo",
+      "title": "Red Dead Online",
+      "continuity": "RDR"
+    },
+    {
+      "id": "gtasa",
+      "title": "Grand Theft Auto: San Andreas",
+      "continuity": "3D"
+    },
+    {
+      "id": "gta-trilogy-de",
+      "title": "Grand Theft Auto: The Trilogy - The Definitive Edition",
+      "continuity": "3D"
+    },
+    {
+      "id": "gta4",
+      "title": "Grand Theft Auto IV",
+      "continuity": "HD"
+    },
+    {
+      "id": "gtactw",
+      "title": "Grand Theft Auto: Chinatown Wars",
+      "continuity": "HD"
+    },
+    {
+      "id": "gta5",
+      "title": "Grand Theft Auto V",
+      "continuity": "HD"
+    },
+    {
+      "id": "gtao",
+      "title": "Grand Theft Auto Online",
+      "continuity": "HD"
+    },
+    {
+      "id": "gta6",
+      "title": "Grand Theft Auto VI",
+      "continuity": "HD"
+    }
+  ],
+  "release_info": {
+    "policy": "Verified per episode and recorded with its source in the dossier; the dates below were checked on 2026-12-22 and must be re-checked by later episodes.",
+    "verify_url": "https://www.rockstargames.com/games",
+    "checked_2026_12_22": {
+      "rdr": {
+        "date": "2010-05-18",
+        "source": "https://gamespot.com/articles/red-dead-redemption-turns-10-years-old/1100-6477391/"
+      },
+      "rdr-un": {
+        "date": "2010-10-26",
+        "source": "https://techcrunch.com/2010/10/14/red-dead-redemption-undead-nightmare-october-26/amp/"
+      },
+      "rdr2": {
+        "date": "2018-10-26",
+        "source": "https://news.xbox.com/en-us/2018/10/26/red-dead-redemption-2-now-available-on-xbox-one"
+      },
+      "gta5": {
+        "date": "2013-09-17",
+        "source": "https://www.axios.com/2023/09/16/grand-theft-auto-v-turns-10"
+      },
+      "gta6": {
+        "date": "2026-11-19",
+        "source": "https://steamdb.com/en/home/gta-6-take-two-day-one-record"
+      }
+    }
+  },
+  "protected_terms": [
+    "Grand Theft Auto",
+    "GTA",
+    "Rockstar",
+    "Take-Two",
+    "Red Dead",
+    "Redemption",
+    "Undead Nightmare",
+    "Arthur Morgan",
+    "John Marston",
+    "Jack Marston",
+    "Marston",
+    "Dutch van der Linde",
+    "Van der Linde",
+    "Sadie Adler",
+    "Red Harlow",
+    "Micah Bell",
+    "Flaco",
+    "Waxman",
+    "Lazlow",
+    "Kraff",
+    "Epsilon",
+    "Niko Bellic",
+    "Carl Johnson",
+    "Franklin Clinton",
+    "Michael De Santa",
+    "Trevor Philips",
+    "Jason Duval",
+    "Lucia Caminos",
+    "Pisswasser",
+    "Ammu-Nation"
+  ]
+}
